@@ -51,6 +51,18 @@ Google Maps 顯示房源聚合點，右側同步列出結果。
   </tr>
 </table>
 
+### AI 租屋助手
+
+用自然語言描述需求，助手透過 Gemini function calling 呼叫站內搜尋工具，回覆符合條件的房源與捷運距離，並直接附上房源卡片。
+
+![AI 租屋助手](docs/screenshots/assistant.webp)
+
+### 房源比較
+
+最多 4 間並排比較，自動標出最低月租、最大坪數、最近捷運，可切換「只看差異」。
+
+![房源比較](docs/screenshots/compare.webp)
+
 ## 技術架構
 
 | 層 | 技術 |
