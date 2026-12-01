@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虛擬環境
+.venv/
+
+# 環境設定
+.env
+
+# 資料庫（體積大，不入版控）
+data/*.db
+
+# 偵測模型權重（體積大，不入版控）
+data/models/
+
+# 偵測抽查頁（本機產生）
+data/review/
+
+# 資料庫備份（含個資，絕不入版控）
+data/backups/
+
+# 本機索引
+.codegraph/
+
+# 591 同步狀態（本機產生）
+data/last_scan.json
+data/sync_591.lock
+# 常駐程序的 socket 與執行期檔案（本機產生）
+data/run/
+logs/
+
+# macOS
+.DS_Store
+# 匯出檔（Excel 等，本機產生）
+data/exports/

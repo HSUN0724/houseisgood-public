@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虛擬環境
+.venv/
+
+# 環境設定
+.env
+
+# 資料庫（體積大，不入版控）
+data/*.db
+
+# 偵測模型權重（體積大，不入版控）
+data/models/
+
+# 本機索引
+.codegraph/
+
+# macOS
+.DS_Store

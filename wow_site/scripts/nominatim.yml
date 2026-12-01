@@ -1,0 +1,34 @@
+# sync_591 專用的 Nominatim：獨立 compose project，houseisgood 的 down/up 不會動到它。
+# sync_591 跑 geocode 前 up -d、結束後 stop（只停不刪），容器與圖資都留著。
+# 密碼只影響第一次 import 時建立的資料庫帳號；圖資 volume 已存在時用不到（預設值與 root .env 相同）。
+name: rental-nominatim
+
+services:
+  nominatim:
+    image: mediagis/nominatim:5.3
+    container_name: rental-nominatim
+    restart: "no" # 平時保持停止，只有 sync 需要時才被叫起來
+    ports:
+      - "8082:8080"
+    environment:
+      PBF_PATH: /osm-data/taiwan-latest.osm.pbf
+      UPDATE_MODE: none
+      IMPORT_WIKIPEDIA: "false"
+      NOMINATIM_PASSWORD: ${NOMINATIM_PASSWORD:-P@ssw0rd}
+    shm_size: 1gb
+    volumes:
+      # 只有第一次 import 會讀 PBF；路徑不存在時 compose 會直接報錯，不會建出空資料庫。
+      - type: bind
+        source: "D:/nominatim-data/taiwan-261012.osm.pbf"
+        target: /osm-data/taiwan-latest.osm.pbf
+        read_only: true
+        bind:
+          create_host_path: false
+      # 已 import 好的台灣圖資，沿用舊 project 的 volume；external 讓 compose 不會建新的去重新 import。
+      - type: volume
+        source: houseisgood_nominatim_data
+        target: /var/lib/postgresql/16/main
+
+volumes:
+  houseisgood_nominatim_data:
+    external: true

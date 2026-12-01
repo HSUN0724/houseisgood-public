@@ -1,0 +1,10 @@
+# 獨立 CPU 環境（已於 macOS Intel / Python 3.11 驗證），不安裝到網站或 YOLO 環境。
+# uv venv --python 3.11 /path/to/nsfw-venv
+# uv pip install --python /path/to/nsfw-venv/bin/python -r requirements-nsfw.txt
+# 權重需另外備妥；不由上傳請求自動下載。
+opennsfw2==0.19.0
+tensorflow==2.16.2
+keras==3.3.3
+numpy==1.26.4
+opencv-python==4.10.0.84
+pillow==13.0.0

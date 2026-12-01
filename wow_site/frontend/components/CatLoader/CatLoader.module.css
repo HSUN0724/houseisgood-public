@@ -1,0 +1,193 @@
+/* WOW 挖屋：小助手走路載入畫面
+   外框沿用宣傳單風格：米色紙張、深綠外框、膠帶 */
+
+.root {
+  --ink: #1d2a27;
+  --paper: #f7eed6;
+  --frame: #17413e;
+  --muted: #4a5a55;
+  --walk: 0.88s; /* 走一輪（8 格）的時間，越小走越快 */
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px 16px;
+  color: var(--ink);
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  text-align: center;
+}
+
+.fullScreen {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background:
+    radial-gradient(closest-side, rgba(143, 200, 194, 0.45), transparent) -140px 12% / 460px 340px no-repeat,
+    radial-gradient(closest-side, rgba(143, 200, 194, 0.4), transparent) calc(100% + 160px) 78% / 480px 360px no-repeat,
+    radial-gradient(closest-side, rgba(240, 190, 110, 0.28), transparent) 70% -60px / 360px 220px no-repeat,
+    var(--paper);
+  box-shadow: inset 0 0 0 14px var(--frame);
+}
+
+/* 照片＋膠帶 */
+.frame {
+  position: relative;
+  padding: 10px;
+  background: #fbf6e6;
+  transform: rotate(-1deg);
+  box-shadow:
+    0 3px 0 rgba(60, 50, 20, 0.06),
+    0 10px 24px rgba(60, 50, 20, 0.14);
+}
+
+.frame::before,
+.frame::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: -11px;
+  width: 78px;
+  height: 22px;
+  background: rgba(226, 206, 160, 0.85);
+}
+
+.frame::before {
+  left: 22px;
+  transform: rotate(-6deg);
+}
+
+.frame::after {
+  right: 22px;
+  transform: rotate(5deg);
+}
+
+.scene {
+  display: block;
+  width: min(460px, 82vw);
+  height: auto;
+  aspect-ratio: 800 / 500;
+  border-radius: 4px;
+  background: #e9f1e6;
+}
+
+/* ── 往後捲動的景物（速度：地面 > 山坡樹木 > 雲，做出景深） ── */
+
+.ground {
+  /* 地面花紋每 40 單位重複；速度對齊貓咪踩地時腳掌往後推的距離 */
+  animation: slide40 calc(var(--walk) * 0.53) linear infinite;
+}
+
+.hills {
+  animation: slide800 calc(var(--walk) * 26) linear infinite;
+}
+
+.clouds {
+  animation: slide800 calc(var(--walk) * 68) linear infinite;
+}
+
+@keyframes slide40 {
+  to {
+    transform: translateX(-40px);
+  }
+}
+
+@keyframes slide800 {
+  to {
+    transform: translateX(-800px);
+  }
+}
+
+/* ── 走路動作：逐格播放 8 張原畫 ── */
+
+.sprite {
+  animation: walkFrames var(--walk) steps(8) infinite;
+}
+
+@keyframes walkFrames {
+  to {
+    transform: translateX(-4208px); /* 526 × 8 */
+  }
+}
+
+/* 影子跟著腳步輕輕伸縮 */
+.shadow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: shadow calc(var(--walk) / 2) ease-in-out infinite;
+}
+
+@keyframes shadow {
+  0%,
+  100% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scaleX(0.95);
+    opacity: 0.8;
+  }
+}
+
+/* ── 文字 ── */
+
+.label {
+  margin: 18px 0 0;
+  font-family: "Noto Serif TC", "Songti TC", serif;
+  font-weight: 900;
+  font-size: clamp(20px, 4.6vw, 26px);
+  line-height: 1.35;
+}
+
+.dots span {
+  display: inline-block;
+  animation: dot 1.2s ease-in-out infinite;
+}
+
+.dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.hint {
+  margin: 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+@keyframes dot {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: translateY(0);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(-4px);
+  }
+}
+
+/* 深色模式：紙張、框線轉深，場景壓暗避免夜間刺眼 */
+:global(.dark) .root {
+  --paper: #0e1613;
+  --frame: #1f4a45;
+  --ink: #eef3ea;
+  --muted: #a9b8b0;
+}
+
+:global(.dark) .scene {
+  filter: brightness(0.9) saturate(0.95);
+}
+
+/* 使用者開啟「減少動態效果」時：停止動畫，只保留靜態畫面 */
+@media (prefers-reduced-motion: reduce) {
+  .root *,
+  .root *::before,
+  .root *::after {
+    animation: none !important;
+  }
+}

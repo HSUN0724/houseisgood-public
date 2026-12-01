@@ -1,0 +1,105 @@
+[project]
+name = "house-web"
+version = "1.1.0"
+description = "House web project"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "sqlalchemy>=2.0.0",
+  "psycopg[binary]>=3.1",
+  "alembic>=1.13.0",
+  "pydantic[email]>=2.0.0",
+  "pydantic-settings>=2.0.0",
+  "structlog>=24.0.0",
+  "boto3>=1.34.0",
+  "argon2-cffi>=25.1.0",
+  # AI 租屋助手呼叫 Gemini（backend/integrations/gemini.py）。
+  "httpx>=0.27.0",
+  # 591 同步腳本（scripts/sync_591.py、scripts/ingest.py）。
+  "requests>=2.32.0",
+  "beautifulsoup4>=4.12.0",
+  # ingest.py 指定 BeautifulSoup(html, "lxml")。
+  "lxml>=5.0.0",
+  # 交通距離重算（backend/services/transit.py）。
+  "numpy>=1.26.0",
+  # 房東表單 multipart 與實際圖片內容驗證。
+  "python-multipart>=0.0.22",
+  "pillow>=10.0.0",
+  # 管理員批次目錄會在後端啟動時解析 YAML 表頭。
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+# 只跑 YOLO 批次偵測（`scripts/detect_house_images.py`）所需的最小集合。
+# 不含 YOLO-World（clip）、SigLIP 2（transformers）與 Laya Vision，避免為了
+# 一次批次推論拉進數 GB 的相依。
+detection-yolo = [
+  "ultralytics>=8.4.174,<8.5",
+  "pillow>=10.0.0",
+  "numpy>=1.26.0",
+]
+
+detection = [
+  "ultralytics>=8.4.155",
+  "httpx>=0.27.0",
+  "pillow>=10.0.0",
+  "numpy>=1.26.0",
+  # YOLO-World 的 CLIP 文字編碼器（OpenAI CLIP 的 ultralytics fork，模組名為 clip）。
+  "clip @ git+https://github.com/ultralytics/CLIP.git",
+  # SigLIP 2 全圖分類後端（是否含窗）。
+  "transformers>=4.49",
+  # Laya Vision 全圖分類後端（是否含窗）。注意：權重為 CC BY-NC-SA 4.0（非商用）。
+  "laya @ git+https://github.com/r33drichards/laya-vision"
+]
+
+# 裝潢等級：標註、分類器訓練（`scripts/train_renovation.py`，SigLIP 2／DINOv2
+# 向量 + 邏輯迴歸）與批次推估（`scripts/classify_renovation.py`）。
+# 只在跑批次的機器安裝；網站本身不 import 這些套件。
+vlm = [
+  "scikit-learn>=1.5",
+  # RTX 50 系列（Blackwell）需要 CUDA 12.8 以上的 torch。
+  "torch>=2.7",
+  "torchvision>=0.22",
+  # SigLIP 2 從 4.49 起支援。
+  "transformers>=4.49",
+  "httpx>=0.27.0",
+  "pillow>=10.0.0",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0.0",
+  "httpx>=0.27.0",
+  "aiosmtpd>=1.4.6",
+  "httpx2>=2.14.0",
+  # 匯出偵測矩陣（scripts/export_detection_matrix.py）用。
+  "openpyxl>=3.1",
+]
+
+# Linux 上 torch 預設會安裝含 CUDA 的 wheel（約 2.5–3GB）；改抓 CPU-only
+# 版本（約 200MB）。macOS 維持 PyPI 預設（已含 MPS 支援）。
+# Windows 的 PyPI wheel 只有 CPU 版，跑批次推論（YOLO、Qwen2.5-VL）要用 GPU，
+# 因此改抓 CUDA 12.8 版本。
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cpu", marker = "sys_platform == 'linux'" },
+  { index = "pytorch-cu128", marker = "sys_platform == 'win32'" },
+]
+torchvision = [
+  { index = "pytorch-cpu", marker = "sys_platform == 'linux'" },
+  { index = "pytorch-cu128", marker = "sys_platform == 'win32'" },
+]
+
+[tool.uv]
+package = false

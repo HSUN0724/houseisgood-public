@@ -1,0 +1,35 @@
+[
+  {
+    "source_listing_id": 5910012345,
+    "title": "展示用範例｜捷運附近獨立套房",
+    "source_url": "https://example.invalid/listing/5910012345",
+    "pattern_text": "獨立套房",
+    "rent": 18000,
+    "sqm_text": "約 10 坪",
+    "floor_text": "3 樓",
+    "source": "591",
+    "images": []
+  },
+  {
+    "source_listing_id": 5910012346,
+    "title": "展示用範例｜採光雅房",
+    "source_url": "https://example.invalid/listing/5910012346",
+    "pattern_text": "雅房",
+    "rent": 12000,
+    "sqm_text": "約 6 坪",
+    "floor_text": "5 樓",
+    "source": "591",
+    "images": []
+  },
+  {
+    "source_listing_id": 5910012347,
+    "title": "展示用範例｜兩房整層住家",
+    "source_url": "https://example.invalid/listing/5910012347",
+    "pattern_text": "整層住家",
+    "rent": 28000,
+    "sqm_text": "約 22 坪",
+    "floor_text": "8 樓",
+    "source": "591",
+    "images": []
+  }
+]

@@ -1,0 +1,7535 @@
+[
+  {
+    "id": "nimby-fire_station-27",
+    "category": "fire_station",
+    "name": "中崙分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市松山區長安東路二段229號",
+    "lat": 25.048377,
+    "lng": 121.54584
+  },
+  {
+    "id": "nimby-fire_station-18",
+    "category": "fire_station",
+    "name": "信義分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市信義區忠孝東路5段32號",
+    "lat": 25.040807,
+    "lng": 121.568748
+  },
+  {
+    "id": "nimby-fire_station-43",
+    "category": "fire_station",
+    "name": "光明分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市北投區光明路155號",
+    "lat": 25.135154,
+    "lng": 121.502469
+  },
+  {
+    "id": "nimby-fire_station-30",
+    "category": "fire_station",
+    "name": "內湖分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市內湖區成功路二段378號",
+    "lat": 25.069513,
+    "lng": 121.59037
+  },
+  {
+    "id": "nimby-fire_station-26",
+    "category": "fire_station",
+    "name": "八德分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市松山區八德路四段162號",
+    "lat": 25.048539,
+    "lng": 121.562966
+  },
+  {
+    "id": "nimby-fire_station-39",
+    "category": "fire_station",
+    "name": "劍潭分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市士林區中山北路五段376號",
+    "lat": 25.089936,
+    "lng": 121.527654
+  },
+  {
+    "id": "nimby-fire_station-15",
+    "category": "fire_station",
+    "name": "南港分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市南港區興中路6號",
+    "lat": 25.054666,
+    "lng": 121.607266
+  },
+  {
+    "id": "nimby-fire_station-25",
+    "category": "fire_station",
+    "name": "圓山分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市中山區民族東路41號",
+    "lat": 25.068516,
+    "lng": 121.529177
+  },
+  {
+    "id": "nimby-fire_station-4",
+    "category": "fire_station",
+    "name": "城中分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市中正區忠孝西路1段86號",
+    "lat": 25.04694,
+    "lng": 121.513436
+  },
+  {
+    "id": "nimby-fire_station-34",
+    "category": "fire_station",
+    "name": "大同分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市大同區重慶北路二段223號",
+    "lat": 25.061474,
+    "lng": 121.513735
+  },
+  {
+    "id": "nimby-fire_station-29",
+    "category": "fire_station",
+    "name": "大湖分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市內湖區成功路五段5號",
+    "lat": 25.083885,
+    "lng": 121.60165
+  },
+  {
+    "id": "nimby-fire_station-21",
+    "category": "fire_station",
+    "name": "大直分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市中山區樂群二路143號",
+    "lat": 25.080007,
+    "lng": 121.556696
+  },
+  {
+    "id": "nimby-fire_station-36",
+    "category": "fire_station",
+    "name": "天母分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市士林區中山北路7段194號",
+    "lat": 25.125262,
+    "lng": 121.532902
+  },
+  {
+    "id": "nimby-fire_station-13",
+    "category": "fire_station",
+    "name": "安和分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市大安區安和路二段2號",
+    "lat": 25.032906,
+    "lng": 121.552262
+  },
+  {
+    "id": "nimby-fire_station-10",
+    "category": "fire_station",
+    "name": "寶橋分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市文山區璋新街2號",
+    "lat": 24.979902,
+    "lng": 121.554897
+  },
+  {
+    "id": "nimby-fire_station-35",
+    "category": "fire_station",
+    "name": "山仔后分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市士林區仰德大道四段161號",
+    "lat": 25.133855,
+    "lng": 121.545674
+  },
+  {
+    "id": "nimby-fire_station-33",
+    "category": "fire_station",
+    "name": "延平分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市大同區鄭州路109號",
+    "lat": 25.050233,
+    "lng": 121.511369
+  },
+  {
+    "id": "nimby-fire_station-23",
+    "category": "fire_station",
+    "name": "建國分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市中山區民族東路282號",
+    "lat": 25.067833,
+    "lng": 121.535885
+  },
+  {
+    "id": "nimby-fire_station-32",
+    "category": "fire_station",
+    "name": "建成分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市大同區承德路二段35號",
+    "lat": 25.054751,
+    "lng": 121.518246
+  },
+  {
+    "id": "nimby-fire_station-41",
+    "category": "fire_station",
+    "name": "後港分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市士林區福港街153號",
+    "lat": 25.087333,
+    "lng": 121.518046
+  },
+  {
+    "id": "nimby-fire_station-14",
+    "category": "fire_station",
+    "name": "復興分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市大安區復興南路二段92號",
+    "lat": 25.03006,
+    "lng": 121.543291
+  },
+  {
+    "id": "nimby-fire_station-2",
+    "category": "fire_station",
+    "name": "忠孝分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市中正區忠孝東路二段8號",
+    "lat": 25.043678,
+    "lng": 121.527069
+  },
+  {
+    "id": "nimby-fire_station-17",
+    "category": "fire_station",
+    "name": "成德分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市南港區東新街63巷11號",
+    "lat": 25.047797,
+    "lng": 121.586698
+  },
+  {
+    "id": "nimby-fire_station-24",
+    "category": "fire_station",
+    "name": "搜救犬訓練基地",
+    "subtype": "消防分隊",
+    "address": "臺北市中山區濱江街351號",
+    "lat": 25.072496,
+    "lng": 121.549416
+  },
+  {
+    "id": "nimby-fire_station-8",
+    "category": "fire_station",
+    "name": "景美分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市文山區景文街30號",
+    "lat": 24.992303,
+    "lng": 121.541184
+  },
+  {
+    "id": "nimby-fire_station-9",
+    "category": "fire_station",
+    "name": "木柵分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市文山區木柵路二段200號",
+    "lat": 24.988808,
+    "lng": 121.563407
+  },
+  {
+    "id": "nimby-fire_station-28",
+    "category": "fire_station",
+    "name": "東湖分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市內湖區五分街8號",
+    "lat": 25.067472,
+    "lng": 121.612919
+  },
+  {
+    "id": "nimby-fire_station-22",
+    "category": "fire_station",
+    "name": "松江分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市中山區建國北路二段39號",
+    "lat": 25.047509,
+    "lng": 121.533933
+  },
+  {
+    "id": "nimby-fire_station-31",
+    "category": "fire_station",
+    "name": "民權分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市內湖區民權東路六段9號",
+    "lat": 25.06689,
+    "lng": 121.577709
+  },
+  {
+    "id": "nimby-fire_station-19",
+    "category": "fire_station",
+    "name": "永吉分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市信義區永吉路48號",
+    "lat": 25.045527,
+    "lng": 121.569186
+  },
+  {
+    "id": "nimby-fire_station-3",
+    "category": "fire_station",
+    "name": "泉州分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市中正區泉州街40號",
+    "lat": 25.024608,
+    "lng": 121.512452
+  },
+  {
+    "id": "nimby-fire_station-nwt-1",
+    "category": "fire_station",
+    "name": "消防局局本部",
+    "subtype": "消防據點",
+    "address": "新北市板橋區南雅南路二段15號",
+    "lat": 25.00128,
+    "lng": 121.453934
+  },
+  {
+    "id": "nimby-fire_station-45",
+    "category": "fire_station",
+    "name": "石牌分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市北投區石牌路二段101號",
+    "lat": 25.117942,
+    "lng": 121.516906
+  },
+  {
+    "id": "nimby-fire_station-38",
+    "category": "fire_station",
+    "name": "社子分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市士林區延平北路五段2-1號",
+    "lat": 25.079096,
+    "lng": 121.511489
+  },
+  {
+    "id": "nimby-fire_station-47",
+    "category": "fire_station",
+    "name": "福國分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市北投區建民里福國路172號",
+    "lat": 25.101921,
+    "lng": 121.513338
+  },
+  {
+    "id": "nimby-fire_station-37",
+    "category": "fire_station",
+    "name": "福安分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市士林區延平北路7段42-7號",
+    "lat": 25.096353,
+    "lng": 121.496689
+  },
+  {
+    "id": "nimby-fire_station-46",
+    "category": "fire_station",
+    "name": "秀山分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市北投區秀山路50號",
+    "lat": 25.14528,
+    "lng": 121.492899
+  },
+  {
+    "id": "nimby-fire_station-nwt-8",
+    "category": "fire_station",
+    "name": "第一大隊-大觀分隊",
+    "subtype": "消防據點",
+    "address": "新北市板橋區大觀路一段38巷臨1-3號",
+    "lat": 25.004667,
+    "lng": 121.441728
+  },
+  {
+    "id": "nimby-fire_station-nwt-6",
+    "category": "fire_station",
+    "name": "第一大隊-新板分隊",
+    "subtype": "消防據點",
+    "address": "新北市板橋區民族路57號",
+    "lat": 25.009355,
+    "lng": 121.464859
+  },
+  {
+    "id": "nimby-fire_station-nwt-3",
+    "category": "fire_station",
+    "name": "第一大隊-板橋中隊",
+    "subtype": "消防據點",
+    "address": "新北市板橋區重慶路293號3樓",
+    "lat": 24.999116,
+    "lng": 121.463377
+  },
+  {
+    "id": "nimby-fire_station-nwt-7",
+    "category": "fire_station",
+    "name": "第一大隊-板橋分隊",
+    "subtype": "消防據點",
+    "address": "新北市板橋區重慶路293號",
+    "lat": 24.999116,
+    "lng": 121.463377
+  },
+  {
+    "id": "nimby-fire_station-nwt-10",
+    "category": "fire_station",
+    "name": "第一大隊-民生分隊",
+    "subtype": "消防據點",
+    "address": "新北市板橋區民生路二段臨56-2號",
+    "lat": 25.017497,
+    "lng": 121.472171
+  },
+  {
+    "id": "nimby-fire_station-nwt-4",
+    "category": "fire_station",
+    "name": "第一大隊-海山中隊",
+    "subtype": "消防據點",
+    "address": "新北市板橋區民生路二段臨56-2號",
+    "lat": 25.017497,
+    "lng": 121.472171
+  },
+  {
+    "id": "nimby-fire_station-nwt-9",
+    "category": "fire_station",
+    "name": "第一大隊-海山分隊",
+    "subtype": "消防據點",
+    "address": "新北市板橋區英士路151號",
+    "lat": 25.024044,
+    "lng": 121.459953
+  },
+  {
+    "id": "nimby-fire_station-nwt-11",
+    "category": "fire_station",
+    "name": "第一大隊-溪崑分隊",
+    "subtype": "消防據點",
+    "address": "新北市板橋區篤行路二段135號",
+    "lat": 24.988713,
+    "lng": 121.430338
+  },
+  {
+    "id": "nimby-fire_station-nwt-5",
+    "category": "fire_station",
+    "name": "第一大隊-莒光分隊",
+    "subtype": "消防據點",
+    "address": "新北市板橋區華江七路56號",
+    "lat": 25.035069,
+    "lng": 121.468579
+  },
+  {
+    "id": "nimby-fire_station-nwt-2",
+    "category": "fire_station",
+    "name": "第一救災救護大隊部",
+    "subtype": "消防據點",
+    "address": "新北市板橋區華江七路56號",
+    "lat": 25.035069,
+    "lng": 121.468579
+  },
+  {
+    "id": "nimby-fire_station-nwt-28",
+    "category": "fire_station",
+    "name": "第三大隊-三重中隊",
+    "subtype": "消防據點",
+    "address": "新北市三重區光興街47號",
+    "lat": 25.06665,
+    "lng": 121.50097
+  },
+  {
+    "id": "nimby-fire_station-nwt-30",
+    "category": "fire_station",
+    "name": "第三大隊-淡水中隊",
+    "subtype": "消防據點",
+    "address": "新北市淡水區中正東路一段125號",
+    "lat": 25.175095,
+    "lng": 121.439768
+  },
+  {
+    "id": "nimby-fire_station-nwt-29",
+    "category": "fire_station",
+    "name": "第三大隊-蘆洲中隊",
+    "subtype": "消防據點",
+    "address": "新北市蘆洲區中山一路415號5樓",
+    "lat": 25.076681,
+    "lng": 121.469149
+  },
+  {
+    "id": "nimby-fire_station-nwt-27",
+    "category": "fire_station",
+    "name": "第三救災救護大隊部",
+    "subtype": "消防據點",
+    "address": "新北市蘆洲區長榮路792號6樓",
+    "lat": 25.092974,
+    "lng": 121.461428
+  },
+  {
+    "id": "nimby-fire_station-nwt-20",
+    "category": "fire_station",
+    "name": "第二大隊-中港分隊",
+    "subtype": "消防據點",
+    "address": "新北市新莊區中原路512號",
+    "lat": 25.054863,
+    "lng": 121.446684
+  },
+  {
+    "id": "nimby-fire_station-nwt-16",
+    "category": "fire_station",
+    "name": "第二大隊-五工分隊",
+    "subtype": "消防據點",
+    "address": "新北市新莊區五工路97巷5號",
+    "lat": 25.063262,
+    "lng": 121.456748
+  },
+  {
+    "id": "nimby-fire_station-nwt-15",
+    "category": "fire_station",
+    "name": "第二大隊-五股中隊",
+    "subtype": "消防據點",
+    "address": "新北市新莊區五工路97巷5號",
+    "lat": 25.063262,
+    "lng": 121.456748
+  },
+  {
+    "id": "nimby-fire_station-nwt-22",
+    "category": "fire_station",
+    "name": "第二大隊-五股分隊",
+    "subtype": "消防據點",
+    "address": "新北市五股區工商路1號",
+    "lat": 25.082467,
+    "lng": 121.439817
+  },
+  {
+    "id": "nimby-fire_station-nwt-26",
+    "category": "fire_station",
+    "name": "第二大隊-文化分隊",
+    "subtype": "消防據點",
+    "address": "新北市林口區文化三路一段302號",
+    "lat": 25.069963,
+    "lng": 121.362877
+  },
+  {
+    "id": "nimby-fire_station-nwt-13",
+    "category": "fire_station",
+    "name": "第二大隊-新莊中隊",
+    "subtype": "消防據點",
+    "address": "新北市新莊區中原路512號4樓",
+    "lat": 25.054883,
+    "lng": 121.446662
+  },
+  {
+    "id": "nimby-fire_station-nwt-19",
+    "category": "fire_station",
+    "name": "第二大隊-新莊分隊",
+    "subtype": "消防據點",
+    "address": "新北市新莊區中正路170號1樓",
+    "lat": 25.02659,
+    "lng": 121.417425
+  },
+  {
+    "id": "nimby-fire_station-nwt-23",
+    "category": "fire_station",
+    "name": "第二大隊-更寮分隊",
+    "subtype": "消防據點",
+    "address": "新北市五股區中興路二段83巷26-6號",
+    "lat": 25.078279,
+    "lng": 121.461665
+  },
+  {
+    "id": "nimby-fire_station-nwt-25",
+    "category": "fire_station",
+    "name": "第二大隊-林口分隊",
+    "subtype": "消防據點",
+    "address": "新北市林口區西林里中山路137號",
+    "lat": 25.078824,
+    "lng": 121.388389
+  },
+  {
+    "id": "nimby-fire_station-nwt-24",
+    "category": "fire_station",
+    "name": "第二大隊-泰山分隊",
+    "subtype": "消防據點",
+    "address": "新北市泰山區明志路二段188號",
+    "lat": 25.05006,
+    "lng": 121.427391
+  },
+  {
+    "id": "nimby-fire_station-nwt-14",
+    "category": "fire_station",
+    "name": "第二大隊-泰林中隊",
+    "subtype": "消防據點",
+    "address": "新北市泰山區明志路二段188號3樓",
+    "lat": 25.05006,
+    "lng": 121.427391
+  },
+  {
+    "id": "nimby-fire_station-nwt-18",
+    "category": "fire_station",
+    "name": "第二大隊-福營分隊",
+    "subtype": "消防據點",
+    "address": "新北市新莊區福營路279號",
+    "lat": 25.029572,
+    "lng": 121.427621
+  },
+  {
+    "id": "nimby-fire_station-nwt-17",
+    "category": "fire_station",
+    "name": "第二大隊-裕民分隊",
+    "subtype": "消防據點",
+    "address": "新北市新莊區裕民街136號",
+    "lat": 25.021885,
+    "lng": 121.417779
+  },
+  {
+    "id": "nimby-fire_station-nwt-21",
+    "category": "fire_station",
+    "name": "第二大隊-頭前分隊",
+    "subtype": "消防據點",
+    "address": "新北市新莊區幸福東路7號",
+    "lat": 25.049147,
+    "lng": 121.466995
+  },
+  {
+    "id": "nimby-fire_station-nwt-12",
+    "category": "fire_station",
+    "name": "第二救災救護大隊部",
+    "subtype": "消防據點",
+    "address": "新北市新莊區中正路170號5樓",
+    "lat": 25.035936,
+    "lng": 121.450991
+  },
+  {
+    "id": "nimby-fire_station-11",
+    "category": "fire_station",
+    "name": "興隆分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市文山區興隆二段86號",
+    "lat": 25.000031,
+    "lng": 121.548558
+  },
+  {
+    "id": "nimby-fire_station-16",
+    "category": "fire_station",
+    "name": "舊莊分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市南港區研究院路2段86號",
+    "lat": 25.045072,
+    "lng": 121.615285
+  },
+  {
+    "id": "nimby-fire_station-20",
+    "category": "fire_station",
+    "name": "莊敬分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市信義區松智路40號",
+    "lat": 25.029797,
+    "lng": 121.565219
+  },
+  {
+    "id": "nimby-fire_station-1",
+    "category": "fire_station",
+    "name": "華山分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市中正區北平東路1號",
+    "lat": 25.047266,
+    "lng": 121.520821
+  },
+  {
+    "id": "nimby-fire_station-7",
+    "category": "fire_station",
+    "name": "萬芳分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市文山區萬美街一段52號",
+    "lat": 25.002067,
+    "lng": 121.566449
+  },
+  {
+    "id": "nimby-fire_station-12",
+    "category": "fire_station",
+    "name": "金華分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市大安區愛國東路79巷13號",
+    "lat": 25.032499,
+    "lng": 121.527755
+  },
+  {
+    "id": "nimby-fire_station-44",
+    "category": "fire_station",
+    "name": "關渡分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市北投區知行路345號",
+    "lat": 25.123056,
+    "lng": 121.46667
+  },
+  {
+    "id": "nimby-fire_station-42",
+    "category": "fire_station",
+    "name": "陽明山分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市北投區勝利街1-2號",
+    "lat": 25.151573,
+    "lng": 121.546645
+  },
+  {
+    "id": "nimby-fire_station-5",
+    "category": "fire_station",
+    "name": "雙園分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市萬華區西藏路213-1號",
+    "lat": 25.028809,
+    "lng": 121.495495
+  },
+  {
+    "id": "nimby-fire_station-40",
+    "category": "fire_station",
+    "name": "雙溪分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市士林區至善路二段41號",
+    "lat": 25.09762,
+    "lng": 121.54468
+  },
+  {
+    "id": "nimby-fire_station-6",
+    "category": "fire_station",
+    "name": "龍山分隊",
+    "subtype": "消防分隊",
+    "address": "臺北市萬華區桂林路137號",
+    "lat": 25.038583,
+    "lng": 121.49933
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-10",
+    "category": "funeral",
+    "name": "三峽生命紀念館",
+    "subtype": "納骨塔",
+    "address": "新北市三峽區添福里添福81號",
+    "lat": 24.897105,
+    "lng": 121.375753
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-2",
+    "category": "funeral",
+    "name": "中和納骨堂",
+    "subtype": "納骨塔",
+    "address": "新北市中和區興南路3段52巷38號",
+    "lat": 24.979029,
+    "lng": 121.490222
+  },
+  {
+    "id": "nimby-funeral-cemetery-7",
+    "category": "funeral",
+    "name": "中山第一公墓",
+    "subtype": "列管公墓",
+    "address": "位於中山區，依地形分別位於劍潭山凌線步徑-劍南路之福山產業道路、北安路501巷101之1號右前方100公尺及通北街118巷左側水坡地",
+    "lat": 25.092592,
+    "lng": 121.542292
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-19",
+    "category": "funeral",
+    "name": "中幅納骨堂",
+    "subtype": "納骨塔",
+    "address": "新北市萬里區中幅里中幅路29-1號",
+    "lat": 25.166316,
+    "lng": 121.677795
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-5",
+    "category": "funeral",
+    "name": "五城花園公墓納骨塔",
+    "subtype": "納骨塔",
+    "address": "新北市新店區安康路3段808號",
+    "lat": 24.953245,
+    "lng": 121.493252
+  },
+  {
+    "id": "nimby-funeral-cemetery-31",
+    "category": "funeral",
+    "name": "信義示範公墓",
+    "subtype": "公墓",
+    "address": "位於大安區崇德街底",
+    "lat": 25.017757,
+    "lng": 121.564341
+  },
+  {
+    "id": "nimby-funeral-cemetery-11",
+    "category": "funeral",
+    "name": "內湖第七之一公墓",
+    "subtype": "列管公墓",
+    "address": "位於內湖區康樂街275巷右側產業道路上方",
+    "lat": 25.095657,
+    "lng": 121.62248
+  },
+  {
+    "id": "nimby-funeral-cemetery-10",
+    "category": "funeral",
+    "name": "內湖第七公墓",
+    "subtype": "列管公墓",
+    "address": "位於內湖區康樂街267之1號北天宮右上方",
+    "lat": 25.092609,
+    "lng": 121.624724
+  },
+  {
+    "id": "nimby-funeral-cemetery-9",
+    "category": "funeral",
+    "name": "內湖第三之一公墓",
+    "subtype": "列管公墓",
+    "address": "位於內湖區金龍寺往碧山露營場產業道路旁(電線杆61號旁有小路)",
+    "lat": 25.09934,
+    "lng": 121.572134
+  },
+  {
+    "id": "nimby-funeral-cemetery-8",
+    "category": "funeral",
+    "name": "內湖第三公墓",
+    "subtype": "列管公墓",
+    "address": "位於內湖區碧山露營場後山，福音山私人墓園下方約200公尺，與私地緊鄰。",
+    "lat": 25.104547,
+    "lng": 121.585316
+  },
+  {
+    "id": "nimby-funeral-cemetery-12",
+    "category": "funeral",
+    "name": "內湖第九公墓",
+    "subtype": "列管公墓",
+    "address": "鄰近內湖區陽光街、江南街與成功路3段",
+    "lat": 25.076986,
+    "lng": 121.582091
+  },
+  {
+    "id": "nimby-funeral-cemetery-14",
+    "category": "funeral",
+    "name": "北投第九公墓",
+    "subtype": "列管公墓",
+    "address": "頂湖公車站旁,東昇路116號旁進入約2400公尺",
+    "lat": 25.153302,
+    "lng": 121.531744
+  },
+  {
+    "id": "nimby-funeral-cemetery-13",
+    "category": "funeral",
+    "name": "北投第八公墓",
+    "subtype": "列管公墓",
+    "address": "位於北投泉源里登山路75號左側下方(由張公聖君廟進入,左手方有路可進入墓區)",
+    "lat": 25.150255,
+    "lng": 121.516318
+  },
+  {
+    "id": "nimby-funeral-cemetery-16",
+    "category": "funeral",
+    "name": "北投第十一公墓",
+    "subtype": "列管公墓",
+    "address": "仰道大道接菁山路接竹子湖路，位於北投區湖山里竹子湖路83號正前方200公尺處為陽明山國家公園規劃範圍,公車後山站。",
+    "lat": 25.189056,
+    "lng": 121.558265
+  },
+  {
+    "id": "nimby-funeral-cemetery-15",
+    "category": "funeral",
+    "name": "北投第十公墓",
+    "subtype": "列管公墓",
+    "address": "位於北投區湖山里竹子湖路30號正後方為陽明山國家公園規劃範圍",
+    "lat": 25.174159,
+    "lng": 121.535854
+  },
+  {
+    "id": "nimby-funeral-cemetery-24",
+    "category": "funeral",
+    "name": "南港第一公墓",
+    "subtype": "列管公墓",
+    "address": "位於南港忠孝東路7段臺鐵貨運服務所對面",
+    "lat": 25.054379,
+    "lng": 121.612211
+  },
+  {
+    "id": "nimby-funeral-cemetery-26",
+    "category": "funeral",
+    "name": "南港第九公墓",
+    "subtype": "列管公墓",
+    "address": "位於南港區研究院路3段161巷邊側山上",
+    "lat": 25.028448,
+    "lng": 121.617928
+  },
+  {
+    "id": "nimby-funeral-cemetery-25",
+    "category": "funeral",
+    "name": "南港第八公墓",
+    "subtype": "列管公墓",
+    "address": "位於南港區研究院路3段161巷邊側山上",
+    "lat": 25.032817,
+    "lng": 121.618557
+  },
+  {
+    "id": "nimby-funeral-cemetery-28",
+    "category": "funeral",
+    "name": "南港第十一公墓",
+    "subtype": "列管公墓",
+    "address": "位於南港區南深路19巷前方",
+    "lat": 25.038615,
+    "lng": 121.620535
+  },
+  {
+    "id": "nimby-funeral-cemetery-27",
+    "category": "funeral",
+    "name": "南港第十公墓",
+    "subtype": "列管公墓",
+    "address": "位於南港區研究院路4段50巷邊小徑山上",
+    "lat": 25.026871,
+    "lng": 121.60224
+  },
+  {
+    "id": "nimby-funeral-cemetery-19",
+    "category": "funeral",
+    "name": "古亭第十公墓",
+    "subtype": "列管公墓",
+    "address": "位於大安區基隆路3段155 巷底",
+    "lat": 25.013228,
+    "lng": 121.545572
+  },
+  {
+    "id": "nimby-funeral-cemetery-1",
+    "category": "funeral",
+    "name": "士林第一公墓",
+    "subtype": "列管公墓",
+    "address": "位於士林區福林路與至善路1段雙溪公園停車場旁(大理石廠旁至善路1段116巷進入)",
+    "lat": 25.098691,
+    "lng": 121.536248
+  },
+  {
+    "id": "nimby-funeral-cemetery-2",
+    "category": "funeral",
+    "name": "士林第三公墓",
+    "subtype": "列管公墓",
+    "address": "至善路3段336巷有一小廟前雙叉路天溪園停車場內約3公里)",
+    "lat": 25.136277,
+    "lng": 121.590241
+  },
+  {
+    "id": "nimby-funeral-cemetery-4",
+    "category": "funeral",
+    "name": "士林第五公墓",
+    "subtype": "列管公墓",
+    "address": "位於士林區永公路517號右側田園中央",
+    "lat": 25.139705,
+    "lng": 121.569065
+  },
+  {
+    "id": "nimby-funeral-cemetery-5",
+    "category": "funeral",
+    "name": "士林第八公墓",
+    "subtype": "列管公墓",
+    "address": "位於士林區士東路353巷旁,五顯中里堂對面",
+    "lat": 25.119136,
+    "lng": 121.541858
+  },
+  {
+    "id": "nimby-funeral-cemetery-6",
+    "category": "funeral",
+    "name": "士林第十一公墓",
+    "subtype": "列管公墓",
+    "address": "仰德大道進入,位於士林區永公路、菁山路交叉口,旁有球場。",
+    "lat": 25.142752,
+    "lng": 121.556443
+  },
+  {
+    "id": "nimby-funeral-cemetery-3",
+    "category": "funeral",
+    "name": "士林第四公墓",
+    "subtype": "列管公墓",
+    "address": "由明德樂園轉至善路3段71巷進入接平菁街,位於士林區平菁街43巷底",
+    "lat": 25.139705,
+    "lng": 121.577339
+  },
+  {
+    "id": "nimby-funeral-cemetery-18",
+    "category": "funeral",
+    "name": "大安第九公墓",
+    "subtype": "列管公墓",
+    "address": "位於大安區辛亥隧道北端右側第二殯儀館及自來水廠後方山坡地",
+    "lat": 25.014486,
+    "lng": 121.550332
+  },
+  {
+    "id": "nimby-funeral-cemetery-17",
+    "category": "funeral",
+    "name": "大安第六公墓",
+    "subtype": "列管公墓",
+    "address": "位於大安區崇德街底(崇德街125號進入)",
+    "lat": 25.022394,
+    "lng": 121.562231
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-14",
+    "category": "funeral",
+    "name": "孝恩納骨堂",
+    "subtype": "納骨塔",
+    "address": "新北市五股區孝義路80號",
+    "lat": 25.114565,
+    "lng": 121.449863
+  },
+  {
+    "id": "nimby-funeral-cemetery-29",
+    "category": "funeral",
+    "name": "富德公墓",
+    "subtype": "公墓",
+    "address": "文山區木柵路4段159巷130號",
+    "lat": 25.011365,
+    "lng": 121.580337
+  },
+  {
+    "id": "nimby-funeral-hall-2",
+    "category": "funeral",
+    "name": "富德靈骨樓",
+    "subtype": "納骨塔",
+    "address": "臺北市文山區木柵路五段43巷190號",
+    "lat": 25.011721,
+    "lng": 121.591378
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-11",
+    "category": "funeral",
+    "name": "弘道納骨塔",
+    "subtype": "納骨塔",
+    "address": "新北市三峽區弘道路7-3號",
+    "lat": 24.909667,
+    "lng": 121.337994
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-13",
+    "category": "funeral",
+    "name": "慈恩納骨塔",
+    "subtype": "納骨塔",
+    "address": "新北市八里區龍米路2段171巷1號",
+    "lat": 25.145396,
+    "lng": 121.433352
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-4",
+    "category": "funeral",
+    "name": "懷恩堂",
+    "subtype": "納骨塔",
+    "address": "新北市新店區翠峰路100-1號",
+    "lat": 24.93937,
+    "lng": 121.584348
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-18",
+    "category": "funeral",
+    "name": "懷恩堂",
+    "subtype": "納骨塔",
+    "address": "新北市雙溪區牡丹里中正路69-1號",
+    "lat": 25.041507,
+    "lng": 121.866189
+  },
+  {
+    "id": "nimby-funeral-hall-1",
+    "category": "funeral",
+    "name": "懷愛館",
+    "subtype": "殯儀館",
+    "address": "臺北市大安區辛亥路三段330號",
+    "lat": 25.015205,
+    "lng": 121.552287
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-3",
+    "category": "funeral",
+    "name": "懷親堂",
+    "subtype": "納骨塔",
+    "address": "新北市新店區翠峰路102號",
+    "lat": 24.93937,
+    "lng": 121.584348
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-1",
+    "category": "funeral",
+    "name": "新莊生命紀念館",
+    "subtype": "納骨塔",
+    "address": "新北市新莊區壽山路162-1號",
+    "lat": 25.031173,
+    "lng": 121.413962
+  },
+  {
+    "id": "nimby-funeral-cemetery-22",
+    "category": "funeral",
+    "name": "景美第五公墓",
+    "subtype": "列管公墓",
+    "address": "位於文山區福興路78巷上方",
+    "lat": 25.008059,
+    "lng": 121.552485
+  },
+  {
+    "id": "nimby-funeral-cemetery-23",
+    "category": "funeral",
+    "name": "景美第十三公墓",
+    "subtype": "列管公墓",
+    "address": "位於文山區辛亥路4段166巷上方",
+    "lat": 25.009154,
+    "lng": 121.553527
+  },
+  {
+    "id": "nimby-funeral-cemetery-21",
+    "category": "funeral",
+    "name": "木柵第九公墓",
+    "subtype": "列管公墓",
+    "address": "近博嘉國小旁、敦南山林社區",
+    "lat": 25.003702,
+    "lng": 121.575123
+  },
+  {
+    "id": "nimby-funeral-cemetery-20",
+    "category": "funeral",
+    "name": "木柵第六公墓",
+    "subtype": "列管公墓",
+    "address": "位於文山區貓空山區",
+    "lat": 24.971884,
+    "lng": 121.593766
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-8",
+    "category": "funeral",
+    "name": "樹林生命紀念館",
+    "subtype": "納骨塔",
+    "address": "新北市樹林區東佳路120號",
+    "lat": 24.980169,
+    "lng": 121.405147
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-7",
+    "category": "funeral",
+    "name": "樹林示範公墓納骨塔",
+    "subtype": "納骨塔",
+    "address": "新北市樹林區光興街400號",
+    "lat": 25.003151,
+    "lng": 121.406751
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-16",
+    "category": "funeral",
+    "name": "示範公墓懷恩堂",
+    "subtype": "納骨塔",
+    "address": "新北市三芝區圓山里八連溪頭25-1號",
+    "lat": 25.228436,
+    "lng": 121.532404
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-17",
+    "category": "funeral",
+    "name": "第一公墓納骨堂",
+    "subtype": "納骨塔",
+    "address": "新北市平溪區嶺腳里柴橋坑7號",
+    "lat": 25.030428,
+    "lng": 121.743902
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-12",
+    "category": "funeral",
+    "name": "聖賢祠",
+    "subtype": "納骨塔",
+    "address": "新北市淡水區中和里北勢子19-1號",
+    "lat": 25.223593,
+    "lng": 121.485698
+  },
+  {
+    "id": "nimby-funeral-crematorium-1",
+    "category": "funeral",
+    "name": "臺北市懷愛館火化場",
+    "subtype": "火葬場",
+    "address": "臺北市大安區辛亥路3段330號",
+    "lat": 25.01254,
+    "lng": 121.553124
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-15",
+    "category": "funeral",
+    "name": "金山第一公墓福緣納骨堂",
+    "subtype": "納骨塔",
+    "address": "新北市金山區磺港村社寮16-1號",
+    "lat": 25.228373,
+    "lng": 121.639194
+  },
+  {
+    "id": "nimby-funeral-cemetery-30",
+    "category": "funeral",
+    "name": "陽明山第一公墓",
+    "subtype": "公墓",
+    "address": "臺北市北投區泉源路220號",
+    "lat": 25.138695,
+    "lng": 121.527825
+  },
+  {
+    "id": "nimby-funeral-hall-4",
+    "category": "funeral",
+    "name": "陽明山臻愛樓",
+    "subtype": "殯儀館",
+    "address": "臺北市北投區泉源路220號",
+    "lat": 25.139104,
+    "lng": 121.523508
+  },
+  {
+    "id": "nimby-funeral-hall-3",
+    "category": "funeral",
+    "name": "陽明山靈骨塔",
+    "subtype": "納骨塔",
+    "address": "臺北市北投區泉源路220號",
+    "lat": 25.145536,
+    "lng": 121.524067
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-6",
+    "category": "funeral",
+    "name": "靈恩納骨塔",
+    "subtype": "納骨塔",
+    "address": "新北市土城區明德路1段371號",
+    "lat": 24.977811,
+    "lng": 121.456011
+  },
+  {
+    "id": "nimby-funeral-nwt-cemetery-9",
+    "category": "funeral",
+    "name": "鶯歌第一示範公墓暨納骨塔",
+    "subtype": "納骨塔",
+    "address": "新北市鶯歌區中正一路苑園巷1號",
+    "lat": 24.956413,
+    "lng": 121.364281
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-11",
+    "category": "gas_station",
+    "name": "三芝加油站",
+    "subtype": "加油站",
+    "address": "新北市三芝區埔頭里埔頭15號",
+    "lat": 25.2514,
+    "lng": 121.501364
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-4",
+    "category": "gas_station",
+    "name": "三詠加油站",
+    "subtype": "加油站",
+    "address": "新北市八里區中華路2段39號",
+    "lat": 25.150177,
+    "lng": 121.406179
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-14",
+    "category": "gas_station",
+    "name": "三重加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區中正北路237號",
+    "lat": 25.070934,
+    "lng": 121.474961
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-23",
+    "category": "gas_station",
+    "name": "三重重新路加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區重新路5段495號",
+    "lat": 25.048162,
+    "lng": 121.477151
+  },
+  {
+    "id": "nimby-gas_station-60",
+    "category": "gas_station",
+    "name": "中央北路站",
+    "subtype": "中油",
+    "address": "臺北市北投區中央北路四段584號",
+    "lat": 25.126931,
+    "lng": 121.46612
+  },
+  {
+    "id": "nimby-gas_station-10",
+    "category": "gas_station",
+    "name": "中崙站",
+    "subtype": "中油",
+    "address": "臺北市中山區八德路二段214號",
+    "lat": 25.046378,
+    "lng": 121.539617
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-15",
+    "category": "gas_station",
+    "name": "中正加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區中正北路305號",
+    "lat": 25.070934,
+    "lng": 121.474961
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-25",
+    "category": "gas_station",
+    "name": "二重加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區重新路5段652號",
+    "lat": 25.048162,
+    "lng": 121.477151
+  },
+  {
+    "id": "nimby-gas_station-34",
+    "category": "gas_station",
+    "name": "信義路站",
+    "subtype": "中油",
+    "address": "臺北市大安區信義路四段374號",
+    "lat": 25.032931,
+    "lng": 121.555453
+  },
+  {
+    "id": "nimby-gas_station-31",
+    "category": "gas_station",
+    "name": "光復北路站",
+    "subtype": "中油",
+    "address": "臺北市松山區光復北路9號",
+    "lat": 25.049054,
+    "lng": 121.558023
+  },
+  {
+    "id": "nimby-gas_station-40",
+    "category": "gas_station",
+    "name": "內湖站",
+    "subtype": "中油",
+    "address": "臺北市內湖區民權東路六段50號",
+    "lat": 25.068527,
+    "lng": 121.583972
+  },
+  {
+    "id": "nimby-gas_station-42",
+    "category": "gas_station",
+    "name": "內湖麗山街站",
+    "subtype": "中油",
+    "address": "臺北市內湖區內湖路一段362號",
+    "lat": 25.081262,
+    "lng": 121.571095
+  },
+  {
+    "id": "nimby-gas_station-65",
+    "category": "gas_station",
+    "name": "全國南港站",
+    "subtype": "全國",
+    "address": "臺北市南港區南港路三段49號",
+    "lat": 25.053291,
+    "lng": 121.590044
+  },
+  {
+    "id": "nimby-gas_station-24",
+    "category": "gas_station",
+    "name": "全國台北交流道站",
+    "subtype": "全國",
+    "address": "臺北市士林區重慶北路四段141號",
+    "lat": 25.082795,
+    "lng": 121.512039
+  },
+  {
+    "id": "nimby-gas_station-32",
+    "category": "gas_station",
+    "name": "全國撫遠街站",
+    "subtype": "全國",
+    "address": "臺北市松山區塔悠路99號",
+    "lat": 25.053865,
+    "lng": 121.570175
+  },
+  {
+    "id": "nimby-gas_station-49",
+    "category": "gas_station",
+    "name": "全國文德站",
+    "subtype": "全國",
+    "address": "臺北市內湖區民權東路六段10號",
+    "lat": 25.065662,
+    "lng": 121.575662
+  },
+  {
+    "id": "nimby-gas_station-55",
+    "category": "gas_station",
+    "name": "全國景美站",
+    "subtype": "全國",
+    "address": "臺北市文山區羅斯福路六段140號",
+    "lat": 24.996286,
+    "lng": 121.540696
+  },
+  {
+    "id": "nimby-gas_station-48",
+    "category": "gas_station",
+    "name": "全國民權站",
+    "subtype": "全國",
+    "address": "臺北市內湖區民權東路六段20號",
+    "lat": 25.066437,
+    "lng": 121.578342
+  },
+  {
+    "id": "nimby-gas_station-16",
+    "category": "gas_station",
+    "name": "全國洲美站",
+    "subtype": "全國",
+    "address": "臺北市士林區延平北路六段505號",
+    "lat": 25.093134,
+    "lng": 121.498262
+  },
+  {
+    "id": "nimby-gas_station-51",
+    "category": "gas_station",
+    "name": "全國港墘路站",
+    "subtype": "全國",
+    "address": "臺北市內湖區港墘路250號",
+    "lat": 25.074819,
+    "lng": 121.572453
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-6",
+    "category": "gas_station",
+    "name": "八仙加油站",
+    "subtype": "加油站",
+    "address": "新北市八里區龍米路1段51號",
+    "lat": 25.139055,
+    "lng": 121.448871
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-1",
+    "category": "gas_station",
+    "name": "八里加油站",
+    "subtype": "加油站",
+    "address": "新北市八里區中山路1段1號",
+    "lat": 25.15988,
+    "lng": 121.414356
+  },
+  {
+    "id": "nimby-gas_station-4",
+    "category": "gas_station",
+    "name": "勝利站",
+    "subtype": "勝利基金會",
+    "address": "臺北市大安區建國南路二段75之1號",
+    "lat": 25.030954,
+    "lng": 121.538143
+  },
+  {
+    "id": "nimby-gas_station-57",
+    "category": "gas_station",
+    "name": "北基世新站",
+    "subtype": "北基國際股份有限公司",
+    "address": "臺北市文山區景興路293號",
+    "lat": 24.989264,
+    "lng": 121.542478
+  },
+  {
+    "id": "nimby-gas_station-59",
+    "category": "gas_station",
+    "name": "北投站",
+    "subtype": "中油",
+    "address": "臺北市北投區承德路七段384號",
+    "lat": 25.119293,
+    "lng": 121.502265
+  },
+  {
+    "id": "nimby-gas_station-64",
+    "category": "gas_station",
+    "name": "南港站",
+    "subtype": "中油",
+    "address": "臺北市南港區南港路二段50號",
+    "lat": 25.054135,
+    "lng": 121.604548
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-28",
+    "category": "gas_station",
+    "name": "台亞三峽",
+    "subtype": "加油站",
+    "address": "新北市三峽區中正路1段307號",
+    "lat": 24.92297,
+    "lng": 121.370924
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-16",
+    "category": "gas_station",
+    "name": "台亞三重環河路加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區中興南街33-2號",
+    "lat": 25.044381,
+    "lng": 121.470198
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-19",
+    "category": "gas_station",
+    "name": "台亞三重自強路加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區自強路4段96號",
+    "lat": 25.078035,
+    "lng": 121.489902
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-3",
+    "category": "gas_station",
+    "name": "台亞八里加油站",
+    "subtype": "加油站",
+    "address": "新北市八里區中華路2段381號",
+    "lat": 25.150177,
+    "lng": 121.406179
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-2",
+    "category": "gas_station",
+    "name": "台亞八里台北港",
+    "subtype": "加油站",
+    "address": "新北市八里區中華路2段341號",
+    "lat": 25.150177,
+    "lng": 121.406179
+  },
+  {
+    "id": "nimby-gas_station-1",
+    "category": "gas_station",
+    "name": "台亞基河加油站",
+    "subtype": "台亞",
+    "address": "臺北市士林區承德路四段200號",
+    "lat": 25.087627,
+    "lng": 121.522013
+  },
+  {
+    "id": "nimby-gas_station-39",
+    "category": "gas_station",
+    "name": "台亞堤頂交流道加油站",
+    "subtype": "台亞",
+    "address": "臺北市內湖區舊宗路二段111號",
+    "lat": 25.069041,
+    "lng": 121.574954
+  },
+  {
+    "id": "nimby-gas_station-22",
+    "category": "gas_station",
+    "name": "台亞士林加油站",
+    "subtype": "台亞",
+    "address": "臺北市士林區中山北路五段570號",
+    "lat": 25.095594,
+    "lng": 121.528263
+  },
+  {
+    "id": "nimby-gas_station-58",
+    "category": "gas_station",
+    "name": "台亞承德站",
+    "subtype": "台亞",
+    "address": "臺北市北投區承德路七段303號",
+    "lat": 25.116759,
+    "lng": 121.50395
+  },
+  {
+    "id": "nimby-gas_station-12",
+    "category": "gas_station",
+    "name": "吉林路站",
+    "subtype": "中油",
+    "address": "臺北市中山區吉林路31號",
+    "lat": 25.050935,
+    "lng": 121.530172
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-22",
+    "category": "gas_station",
+    "name": "國園加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區重新路3段49號",
+    "lat": 25.061308,
+    "lng": 121.493402
+  },
+  {
+    "id": "nimby-gas_station-9",
+    "category": "gas_station",
+    "name": "基隆路站",
+    "subtype": "中油",
+    "address": "臺北市大安區基隆路二段162號",
+    "lat": 25.027693,
+    "lng": 121.555835
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-18",
+    "category": "gas_station",
+    "name": "堤頂加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區自強路4段34號",
+    "lat": 25.078035,
+    "lng": 121.489902
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-12",
+    "category": "gas_station",
+    "name": "大嘉好加油站",
+    "subtype": "加油站",
+    "address": "新北市三芝區錫板里海尾14-32號",
+    "lat": 25.254383,
+    "lng": 121.485883
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-29",
+    "category": "gas_station",
+    "name": "大埔加油站",
+    "subtype": "加油站",
+    "address": "新北市三峽區中正路2段165號",
+    "lat": 24.915324,
+    "lng": 121.366091
+  },
+  {
+    "id": "nimby-gas_station-62",
+    "category": "gas_station",
+    "name": "大業站",
+    "subtype": "車容坊",
+    "address": "臺北市北投區大度路2號",
+    "lat": 25.121553,
+    "lng": 121.498516
+  },
+  {
+    "id": "nimby-gas_station-13",
+    "category": "gas_station",
+    "name": "大直站",
+    "subtype": "中油",
+    "address": "臺北市中山區明水路661號",
+    "lat": 25.084318,
+    "lng": 121.550569
+  },
+  {
+    "id": "nimby-gas_station-50",
+    "category": "gas_station",
+    "name": "安康加油加氣站",
+    "subtype": "中油",
+    "address": "臺北市內湖區安康路282號",
+    "lat": 25.064115,
+    "lng": 121.605885
+  },
+  {
+    "id": "nimby-gas_station-8",
+    "category": "gas_station",
+    "name": "富陽街站",
+    "subtype": "中油",
+    "address": "臺北市大安區富陽街129號",
+    "lat": 25.019121,
+    "lng": 121.556906
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-24",
+    "category": "gas_station",
+    "name": "山隆興隆加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區重新路5段628號",
+    "lat": 25.048162,
+    "lng": 121.477151
+  },
+  {
+    "id": "nimby-gas_station-44",
+    "category": "gas_station",
+    "name": "康寧站",
+    "subtype": "康寧",
+    "address": "臺北市內湖區康寧路三段30號",
+    "lat": 25.071932,
+    "lng": 121.608402
+  },
+  {
+    "id": "nimby-gas_station-29",
+    "category": "gas_station",
+    "name": "復興北路站",
+    "subtype": "中油",
+    "address": "臺北市松山區復興北路31號",
+    "lat": 25.049583,
+    "lng": 121.544388
+  },
+  {
+    "id": "nimby-gas_station-63",
+    "category": "gas_station",
+    "name": "忠孝東路站",
+    "subtype": "中油",
+    "address": "臺北市信義區忠孝東路五段69號",
+    "lat": 25.041392,
+    "lng": 121.566937
+  },
+  {
+    "id": "nimby-gas_station-52",
+    "category": "gas_station",
+    "name": "政大站",
+    "subtype": "政大",
+    "address": "臺北市文山區指南路一段53號",
+    "lat": 24.98784,
+    "lng": 121.570812
+  },
+  {
+    "id": "nimby-gas_station-21",
+    "category": "gas_station",
+    "name": "文林路站",
+    "subtype": "中油",
+    "address": "臺北市士林區文林路100號",
+    "lat": 25.087504,
+    "lng": 121.526107
+  },
+  {
+    "id": "nimby-gas_station-43",
+    "category": "gas_station",
+    "name": "新明路加油站",
+    "subtype": "中油",
+    "address": "臺北市內湖區新明路305號",
+    "lat": 25.056958,
+    "lng": 121.584928
+  },
+  {
+    "id": "nimby-gas_station-14",
+    "category": "gas_station",
+    "name": "新生北路站",
+    "subtype": "中油",
+    "address": "臺北市中山區新生北路二段71號",
+    "lat": 25.056549,
+    "lng": 121.528046
+  },
+  {
+    "id": "nimby-gas_station-6",
+    "category": "gas_station",
+    "name": "新生南路站",
+    "subtype": "中油",
+    "address": "臺北市大安區仁愛路三段1號",
+    "lat": 25.038483,
+    "lng": 121.533191
+  },
+  {
+    "id": "nimby-gas_station-53",
+    "category": "gas_station",
+    "name": "木柵站",
+    "subtype": "中油",
+    "address": "臺北市文山區木柵路三段2號",
+    "lat": 24.988353,
+    "lng": 121.564227
+  },
+  {
+    "id": "nimby-gas_station-72",
+    "category": "gas_station",
+    "name": "東易站",
+    "subtype": "東易",
+    "address": "臺北市內湖區堤頂大道2段191號",
+    "lat": 25.077705,
+    "lng": 121.568531
+  },
+  {
+    "id": "nimby-gas_station-41",
+    "category": "gas_station",
+    "name": "東湖站",
+    "subtype": "中油",
+    "address": "臺北市內湖區康寧路三段225號",
+    "lat": 25.067503,
+    "lng": 121.611908
+  },
+  {
+    "id": "nimby-gas_station-28",
+    "category": "gas_station",
+    "name": "松山機場站",
+    "subtype": "中油",
+    "address": "臺北市松山區敦化北路342之1號",
+    "lat": 25.062606,
+    "lng": 121.550581
+  },
+  {
+    "id": "nimby-gas_station-33",
+    "category": "gas_station",
+    "name": "松山路站",
+    "subtype": "中油",
+    "address": "臺北市信義區松山路480號",
+    "lat": 25.039807,
+    "lng": 121.577553
+  },
+  {
+    "id": "nimby-gas_station-38",
+    "category": "gas_station",
+    "name": "林森北路站",
+    "subtype": "中油",
+    "address": "臺北市中正區林森北路11號",
+    "lat": 25.045865,
+    "lng": 121.523976
+  },
+  {
+    "id": "nimby-gas_station-27",
+    "category": "gas_station",
+    "name": "柑園濱江站",
+    "subtype": "柑園股份有限公司",
+    "address": "臺北市中山區濱江街195號",
+    "lat": 25.072731,
+    "lng": 121.539524
+  },
+  {
+    "id": "nimby-gas_station-68",
+    "category": "gas_station",
+    "name": "桂林路站",
+    "subtype": "中油",
+    "address": "臺北市萬華區桂林路53號",
+    "lat": 25.038262,
+    "lng": 121.5035
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-17",
+    "category": "gas_station",
+    "name": "楓林加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區仁美街2號",
+    "lat": 25.07859,
+    "lng": 121.486452
+  },
+  {
+    "id": "nimby-gas_station-35",
+    "category": "gas_station",
+    "name": "榮耀大直橋加油加氣站",
+    "subtype": "榮耀能源",
+    "address": "臺北市中山區濱江街333號",
+    "lat": 25.072484,
+    "lng": 121.547671
+  },
+  {
+    "id": "nimby-gas_station-2",
+    "category": "gas_station",
+    "name": "民權西路站",
+    "subtype": "中油",
+    "address": "臺北市大同區民權西路194號",
+    "lat": 25.062763,
+    "lng": 121.514236
+  },
+  {
+    "id": "nimby-gas_station-30",
+    "category": "gas_station",
+    "name": "民生東路站",
+    "subtype": "中油",
+    "address": "臺北市松山區三民路126號",
+    "lat": 25.059477,
+    "lng": 121.563888
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-30",
+    "category": "gas_station",
+    "name": "民盛加油站",
+    "subtype": "加油站",
+    "address": "新北市三峽區中正路2段362號",
+    "lat": 24.915324,
+    "lng": 121.366091
+  },
+  {
+    "id": "nimby-gas_station-37",
+    "category": "gas_station",
+    "name": "汀州路站",
+    "subtype": "中油",
+    "address": "臺北市中正區汀州路三段1號",
+    "lat": 25.020688,
+    "lng": 121.525921
+  },
+  {
+    "id": "nimby-gas_station-17",
+    "category": "gas_station",
+    "name": "濱江大直橋加油加氣站",
+    "subtype": "中油",
+    "address": "臺北市松山區濱江街373號",
+    "lat": 25.072668,
+    "lng": 121.551578
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-5",
+    "category": "gas_station",
+    "name": "獅子頭加油站",
+    "subtype": "加油站",
+    "address": "新北市八里區龍米路1段50號",
+    "lat": 25.139055,
+    "lng": 121.448871
+  },
+  {
+    "id": "nimby-gas_station-67",
+    "category": "gas_station",
+    "name": "環河南路站",
+    "subtype": "中油",
+    "address": "臺北市萬華區環河南路二段274之2及117之1號",
+    "lat": 25.032506,
+    "lng": 121.491388
+  },
+  {
+    "id": "nimby-gas_station-61",
+    "category": "gas_station",
+    "name": "百齡四路加油加氣站",
+    "subtype": "中油",
+    "address": "臺北市北投區承德路六段427號",
+    "lat": 25.107987,
+    "lng": 121.511123
+  },
+  {
+    "id": "nimby-gas_station-26",
+    "category": "gas_station",
+    "name": "石牌愛心站",
+    "subtype": "晶叡",
+    "address": "臺北市北投區承德路七段139號",
+    "lat": 25.112527,
+    "lng": 121.508732
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-27",
+    "category": "gas_station",
+    "name": "碧華加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區溪尾街268號",
+    "lat": 25.078133,
+    "lng": 121.490123
+  },
+  {
+    "id": "nimby-gas_station-18",
+    "category": "gas_station",
+    "name": "社子站",
+    "subtype": "中油",
+    "address": "臺北市士林區重慶北路四段198號",
+    "lat": 25.085098,
+    "lng": 121.511742
+  },
+  {
+    "id": "nimby-gas_station-19",
+    "category": "gas_station",
+    "name": "福林站",
+    "subtype": "中油",
+    "address": "臺北市士林區中山北路五段465號",
+    "lat": 25.092428,
+    "lng": 121.527545
+  },
+  {
+    "id": "nimby-gas_station-56",
+    "category": "gas_station",
+    "name": "福華站",
+    "subtype": "金台",
+    "address": "臺北市文山區興隆路二段244巷1號",
+    "lat": 25.000878,
+    "lng": 121.553941
+  },
+  {
+    "id": "nimby-gas_station-45",
+    "category": "gas_station",
+    "name": "紫陽站",
+    "subtype": "紫陽",
+    "address": "臺北市內湖區文德路206號",
+    "lat": 25.078334,
+    "lng": 121.583443
+  },
+  {
+    "id": "nimby-gas_station-46",
+    "category": "gas_station",
+    "name": "統一精工內湖一站",
+    "subtype": "統一精工",
+    "address": "臺北市內湖區新明路92號",
+    "lat": 25.05964,
+    "lng": 121.5895
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-9",
+    "category": "gas_station",
+    "name": "經國北海加油站",
+    "subtype": "加油站",
+    "address": "新北市三芝區北海路2段167號",
+    "lat": 25.26146,
+    "lng": 121.500877
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-10",
+    "category": "gas_station",
+    "name": "經國南海加油站",
+    "subtype": "加油站",
+    "address": "新北市三芝區北海路2段168號",
+    "lat": 25.26146,
+    "lng": 121.500877
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-13",
+    "category": "gas_station",
+    "name": "聯華三重交流道",
+    "subtype": "加油站",
+    "address": "新北市三重區三和路4段81-1號",
+    "lat": 25.067691,
+    "lng": 121.500648
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-refill-1",
+    "category": "gas_station",
+    "name": "聯華三重光復路加氣站",
+    "subtype": "加氣站",
+    "address": "新北市三重區光復路2段168-1號",
+    "lat": 25.05251,
+    "lng": 121.4721
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-refill-2",
+    "category": "gas_station",
+    "name": "聯華五股加油加氣站",
+    "subtype": "加氣站",
+    "address": "新北市五股區成泰路二段250號",
+    "lat": 25.081926,
+    "lng": 121.437285
+  },
+  {
+    "id": "nimby-gas_station-73",
+    "category": "gas_station",
+    "name": "至善加油站",
+    "subtype": "全宏",
+    "address": "臺北市士林區至善路二段101號",
+    "lat": 25.098005,
+    "lng": 121.545643
+  },
+  {
+    "id": "nimby-gas_station-23",
+    "category": "gas_station",
+    "name": "芝山站",
+    "subtype": "同宏",
+    "address": "臺北市士林區至誠路二段40號",
+    "lat": 25.101921,
+    "lng": 121.528746
+  },
+  {
+    "id": "nimby-gas_station-36",
+    "category": "gas_station",
+    "name": "莒光路站",
+    "subtype": "中油",
+    "address": "臺北市中正區莒光路2號",
+    "lat": 25.031433,
+    "lng": 121.507317
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-21",
+    "category": "gas_station",
+    "name": "菜寮加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區重新路3段157號",
+    "lat": 25.061308,
+    "lng": 121.493402
+  },
+  {
+    "id": "nimby-gas_station-69",
+    "category": "gas_station",
+    "name": "華中站",
+    "subtype": "山隆",
+    "address": "臺北市萬華區萬大路388號",
+    "lat": 25.021892,
+    "lng": 121.498697
+  },
+  {
+    "id": "nimby-gas_station-70",
+    "category": "gas_station",
+    "name": "萬大站",
+    "subtype": "山隆",
+    "address": "臺北市萬華區萬大路207號",
+    "lat": 25.027158,
+    "lng": 121.500611
+  },
+  {
+    "id": "nimby-gas_station-71",
+    "category": "gas_station",
+    "name": "萬隆站",
+    "subtype": "中油",
+    "address": "臺北市文山區興隆路一段13號",
+    "lat": 25.004524,
+    "lng": 121.539315
+  },
+  {
+    "id": "nimby-gas_station-66",
+    "category": "gas_station",
+    "name": "西湖站",
+    "subtype": "中油",
+    "address": "臺北市內湖區內湖路一段59號",
+    "lat": 25.08506,
+    "lng": 121.55997
+  },
+  {
+    "id": "nimby-gas_station-54",
+    "category": "gas_station",
+    "name": "辛亥站",
+    "subtype": "車容坊",
+    "address": "臺北市文山區辛亥路四段100號",
+    "lat": 25.006099,
+    "lng": 121.557829
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-26",
+    "category": "gas_station",
+    "name": "重陽橋加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區集賢路72號",
+    "lat": 25.08619,
+    "lng": 121.482386
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-20",
+    "category": "gas_station",
+    "name": "重陽路加油站",
+    "subtype": "加油站",
+    "address": "新北市三重區忠孝路1段1號",
+    "lat": 25.072074,
+    "lng": 121.490054
+  },
+  {
+    "id": "nimby-gas_station-5",
+    "category": "gas_station",
+    "name": "金山南路站",
+    "subtype": "中油",
+    "address": "臺北市大安區金山南路二段77號",
+    "lat": 25.031481,
+    "lng": 121.527195
+  },
+  {
+    "id": "nimby-gas_station-25",
+    "category": "gas_station",
+    "name": "關渡大業站",
+    "subtype": "富叡",
+    "address": "臺北市北投區大業路157號",
+    "lat": 25.124487,
+    "lng": 121.498677
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-8",
+    "category": "gas_station",
+    "name": "關渡橋加油站",
+    "subtype": "加油站",
+    "address": "新北市八里區龍米路2段72-1號",
+    "lat": 25.145396,
+    "lng": 121.433352
+  },
+  {
+    "id": "nimby-gas_station-15",
+    "category": "gas_station",
+    "name": "降2元加油加氣站",
+    "subtype": "鈉叡",
+    "address": "臺北市北投區承德路六段359號",
+    "lat": 25.105738,
+    "lng": 121.511391
+  },
+  {
+    "id": "nimby-gas_station-7",
+    "category": "gas_station",
+    "name": "陽光市民站",
+    "subtype": "陽光基金會",
+    "address": "臺北市大安區建國南路一段57之1號",
+    "lat": 25.044402,
+    "lng": 121.536596
+  },
+  {
+    "id": "nimby-gas_station-11",
+    "category": "gas_station",
+    "name": "陽光建北站",
+    "subtype": "陽光基金會",
+    "address": "臺北市中山區建國北路三段91之1號",
+    "lat": 25.065592,
+    "lng": 121.53649
+  },
+  {
+    "id": "nimby-gas_station-20",
+    "category": "gas_station",
+    "name": "陽明山站",
+    "subtype": "中油",
+    "address": "臺北市士林區格致路3號",
+    "lat": 25.135525,
+    "lng": 121.54577
+  },
+  {
+    "id": "nimby-gas_station-47",
+    "category": "gas_station",
+    "name": "麗馳站",
+    "subtype": "麗馳",
+    "address": "臺北市內湖區舊宗路二段133號",
+    "lat": 25.069781,
+    "lng": 121.574987
+  },
+  {
+    "id": "nimby-gas_station-3",
+    "category": "gas_station",
+    "name": "龍安站",
+    "subtype": "中油",
+    "address": "臺北市大安區和平東路二段2號",
+    "lat": 25.02571,
+    "lng": 121.535316
+  },
+  {
+    "id": "nimby-gas_station-nwt-gas-7",
+    "category": "gas_station",
+    "name": "龍形加油站",
+    "subtype": "加油站",
+    "address": "新北市八里區龍米路2段150號",
+    "lat": 25.157944,
+    "lng": 121.43505
+  },
+  {
+    "id": "nimby-hospital-tpe-25",
+    "category": "hospital",
+    "name": "三軍總醫院北投分院附設民眾診療服務處",
+    "subtype": "醫院",
+    "address": "臺北市北投區新民路60號、中和街250號1至4樓、永興路二段2號1至2樓",
+    "lat": 25.139805,
+    "lng": 121.509701
+  },
+  {
+    "id": "nimby-hospital-tpe-8",
+    "category": "hospital",
+    "name": "三軍總醫院松山分院附設民眾診療服務處",
+    "subtype": "醫院",
+    "address": "臺北市松山區健康路131號",
+    "lat": 25.05394,
+    "lng": 121.557704
+  },
+  {
+    "id": "nimby-hospital-tpe-31",
+    "category": "hospital",
+    "name": "三軍總醫院附設民眾診療服務處",
+    "subtype": "醫院",
+    "address": "臺北市內湖區成功路二段325號；臺北市中正區汀州路3段40號",
+    "lat": 25.0718,
+    "lng": 121.591982
+  },
+  {
+    "id": "nimby-hospital-tpe-33",
+    "category": "hospital",
+    "name": "中國醫藥大學附設醫院臺北分院",
+    "subtype": "醫院",
+    "address": "臺北市內湖區內湖路二段360號、362號",
+    "lat": 25.082125,
+    "lng": 121.5906
+  },
+  {
+    "id": "nimby-hospital-tpe-14",
+    "category": "hospital",
+    "name": "中山醫療社團法人中山醫院",
+    "subtype": "醫院",
+    "address": "臺北市大安區仁愛路四段112巷11號、臺北市仁愛路四段112巷12號",
+    "lat": 25.036552,
+    "lng": 121.549711
+  },
+  {
+    "id": "nimby-hospital-tpe-16",
+    "category": "hospital",
+    "name": "中心診所醫療財團法人中心綜合醫院",
+    "subtype": "醫院",
+    "address": "臺北市大安區忠孝東路四段77號",
+    "lat": 25.041865,
+    "lng": 121.54733
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-17",
+    "category": "hospital",
+    "name": "仁愛醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市樹林區文化街9號",
+    "lat": 24.989016,
+    "lng": 121.417064
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-4",
+    "category": "hospital",
+    "name": "佛教慈濟醫療財團法人台北慈濟醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市新店區建國路289號",
+    "lat": 24.975724,
+    "lng": 121.54057
+  },
+  {
+    "id": "nimby-hospital-tpe-7",
+    "category": "hospital",
+    "name": "協和婦女醫院",
+    "subtype": "醫院",
+    "address": "臺北市中山區松江路85巷5號1，2，3，4樓、93巷6號1，2，4樓",
+    "lat": 25.050273,
+    "lng": 121.533943
+  },
+  {
+    "id": "nimby-hospital-tpe-11",
+    "category": "hospital",
+    "name": "博仁綜合醫院",
+    "subtype": "醫院",
+    "address": "臺北市松山區光復北路66號、68號地下一層、68號、68號2至7樓、68號2樓之1至7樓之1、68號2樓之2至7樓之2",
+    "lat": 25.049904,
+    "lng": 121.557695
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-2",
+    "category": "hospital",
+    "name": "台灣基督長老教會馬偕醫療財團法人淡水馬偕紀念醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市淡水區民生路45號",
+    "lat": 25.138295,
+    "lng": 121.466165
+  },
+  {
+    "id": "nimby-hospital-tpe-6",
+    "category": "hospital",
+    "name": "台灣基督長老教會馬偕醫療財團法人馬偕兒童醫院",
+    "subtype": "醫院",
+    "address": "臺北市中山區中山北路2段92號",
+    "lat": 25.058884,
+    "lng": 121.522558
+  },
+  {
+    "id": "nimby-hospital-tpe-5",
+    "category": "hospital",
+    "name": "台灣基督長老教會馬偕醫療財團法人馬偕紀念醫院",
+    "subtype": "醫院",
+    "address": "臺北市中山區中山北路2段92號",
+    "lat": 25.058884,
+    "lng": 121.522558
+  },
+  {
+    "id": "nimby-hospital-tpe-22",
+    "category": "hospital",
+    "name": "同仁院醫療財團法人萬華醫院",
+    "subtype": "醫院",
+    "address": "臺北市萬華區中華路二段606巷6號",
+    "lat": 25.02405,
+    "lng": 121.509826
+  },
+  {
+    "id": "nimby-hospital-tpe-15",
+    "category": "hospital",
+    "name": "國泰醫療財團法人國泰綜合醫院",
+    "subtype": "醫院",
+    "address": "臺北市大安區仁愛路四段266巷6號，280號",
+    "lat": 25.037178,
+    "lng": 121.552801
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-10",
+    "category": "hospital",
+    "name": "國泰醫療財團法人汐止國泰綜合醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市汐止區建成路59巷2號",
+    "lat": 25.072593,
+    "lng": 121.661169
+  },
+  {
+    "id": "nimby-hospital-tpe-1",
+    "category": "hospital",
+    "name": "國立台灣大學醫學院附設醫院",
+    "subtype": "醫院",
+    "address": "臺北市中正區中山南路7、8號；常德街1號",
+    "lat": 25.035539,
+    "lng": 121.518343
+  },
+  {
+    "id": "nimby-hospital-tpe-2",
+    "category": "hospital",
+    "name": "國立臺灣大學醫學院附設醫院兒童醫院",
+    "subtype": "醫院",
+    "address": "臺北市中正區中山南路8號",
+    "lat": 25.044343,
+    "lng": 121.518751
+  },
+  {
+    "id": "nimby-hospital-tpe-19",
+    "category": "hospital",
+    "name": "國立臺灣大學醫學院附設醫院北護分院",
+    "subtype": "醫院",
+    "address": "臺北市萬華區康定路37號、臺北市萬華區內江街87號、臺北市萬華區內江街89號 (文教大樓1樓及供應樓1至2樓)",
+    "lat": 25.042229,
+    "lng": 121.502551
+  },
+  {
+    "id": "nimby-hospital-tpe-13",
+    "category": "hospital",
+    "name": "國立臺灣大學醫學院附設醫院癌醫中心分院",
+    "subtype": "醫院",
+    "address": "臺北市大安區基隆路 3段155巷57號",
+    "lat": 25.014496,
+    "lng": 121.543916
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-14",
+    "category": "hospital",
+    "name": "國立臺灣大學醫學院附設醫院金山分院",
+    "subtype": "急救責任醫院",
+    "address": "新北市金山區五湖里玉爐路7號",
+    "lat": 25.219664,
+    "lng": 121.628422
+  },
+  {
+    "id": "nimby-hospital-tpe-12",
+    "category": "hospital",
+    "name": "培靈醫院",
+    "subtype": "醫院",
+    "address": "臺北市松山區八德路四段355號",
+    "lat": 25.049401,
+    "lng": 121.568282
+  },
+  {
+    "id": "nimby-hospital-tpe-10",
+    "category": "hospital",
+    "name": "基督復臨安息日會醫療財團法人臺安醫院",
+    "subtype": "醫院",
+    "address": "臺北市松山區八德路二段424、426號",
+    "lat": 25.047588,
+    "lng": 121.544484
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-12",
+    "category": "hospital",
+    "name": "天主教耕莘醫療財團法人永和耕莘醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市永和區中興街80號",
+    "lat": 25.011765,
+    "lng": 121.517292
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-5",
+    "category": "hospital",
+    "name": "天主教耕莘醫療財團法人耕莘醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市新店區中正路362號",
+    "lat": 24.991222,
+    "lng": 121.533878
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-13",
+    "category": "hospital",
+    "name": "天主教耕莘醫療財團法人耕莘醫院安康院區",
+    "subtype": "急救責任醫院",
+    "address": "新北市新店區車子路15號",
+    "lat": 24.957198,
+    "lng": 121.507262
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-19",
+    "category": "hospital",
+    "name": "宏仁醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市三重區水漾路一段158號",
+    "lat": 25.048614,
+    "lng": 121.486065
+  },
+  {
+    "id": "nimby-hospital-tpe-17",
+    "category": "hospital",
+    "name": "宏恩醫療財團法人宏恩綜合醫院",
+    "subtype": "醫院",
+    "address": "臺北市大安區仁愛路四段71巷1號、仁愛路四段61號、仁愛路四段91巷16號",
+    "lat": 25.038496,
+    "lng": 121.547029
+  },
+  {
+    "id": "nimby-hospital-tpe-32",
+    "category": "hospital",
+    "name": "康寧醫療財團法人康寧醫院",
+    "subtype": "醫院",
+    "address": "臺北市內湖區成功路五段420巷26號",
+    "lat": 25.075952,
+    "lng": 121.608779
+  },
+  {
+    "id": "nimby-hospital-tpe-34",
+    "category": "hospital",
+    "name": "德威國際牙醫口腔醫院",
+    "subtype": "醫院",
+    "address": "臺北市內湖區內湖路一段659號1樓",
+    "lat": 25.080562,
+    "lng": 121.575186
+  },
+  {
+    "id": "nimby-hospital-tpe-28",
+    "category": "hospital",
+    "name": "振興醫療財團法人振興醫院",
+    "subtype": "醫院",
+    "address": "臺北市北投區振興街45號",
+    "lat": 25.117543,
+    "lng": 121.522401
+  },
+  {
+    "id": "nimby-hospital-tpe-24",
+    "category": "hospital",
+    "name": "新光醫療財團法人新光吳火獅紀念醫院",
+    "subtype": "醫院",
+    "address": "臺北市士林區文昌路95號及士商路51號、51號2樓、51號3樓、51號4樓、51號5樓、51號6樓、51號7樓、53號、55號、57號、臺北市士林區基河路252號1樓",
+    "lat": 25.096241,
+    "lng": 121.520289
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-7",
+    "category": "hospital",
+    "name": "新北市立土城醫院（委託長庚醫療財團法人興建經營）",
+    "subtype": "急救責任醫院",
+    "address": "新北市土城區金城路2段6號",
+    "lat": 24.98338,
+    "lng": 121.457005
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-11",
+    "category": "hospital",
+    "name": "新北市立聯合醫院（三重院區）",
+    "subtype": "急救責任醫院",
+    "address": "新北市三重區新北大道一段3號",
+    "lat": 25.061396,
+    "lng": 121.485054
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-18",
+    "category": "hospital",
+    "name": "新泰綜合醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市新莊區新樹路176號",
+    "lat": 25.033151,
+    "lng": 121.440879
+  },
+  {
+    "id": "nimby-hospital-tpe-36",
+    "category": "hospital",
+    "name": "景美醫院",
+    "subtype": "醫院",
+    "address": "臺北市文山區羅斯福路六段280號、文山區育英街2巷18號、文山區羅斯福路六段276巷1號1樓、文山區萬慶街18號1樓",
+    "lat": 24.990019,
+    "lng": 121.540533
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-16",
+    "category": "hospital",
+    "name": "瑞芳礦工醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市瑞芳區一坑路71之2號",
+    "lat": 25.10935,
+    "lng": 121.803763
+  },
+  {
+    "id": "nimby-hospital-tpe-18",
+    "category": "hospital",
+    "name": "秀傳醫院",
+    "subtype": "醫院",
+    "address": "臺北市大安區光復南路116巷1、3、5號1至4樓及地下1樓",
+    "lat": 25.043112,
+    "lng": 121.556862
+  },
+  {
+    "id": "nimby-hospital-tpe-30",
+    "category": "hospital",
+    "name": "臺北市北投健康管理醫院",
+    "subtype": "醫院",
+    "address": "臺北市北投區中和街2號",
+    "lat": 25.137585,
+    "lng": 121.503706
+  },
+  {
+    "id": "nimby-hospital-tpe-4",
+    "category": "hospital",
+    "name": "臺北市立聯合醫院",
+    "subtype": "醫院",
+    "address": "臺北市大同區鄭州路145號",
+    "lat": 25.050692,
+    "lng": 121.508887
+  },
+  {
+    "id": "nimby-hospital-tpe-35",
+    "category": "hospital",
+    "name": "臺北市立萬芳醫院-委託臺北醫學大學辦理",
+    "subtype": "醫院",
+    "address": "臺北市文山區興隆路三段111號",
+    "lat": 25.000306,
+    "lng": 121.55833
+  },
+  {
+    "id": "nimby-hospital-tpe-27",
+    "category": "hospital",
+    "name": "臺北市立關渡醫院─委託臺北榮民總醫院經營",
+    "subtype": "醫院",
+    "address": "臺北市北投區知行路225巷12號",
+    "lat": 25.120188,
+    "lng": 121.466358
+  },
+  {
+    "id": "nimby-hospital-tpe-26",
+    "category": "hospital",
+    "name": "臺北榮民總醫院",
+    "subtype": "醫院",
+    "address": "臺北市北投區石牌路二段201號、322號",
+    "lat": 25.119182,
+    "lng": 121.519166
+  },
+  {
+    "id": "nimby-hospital-tpe-23",
+    "category": "hospital",
+    "name": "臺北醫學大學附設醫院",
+    "subtype": "醫院",
+    "address": "臺北市信義區吳興街２５2號、250號",
+    "lat": 25.026638,
+    "lng": 121.563638
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-9",
+    "category": "hospital",
+    "name": "行天宮醫療志業醫療財團法人恩主公醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市三峽區復興路399號",
+    "lat": 24.935727,
+    "lng": 121.374495
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-15",
+    "category": "hospital",
+    "name": "衛生福利部樂生醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市新莊區中正路794號",
+    "lat": 25.040574,
+    "lng": 121.463029
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-8",
+    "category": "hospital",
+    "name": "衛生福利部臺北醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市新莊區思源路127號",
+    "lat": 25.059585,
+    "lng": 121.459739
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-3",
+    "category": "hospital",
+    "name": "衛生福利部雙和醫院（委託臺北醫學大學興建經營）",
+    "subtype": "急救責任醫院",
+    "address": "新北市中和區中正路291號",
+    "lat": 24.995453,
+    "lng": 121.485323
+  },
+  {
+    "id": "nimby-hospital-tpe-20",
+    "category": "hospital",
+    "name": "西園醫療社團法人西園醫院",
+    "subtype": "醫院",
+    "address": "臺北市萬華區西園路二段266、268、270、272、276號、185、187、189號",
+    "lat": 25.027788,
+    "lng": 121.49454
+  },
+  {
+    "id": "nimby-hospital-tpe-21",
+    "category": "hospital",
+    "name": "財團法人台灣省私立台北仁濟院附設仁濟醫院",
+    "subtype": "醫院",
+    "address": "臺北市萬華區廣州街200、243號",
+    "lat": 25.036427,
+    "lng": 121.504233
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-6",
+    "category": "hospital",
+    "name": "輔仁大學學校財團法人輔仁大學附設醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市泰山區貴子路69號",
+    "lat": 25.040951,
+    "lng": 121.427685
+  },
+  {
+    "id": "nimby-hospital-tpe-3",
+    "category": "hospital",
+    "name": "郵政醫院（委託中英醫療社團法人經營）",
+    "subtype": "醫院",
+    "address": "臺北市中正區福州街14號",
+    "lat": 25.028749,
+    "lng": 121.518698
+  },
+  {
+    "id": "nimby-hospital-nwt-hospital-1",
+    "category": "hospital",
+    "name": "醫療財團法人徐元智先生醫藥基金會亞東紀念醫院",
+    "subtype": "急救責任醫院",
+    "address": "新北市板橋區南雅南路2段21號",
+    "lat": 24.999525,
+    "lng": 121.452955
+  },
+  {
+    "id": "nimby-hospital-tpe-29",
+    "category": "hospital",
+    "name": "醫療財團法人辜公亮基金會和信治癌中心醫院",
+    "subtype": "醫院",
+    "address": "臺北市北投區立德路125號",
+    "lat": 25.128341,
+    "lng": 121.472011
+  },
+  {
+    "id": "nimby-hospital-tpe-9",
+    "category": "hospital",
+    "name": "長庚醫療財團法人台北長庚紀念醫院",
+    "subtype": "醫院",
+    "address": "號(暫未開放)、197號(暫未開放)、臺北市松山區敦化北路199巷6號、 臺北市松山區民生東路三段130巷9號2、3、B1、B2樓、臺北市松山區南京東路3段337號5、6、9、10樓",
+    "lat": 25.050232,
+    "lng": 121.548556
+  },
+  {
+    "id": "nimby-incinerator-1",
+    "category": "incinerator",
+    "name": "內湖垃圾焚化廠",
+    "subtype": "焚化廠",
+    "address": "臺北市內湖區安康路290號",
+    "lat": 25.062766,
+    "lng": 121.603567
+  },
+  {
+    "id": "nimby-incinerator-3",
+    "category": "incinerator",
+    "name": "北投垃圾焚化廠",
+    "subtype": "焚化廠",
+    "address": "臺北市北投區洲美街271號",
+    "lat": 25.108094,
+    "lng": 121.500444
+  },
+  {
+    "id": "nimby-incinerator-nwt-incinerator-1",
+    "category": "incinerator",
+    "name": "新北市八里垃圾焚化廠",
+    "subtype": "焚化廠",
+    "address": "新北市八里區中山路三段409號",
+    "lat": 25.138167,
+    "lng": 121.374088
+  },
+  {
+    "id": "nimby-incinerator-nwt-incinerator-3",
+    "category": "incinerator",
+    "name": "新北市新店垃圾焚化廠",
+    "subtype": "焚化廠",
+    "address": "新北市新店區薏仁坑路自強巷1號",
+    "lat": 24.959182,
+    "lng": 121.496657
+  },
+  {
+    "id": "nimby-incinerator-nwt-incinerator-2",
+    "category": "incinerator",
+    "name": "新北市樹林垃圾焚化廠",
+    "subtype": "焚化廠",
+    "address": "新北市樹林區中山路三段212號",
+    "lat": 24.973205,
+    "lng": 121.396396
+  },
+  {
+    "id": "nimby-incinerator-2",
+    "category": "incinerator",
+    "name": "木柵垃圾焚化廠",
+    "subtype": "焚化廠",
+    "address": "臺北市文山區木柵路五段53號",
+    "lat": 25.005823,
+    "lng": 121.587653
+  },
+  {
+    "id": "nimby-religion-216",
+    "category": "religion",
+    "name": "?頭福德祠",
+    "subtype": "道教",
+    "address": "臺北市內湖區內湖里內湖路2段450號前",
+    "lat": 25.083587,
+    "lng": 121.592544
+  },
+  {
+    "id": "nimby-religion-242",
+    "category": "religion",
+    "name": "一德福德宮",
+    "subtype": "道教",
+    "address": "臺北市北投區一德里中央北路4段515巷3弄16-1號",
+    "lat": 25.128154,
+    "lng": 121.469327
+  },
+  {
+    "id": "nimby-religion-45",
+    "category": "religion",
+    "name": "一心寺",
+    "subtype": "佛教",
+    "address": "臺北市大安區龍圖里建國南路2段11巷6號",
+    "lat": 25.032784,
+    "lng": 121.538361
+  },
+  {
+    "id": "nimby-religion-33",
+    "category": "religion",
+    "name": "三張犁福佑宮",
+    "subtype": "道教",
+    "address": "臺北市信義區三犁里信義路5段150巷18之1號",
+    "lat": 25.027959,
+    "lng": 121.568997
+  },
+  {
+    "id": "nimby-religion-230",
+    "category": "religion",
+    "name": "三教山清靈宮",
+    "subtype": "道教",
+    "address": "臺北市內湖區內溝里康樂街236之6號",
+    "lat": 25.087869,
+    "lng": 121.622414
+  },
+  {
+    "id": "nimby-religion-157",
+    "category": "religion",
+    "name": "上清宮",
+    "subtype": "道教",
+    "address": "臺北市北投區大屯里復興三路230巷29號",
+    "lat": 25.152462,
+    "lng": 121.505086
+  },
+  {
+    "id": "nimby-religion-253",
+    "category": "religion",
+    "name": "下塔悠福德爺宮",
+    "subtype": "道教",
+    "address": "臺北市中山區金泰里敬業三路196號",
+    "lat": 25.077881,
+    "lng": 121.556584
+  },
+  {
+    "id": "nimby-religion-308",
+    "category": "religion",
+    "name": "中坡福壽宮",
+    "subtype": "道教",
+    "address": "臺北市信義區福德街221巷14號",
+    "lat": 25.036141,
+    "lng": 121.585219
+  },
+  {
+    "id": "nimby-religion-293",
+    "category": "religion",
+    "name": "中崙福順宮",
+    "subtype": "道教",
+    "address": "臺北市松山區中正里南京東路3段303巷8弄臨10號",
+    "lat": 25.052835,
+    "lng": 121.547465
+  },
+  {
+    "id": "nimby-religion-243",
+    "category": "religion",
+    "name": "中嶽殿",
+    "subtype": "道教",
+    "address": "臺北市中山區大佳里民族東路115號",
+    "lat": 25.068302,
+    "lng": 121.538349
+  },
+  {
+    "id": "nimby-religion-67",
+    "category": "religion",
+    "name": "九府仙師廟",
+    "subtype": "道教",
+    "address": "臺北市中山區集英里民權西路70巷31、33號",
+    "lat": 25.061542,
+    "lng": 121.520153
+  },
+  {
+    "id": "nimby-religion-145",
+    "category": "religion",
+    "name": "九蓮寺",
+    "subtype": "道教",
+    "address": "臺北市士林區臨溪里劍南路203巷6號",
+    "lat": 25.099,
+    "lng": 121.555381
+  },
+  {
+    "id": "nimby-religion-44",
+    "category": "religion",
+    "name": "九龍蓮社",
+    "subtype": "佛教",
+    "address": "臺北市大安區德安里四維路52巷1之1及3號",
+    "lat": 25.035133,
+    "lng": 121.547781
+  },
+  {
+    "id": "nimby-religion-260",
+    "category": "religion",
+    "name": "二二八公園福德宮",
+    "subtype": "道教",
+    "address": "臺北市中正區黎明里懷寧街107號",
+    "lat": 25.041152,
+    "lng": 121.514086
+  },
+  {
+    "id": "nimby-religion-302",
+    "category": "religion",
+    "name": "代天府北行宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區華江里和平西路3段302巷3弄19號",
+    "lat": 25.034985,
+    "lng": 121.492345
+  },
+  {
+    "id": "nimby-religion-32",
+    "category": "religion",
+    "name": "代天殿靈雲宮",
+    "subtype": "道教",
+    "address": "臺北市信義區三犁里信義路5段150巷22弄43號",
+    "lat": 25.027587,
+    "lng": 121.571112
+  },
+  {
+    "id": "nimby-religion-256",
+    "category": "religion",
+    "name": "佛樺靜舍",
+    "subtype": "佛教",
+    "address": "臺北市北投區湖山里湖底路20-7號",
+    "lat": 25.147785,
+    "lng": 121.537932
+  },
+  {
+    "id": "nimby-religion-258",
+    "category": "religion",
+    "name": "信義天后宮",
+    "subtype": "道教",
+    "address": "臺北市信義區泰和里吳興街600巷臨68號",
+    "lat": 25.019492,
+    "lng": 121.570393
+  },
+  {
+    "id": "nimby-religion-101",
+    "category": "religion",
+    "name": "先天道院",
+    "subtype": "一貫道",
+    "address": "臺北市萬華區孝德里寶興街188巷2號",
+    "lat": 25.023332,
+    "lng": 121.495105
+  },
+  {
+    "id": "nimby-religion-232",
+    "category": "religion",
+    "name": "光淨寺",
+    "subtype": "佛教",
+    "address": "臺北市文山區明興里興隆路4段1巷88號",
+    "lat": 24.99116,
+    "lng": 121.559792
+  },
+  {
+    "id": "nimby-religion-94",
+    "category": "religion",
+    "name": "光華寺",
+    "subtype": "佛教",
+    "address": "臺北市中正區螢雪里水源路157號",
+    "lat": 25.02392,
+    "lng": 121.515527
+  },
+  {
+    "id": "nimby-religion-303",
+    "category": "religion",
+    "name": "內湖公?庄武身開漳聖王廟",
+    "subtype": "道教",
+    "address": "臺北市內湖區內湖路3段256巷8號",
+    "lat": 25.091377,
+    "lng": 121.586472
+  },
+  {
+    "id": "nimby-religion-178",
+    "category": "religion",
+    "name": "內湖承天宮",
+    "subtype": "道教",
+    "address": "臺北市內湖區西康里文湖街21巷93號",
+    "lat": 25.092202,
+    "lng": 121.560544
+  },
+  {
+    "id": "nimby-religion-133",
+    "category": "religion",
+    "name": "共和宮",
+    "subtype": "道教",
+    "address": "臺北市士林區社新里社子街117號",
+    "lat": 25.088243,
+    "lng": 121.505259
+  },
+  {
+    "id": "nimby-religion-312",
+    "category": "religion",
+    "name": "凌振宮",
+    "subtype": "道教",
+    "address": "臺北市文山區華興里木柵路1段191巷54號",
+    "lat": 24.988436,
+    "lng": 121.551116
+  },
+  {
+    "id": "nimby-religion-24",
+    "category": "religion",
+    "name": "劍童廟",
+    "subtype": "道教",
+    "address": "臺北市松山區復勢里八德路3段199巷1號",
+    "lat": 25.048462,
+    "lng": 121.556386
+  },
+  {
+    "id": "nimby-religion-112",
+    "category": "religion",
+    "name": "助順將軍廟",
+    "subtype": "道教",
+    "address": "臺北市萬華區萬壽里康定路9、11、13號",
+    "lat": 25.045859,
+    "lng": 121.503346
+  },
+  {
+    "id": "nimby-religion-283",
+    "category": "religion",
+    "name": "北天宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區柳鄉里桂林路246巷30號",
+    "lat": 25.037162,
+    "lng": 121.493224
+  },
+  {
+    "id": "nimby-religion-161",
+    "category": "religion",
+    "name": "北投代天府",
+    "subtype": "道教",
+    "address": "臺北市北投區大同里豐年路1段35之1號",
+    "lat": 25.133903,
+    "lng": 121.497698
+  },
+  {
+    "id": "nimby-religion-172",
+    "category": "religion",
+    "name": "北投區廣福宮",
+    "subtype": "道教",
+    "address": "臺北市北投區中庸里大同街臨329之3號",
+    "lat": 25.140565,
+    "lng": 121.499307
+  },
+  {
+    "id": "nimby-religion-259",
+    "category": "religion",
+    "name": "北投天保宮",
+    "subtype": "道教",
+    "address": "臺北市北投區秀山里中和街446巷74號",
+    "lat": 25.1467,
+    "lng": 121.495913
+  },
+  {
+    "id": "nimby-religion-149",
+    "category": "religion",
+    "name": "北投天寶聖道宮",
+    "subtype": "道教",
+    "address": "臺北市北投區林泉里幽雅路杏林巷5之1號",
+    "lat": 25.138255,
+    "lng": 121.518943
+  },
+  {
+    "id": "nimby-religion-314",
+    "category": "religion",
+    "name": "北投磺田福佑宮",
+    "subtype": "道教",
+    "address": "臺北市北投區中庸里大業路667巷臨8號",
+    "lat": 25.137571,
+    "lng": 121.49982
+  },
+  {
+    "id": "nimby-religion-300",
+    "category": "religion",
+    "name": "北投集福宮",
+    "subtype": "道教",
+    "address": "臺北市北投區清江里磺港路68號",
+    "lat": 25.132016,
+    "lng": 121.503243
+  },
+  {
+    "id": "nimby-religion-246",
+    "category": "religion",
+    "name": "北投龍雲寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區林泉里幽雅路杏林巷3-6號",
+    "lat": 25.137844,
+    "lng": 121.517976
+  },
+  {
+    "id": "nimby-religion-106",
+    "category": "religion",
+    "name": "北門口福聚宮",
+    "subtype": "道教",
+    "address": "臺北市大同區玉泉里延平北路1段68號",
+    "lat": 25.051625,
+    "lng": 121.511813
+  },
+  {
+    "id": "nimby-religion-175",
+    "category": "religion",
+    "name": "南港慈雲寺",
+    "subtype": "道教",
+    "address": "臺北市南港區中研里福山街44巷15弄1號",
+    "lat": 25.045243,
+    "lng": 121.617296
+  },
+  {
+    "id": "nimby-religion-231",
+    "category": "religion",
+    "name": "南港聖德宮",
+    "subtype": "道教",
+    "address": "臺北市南港區九如里研究院路4段162巷6號",
+    "lat": 25.021632,
+    "lng": 121.59024
+  },
+  {
+    "id": "nimby-religion-15",
+    "category": "religion",
+    "name": "台北佛教蓮社",
+    "subtype": "佛教",
+    "address": "臺北市松山區東光里南京東路5段59巷29弄4號",
+    "lat": 25.05295,
+    "lng": 121.559553
+  },
+  {
+    "id": "nimby-religion-307",
+    "category": "religion",
+    "name": "台北保仁宮",
+    "subtype": "道教",
+    "address": "臺北市大同區至聖里承德路3段214巷9號",
+    "lat": 25.071541,
+    "lng": 121.517576
+  },
+  {
+    "id": "nimby-religion-77",
+    "category": "religion",
+    "name": "台北保霞宮",
+    "subtype": "道教",
+    "address": "臺北市中山區中庄里松江路226巷21號",
+    "lat": 25.058558,
+    "lng": 121.531282
+  },
+  {
+    "id": "nimby-religion-264",
+    "category": "religion",
+    "name": "台北協天宮",
+    "subtype": "道教",
+    "address": "臺北市大同區斯文里大龍街89-1號",
+    "lat": 25.067151,
+    "lng": 121.516113
+  },
+  {
+    "id": "nimby-religion-274",
+    "category": "religion",
+    "name": "台北南港慈岩宮",
+    "subtype": "道教",
+    "address": "臺北市南港區九如里研究院路3段161巷12號",
+    "lat": 25.025916,
+    "lng": 121.61521
+  },
+  {
+    "id": "nimby-religion-255",
+    "category": "religion",
+    "name": "台北地藏禪寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區福安里延平北路7段189號",
+    "lat": 25.099622,
+    "lng": 121.491412
+  },
+  {
+    "id": "nimby-religion-16",
+    "category": "religion",
+    "name": "台北天后宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區西門里成都路51號",
+    "lat": 25.042765,
+    "lng": 121.506325
+  },
+  {
+    "id": "nimby-religion-254",
+    "category": "religion",
+    "name": "台北市內湖區碧霞宮",
+    "subtype": "道教",
+    "address": "臺北市內湖區碧山里碧山路29號",
+    "lat": 25.094087,
+    "lng": 121.588696
+  },
+  {
+    "id": "nimby-religion-315",
+    "category": "religion",
+    "name": "台北市北投區洲美三王宮",
+    "subtype": "道教",
+    "address": "臺北市北投區洲美里福美路199號",
+    "lat": 25.100281,
+    "lng": 121.505584
+  },
+  {
+    "id": "nimby-religion-211",
+    "category": "religion",
+    "name": "台北市北投至妙寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區泉源里泉源路241之2號",
+    "lat": 25.149869,
+    "lng": 121.531115
+  },
+  {
+    "id": "nimby-religion-75",
+    "category": "religion",
+    "name": "台北市圓明宮",
+    "subtype": "道教",
+    "address": "臺北市中山區集英里中山北路2段128巷3之2號",
+    "lat": 25.061826,
+    "lng": 121.521908
+  },
+  {
+    "id": "nimby-religion-63",
+    "category": "religion",
+    "name": "台北市圓玄學社",
+    "subtype": "佛教",
+    "address": "臺北市中山區中央里長春路163巷18號",
+    "lat": 25.055528,
+    "lng": 121.533587
+  },
+  {
+    "id": "nimby-religion-174",
+    "category": "religion",
+    "name": "台北市士林區合誠宮",
+    "subtype": "道教",
+    "address": "臺北市士林區平等里平菁街106巷6之1號",
+    "lat": 25.13049,
+    "lng": 121.576302
+  },
+  {
+    "id": "nimby-religion-143",
+    "category": "religion",
+    "name": "台北市士林承德福德宮",
+    "subtype": "道教",
+    "address": "臺北市士林區承德里劍潭路40號",
+    "lat": 25.083877,
+    "lng": 121.522286
+  },
+  {
+    "id": "nimby-religion-187",
+    "category": "religion",
+    "name": "台北市大安區福安宮",
+    "subtype": "道教",
+    "address": "臺北市大安區虎嘯里臥龍街61號",
+    "lat": 25.022122,
+    "lng": 121.547503
+  },
+  {
+    "id": "nimby-religion-118",
+    "category": "religion",
+    "name": "台北市大慈佛社",
+    "subtype": "佛教",
+    "address": "臺北市文山區華興里試院路4巷22號",
+    "lat": 24.989508,
+    "lng": 121.550428
+  },
+  {
+    "id": "nimby-religion-247",
+    "category": "religion",
+    "name": "台北市天竺寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區林泉里幽雅路杏林巷3-7號",
+    "lat": 25.13768,
+    "lng": 121.518103
+  },
+  {
+    "id": "nimby-religion-208",
+    "category": "religion",
+    "name": "台北市文山區溝子口福德宮",
+    "subtype": "道教",
+    "address": "臺北市文山區試院里木柵路1段59巷1號",
+    "lat": 24.986929,
+    "lng": 121.545893
+  },
+  {
+    "id": "nimby-religion-281",
+    "category": "religion",
+    "name": "台北市文山區頂公館福德宮",
+    "subtype": "道教",
+    "address": "臺北市文山區萬年里公館街44之1號",
+    "lat": 25.005452,
+    "lng": 121.537721
+  },
+  {
+    "id": "nimby-religion-68",
+    "category": "religion",
+    "name": "台北市文昌宮",
+    "subtype": "道教",
+    "address": "臺北市中山區集英里民生西路45巷9號",
+    "lat": 25.059235,
+    "lng": 121.520995
+  },
+  {
+    "id": "nimby-religion-206",
+    "category": "religion",
+    "name": "台北市松山五分埔福德宮",
+    "subtype": "道教",
+    "address": "臺北市信義區四育里虎林街47之3號",
+    "lat": 25.047651,
+    "lng": 121.576708
+  },
+  {
+    "id": "nimby-religion-297",
+    "category": "religion",
+    "name": "台北市聖安宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區和德里西園路2段372巷16號",
+    "lat": 25.025422,
+    "lng": 121.491025
+  },
+  {
+    "id": "nimby-religion-155",
+    "category": "religion",
+    "name": "台北市關渡玉女宮",
+    "subtype": "道教",
+    "address": "臺北市北投區關渡里大度路3段301巷222號",
+    "lat": 25.11745,
+    "lng": 121.463806
+  },
+  {
+    "id": "nimby-religion-8",
+    "category": "religion",
+    "name": "台北府城隍廟",
+    "subtype": "道教",
+    "address": "臺北市松山區慈祐里虎林街3號",
+    "lat": 25.049512,
+    "lng": 121.576193
+  },
+  {
+    "id": "nimby-religion-266",
+    "category": "religion",
+    "name": "台北慈光廟",
+    "subtype": "道教",
+    "address": "臺北市內湖區蘆洲里民權東路6段206巷143弄113號",
+    "lat": 25.041897,
+    "lng": 121.504278
+  },
+  {
+    "id": "nimby-religion-164",
+    "category": "religion",
+    "name": "台北慈惠堂",
+    "subtype": "道教",
+    "address": "臺北市北投區立農里吉利街27號",
+    "lat": 25.118202,
+    "lng": 121.504994
+  },
+  {
+    "id": "nimby-religion-233",
+    "category": "religion",
+    "name": "台北文山興安宮",
+    "subtype": "道教",
+    "address": "臺北市文山區興安里仙岩路16巷64號",
+    "lat": 24.996379,
+    "lng": 121.55021
+  },
+  {
+    "id": "nimby-religion-115",
+    "category": "religion",
+    "name": "台北朝天宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區和平里雙園街27號",
+    "lat": 25.029503,
+    "lng": 121.494669
+  },
+  {
+    "id": "nimby-religion-261",
+    "category": "religion",
+    "name": "台北神德宮",
+    "subtype": "道教",
+    "address": "臺北市中山區大佳里濱江街180巷13號",
+    "lat": 25.068927,
+    "lng": 121.538177
+  },
+  {
+    "id": "nimby-religion-126",
+    "category": "religion",
+    "name": "台北護國延平宮",
+    "subtype": "道教",
+    "address": "臺北市內湖區金瑞里內湖路3段348巷6號",
+    "lat": 25.091412,
+    "lng": 121.583455
+  },
+  {
+    "id": "nimby-religion-109",
+    "category": "religion",
+    "name": "台北霞海城隍廟",
+    "subtype": "道教",
+    "address": "臺北市大同區永樂里迪化街1段61號",
+    "lat": 25.055618,
+    "lng": 121.510143
+  },
+  {
+    "id": "nimby-religion-134",
+    "category": "religion",
+    "name": "吉祥寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區東山里東山路25巷81弄40號",
+    "lat": 25.123355,
+    "lng": 121.54145
+  },
+  {
+    "id": "nimby-religion-249",
+    "category": "religion",
+    "name": "吉福宮",
+    "subtype": "道教",
+    "address": "臺北市信義區松隆里松山路臨679-1號",
+    "lat": 25.03531,
+    "lng": 121.58179
+  },
+  {
+    "id": "nimby-religion-50",
+    "category": "religion",
+    "name": "和德祠",
+    "subtype": "道教",
+    "address": "臺北市大同區永樂里甘谷街42號",
+    "lat": 25.052834,
+    "lng": 121.510615
+  },
+  {
+    "id": "nimby-religion-144",
+    "category": "religion",
+    "name": "啟明佛寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區仁勇里大西路54號",
+    "lat": 25.091027,
+    "lng": 121.524722
+  },
+  {
+    "id": "nimby-religion-286",
+    "category": "religion",
+    "name": "圓山藥師寺",
+    "subtype": "佛教",
+    "address": "臺北市中山區中山北路4段1巷1弄6號旁",
+    "lat": 25.07991,
+    "lng": 121.527723
+  },
+  {
+    "id": "nimby-religion-137",
+    "category": "religion",
+    "name": "圓明寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區臨溪里劍南路203巷1號",
+    "lat": 25.099419,
+    "lng": 121.556215
+  },
+  {
+    "id": "nimby-religion-71",
+    "category": "religion",
+    "name": "圓通巖",
+    "subtype": "佛教",
+    "address": "臺北市中山區劍潭里中山北路4段1巷1弄3號",
+    "lat": 25.081526,
+    "lng": 121.528768
+  },
+  {
+    "id": "nimby-religion-70",
+    "category": "religion",
+    "name": "地藏庵",
+    "subtype": "佛教",
+    "address": "臺北市中山區圓山里玉門街11號",
+    "lat": 25.072048,
+    "lng": 121.520597
+  },
+  {
+    "id": "nimby-religion-185",
+    "category": "religion",
+    "name": "坤元宮",
+    "subtype": "道教",
+    "address": "臺北市南港區三重里三重路79巷8弄2之1號",
+    "lat": 25.060359,
+    "lng": 121.613221
+  },
+  {
+    "id": "nimby-religion-236",
+    "category": "religion",
+    "name": "坤天亭",
+    "subtype": "道教",
+    "address": "臺北市士林區富洲里延平北路8段96巷15號",
+    "lat": 25.106453,
+    "lng": 121.483515
+  },
+  {
+    "id": "nimby-religion-139",
+    "category": "religion",
+    "name": "報恩寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區福林里中山北路5段102號",
+    "lat": 25.085126,
+    "lng": 121.526202
+  },
+  {
+    "id": "nimby-religion-136",
+    "category": "religion",
+    "name": "士林街福德宮",
+    "subtype": "道教",
+    "address": "臺北市士林區義信里大南路138號",
+    "lat": 25.090013,
+    "lng": 121.522787
+  },
+  {
+    "id": "nimby-religion-238",
+    "category": "religion",
+    "name": "夏教養聖堂",
+    "subtype": "其他",
+    "address": "臺北市大安區民輝里建國南路1段44巷7號",
+    "lat": 25.044083,
+    "lng": 121.535799
+  },
+  {
+    "id": "nimby-religion-43",
+    "category": "religion",
+    "name": "大安車層景福宮",
+    "subtype": "道教",
+    "address": "臺北市大安區華聲里延吉街77號",
+    "lat": 25.044104,
+    "lng": 121.553931
+  },
+  {
+    "id": "nimby-religion-72",
+    "category": "religion",
+    "name": "大忠宮",
+    "subtype": "佛教",
+    "address": "臺北市中山區劍潭里中山北路4段71巷2弄臨5號",
+    "lat": 25.080488,
+    "lng": 121.526329
+  },
+  {
+    "id": "nimby-religion-23",
+    "category": "religion",
+    "name": "大橋頭福德廟",
+    "subtype": "道教",
+    "address": "臺北市大同區景星里迪化街2段22號",
+    "lat": 25.063959,
+    "lng": 121.50938
+  },
+  {
+    "id": "nimby-religion-239",
+    "category": "religion",
+    "name": "大龍峒福壽宮",
+    "subtype": "道教",
+    "address": "臺北市大同區重慶里敦煌路臨二之一號",
+    "lat": 25.074896,
+    "lng": 121.520839
+  },
+  {
+    "id": "nimby-religion-240",
+    "category": "religion",
+    "name": "天佛禪寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區林泉里溫泉路150-1號",
+    "lat": 25.139088,
+    "lng": 121.513322
+  },
+  {
+    "id": "nimby-religion-228",
+    "category": "religion",
+    "name": "天寶聖道宮",
+    "subtype": "道教",
+    "address": "臺北市信義區松隆里松山路664之10號",
+    "lat": 25.028183,
+    "lng": 121.57919
+  },
+  {
+    "id": "nimby-religion-61",
+    "category": "religion",
+    "name": "天恩宮",
+    "subtype": "一貫道",
+    "address": "臺北市文山區指南里指南路3段38巷37之2號",
+    "lat": 24.970379,
+    "lng": 121.592152
+  },
+  {
+    "id": "nimby-religion-140",
+    "category": "religion",
+    "name": "天母三玉宮",
+    "subtype": "道教",
+    "address": "臺北市士林區天福里天母東路6號",
+    "lat": 25.118043,
+    "lng": 121.530691
+  },
+  {
+    "id": "nimby-religion-275",
+    "category": "religion",
+    "name": "天達堂",
+    "subtype": "一貫道",
+    "address": "臺北市南港區九如里研究院路3段25巷8號",
+    "lat": 25.02642,
+    "lng": 121.620014
+  },
+  {
+    "id": "nimby-religion-215",
+    "category": "religion",
+    "name": "太陽堂",
+    "subtype": "道教",
+    "address": "臺北市內湖區碧山里碧山路2號",
+    "lat": 25.086619,
+    "lng": 121.59132
+  },
+  {
+    "id": "nimby-religion-2",
+    "category": "religion",
+    "name": "妙光寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區福林里至善路1段138巷24弄8號",
+    "lat": 25.095436,
+    "lng": 121.539618
+  },
+  {
+    "id": "nimby-religion-7",
+    "category": "religion",
+    "name": "妙法寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區溪山里至善路3段307號",
+    "lat": 25.123453,
+    "lng": 121.58704
+  },
+  {
+    "id": "nimby-religion-114",
+    "category": "religion",
+    "name": "妙覺精舍",
+    "subtype": "佛教",
+    "address": "臺北市萬華區和平里雙園街21巷50號",
+    "lat": 25.030613,
+    "lng": 121.495276
+  },
+  {
+    "id": "nimby-religion-159",
+    "category": "religion",
+    "name": "安國寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區大屯里復興三路101巷10號",
+    "lat": 25.147077,
+    "lng": 121.503577
+  },
+  {
+    "id": "nimby-religion-123",
+    "category": "religion",
+    "name": "富南宮",
+    "subtype": "道教",
+    "address": "臺北市南港區新富里研究院路1段112、114號",
+    "lat": 25.051842,
+    "lng": 121.615857
+  },
+  {
+    "id": "nimby-religion-91",
+    "category": "religion",
+    "name": "寶藏巖",
+    "subtype": "佛教",
+    "address": "臺北市中正區水源里汀州路3段230巷23號",
+    "lat": 25.010461,
+    "lng": 121.533143
+  },
+  {
+    "id": "nimby-religion-267",
+    "category": "religion",
+    "name": "屈原宮",
+    "subtype": "道教",
+    "address": "臺北市北投區洲美里洲美街122號",
+    "lat": 25.099653,
+    "lng": 121.50551
+  },
+  {
+    "id": "nimby-religion-188",
+    "category": "religion",
+    "name": "峰碧山圓覺寺",
+    "subtype": "佛教",
+    "address": "臺北市內湖區碧山里碧山路39號",
+    "lat": 25.097654,
+    "lng": 121.590796
+  },
+  {
+    "id": "nimby-religion-19",
+    "category": "religion",
+    "name": "巖清寺",
+    "subtype": "佛教",
+    "address": "臺北市萬華區銘德里環河南路3段203號",
+    "lat": 25.021441,
+    "lng": 121.492327
+  },
+  {
+    "id": "nimby-religion-48",
+    "category": "religion",
+    "name": "平光寺",
+    "subtype": "佛教",
+    "address": "臺北市大同區重慶里敦煌路78號",
+    "lat": 25.075662,
+    "lng": 121.51775
+  },
+  {
+    "id": "nimby-religion-285",
+    "category": "religion",
+    "name": "廣明寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區社園里延平北路6段116巷13號",
+    "lat": 25.08963,
+    "lng": 121.507835
+  },
+  {
+    "id": "nimby-religion-167",
+    "category": "religion",
+    "name": "彌陀寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區泉源里東昇路3號",
+    "lat": 25.144561,
+    "lng": 121.521117
+  },
+  {
+    "id": "nimby-religion-282",
+    "category": "religion",
+    "name": "後山坡福德爺廟",
+    "subtype": "道教",
+    "address": "臺北市南港區成福里東新街170巷臨1號",
+    "lat": 25.04592,
+    "lng": 121.592721
+  },
+  {
+    "id": "nimby-religion-210",
+    "category": "religion",
+    "name": "恆光禪寺",
+    "subtype": "佛教",
+    "address": "臺北市內湖區碧山里碧山路44之6號",
+    "lat": 25.106217,
+    "lng": 121.589184
+  },
+  {
+    "id": "nimby-religion-99",
+    "category": "religion",
+    "name": "慈光寺",
+    "subtype": "佛教",
+    "address": "臺北市文山區萬芳里萬芳路26巷5號",
+    "lat": 24.995332,
+    "lng": 121.569146
+  },
+  {
+    "id": "nimby-religion-117",
+    "category": "religion",
+    "name": "慈善總堂",
+    "subtype": "道教",
+    "address": "臺北市南港區中研里研究院路2段83號",
+    "lat": 25.038712,
+    "lng": 121.617669
+  },
+  {
+    "id": "nimby-religion-4",
+    "category": "religion",
+    "name": "慈悟寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區天母里中山北路7段219巷167號",
+    "lat": 25.133651,
+    "lng": 121.532523
+  },
+  {
+    "id": "nimby-religion-170",
+    "category": "religion",
+    "name": "慈航寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區秀山里中和街456號",
+    "lat": 25.145171,
+    "lng": 121.496139
+  },
+  {
+    "id": "nimby-religion-212",
+    "category": "religion",
+    "name": "慈諴宮",
+    "subtype": "道教",
+    "address": "臺北市士林區義信里大南路84號",
+    "lat": 25.089521,
+    "lng": 121.524683
+  },
+  {
+    "id": "nimby-religion-90",
+    "category": "religion",
+    "name": "慈雲寺",
+    "subtype": "佛教",
+    "address": "臺北市萬華區福星里漢口街2段119、121、123號",
+    "lat": 25.046435,
+    "lng": 121.504006
+  },
+  {
+    "id": "nimby-religion-66",
+    "category": "religion",
+    "name": "慧日講堂",
+    "subtype": "佛教",
+    "address": "臺北市中山區力行里朱崙街36號",
+    "lat": 25.0499,
+    "lng": 121.541289
+  },
+  {
+    "id": "nimby-religion-20",
+    "category": "religion",
+    "name": "指南宮",
+    "subtype": "道教",
+    "address": "臺北市文山區指南里萬壽路115號",
+    "lat": 24.979863,
+    "lng": 121.586632
+  },
+  {
+    "id": "nimby-religion-273",
+    "category": "religion",
+    "name": "新坡尾福德廟",
+    "subtype": "道教",
+    "address": "臺北市內湖區金瑞里內湖路3段367號",
+    "lat": 25.089504,
+    "lng": 121.583559
+  },
+  {
+    "id": "nimby-religion-78",
+    "category": "religion",
+    "name": "新福宮",
+    "subtype": "道教",
+    "address": "臺北市中山區中山里新生北路2段62巷33號",
+    "lat": 25.056482,
+    "lng": 121.525823
+  },
+  {
+    "id": "nimby-religion-121",
+    "category": "religion",
+    "name": "新福宮",
+    "subtype": "道教",
+    "address": "臺北市南港區東新里南港路2段238巷2號",
+    "lat": 25.054437,
+    "lng": 121.597269
+  },
+  {
+    "id": "nimby-religion-17",
+    "category": "religion",
+    "name": "新約龍華佛教聖國山保安堂",
+    "subtype": "佛教",
+    "address": "臺北市萬華區富民里康定路188巷4弄6號",
+    "lat": 25.038898,
+    "lng": 121.501448
+  },
+  {
+    "id": "nimby-religion-271",
+    "category": "religion",
+    "name": "明山宮",
+    "subtype": "道教",
+    "address": "臺北市北投區永和里行義路115號",
+    "lat": 25.12801,
+    "lng": 121.529041
+  },
+  {
+    "id": "nimby-religion-305",
+    "category": "religion",
+    "name": "明山寺福天宮",
+    "subtype": "道教",
+    "address": "臺北市中山區北安里劍南路648巷12號",
+    "lat": 25.08632,
+    "lng": 121.553604
+  },
+  {
+    "id": "nimby-religion-58",
+    "category": "religion",
+    "name": "明德宮",
+    "subtype": "道教",
+    "address": "臺北市文山區老泉里老泉街45巷27之1號",
+    "lat": 24.97001,
+    "lng": 121.578795
+  },
+  {
+    "id": "nimby-religion-120",
+    "category": "religion",
+    "name": "明心禪寺",
+    "subtype": "佛教",
+    "address": "臺北市南港區九如里研究院路3段280巷1號",
+    "lat": 25.030081,
+    "lng": 121.606985
+  },
+  {
+    "id": "nimby-religion-129",
+    "category": "religion",
+    "name": "昭明寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區福林里中山北路5段56號",
+    "lat": 25.083169,
+    "lng": 121.526418
+  },
+  {
+    "id": "nimby-religion-301",
+    "category": "religion",
+    "name": "普濟寺（原名鐵真院）",
+    "subtype": "佛教",
+    "address": "臺北市北投區林泉里溫泉路112號",
+    "lat": 25.135979,
+    "lng": 121.511188
+  },
+  {
+    "id": "nimby-religion-250",
+    "category": "religion",
+    "name": "普陀山慈航寺",
+    "subtype": "佛教",
+    "address": "臺北市信義區松隆里松山路臨677-7號",
+    "lat": 25.025664,
+    "lng": 121.583193
+  },
+  {
+    "id": "nimby-religion-69",
+    "category": "religion",
+    "name": "景新宮",
+    "subtype": "道教",
+    "address": "臺北市中山區新庄里濱江街6之1號",
+    "lat": 25.070913,
+    "lng": 121.529167
+  },
+  {
+    "id": "nimby-religion-40",
+    "category": "religion",
+    "name": "木柵集應廟",
+    "subtype": "道教",
+    "address": "臺北市文山區木柵里保儀路76號",
+    "lat": 24.98737,
+    "lng": 121.56848
+  },
+  {
+    "id": "nimby-religion-127",
+    "category": "religion",
+    "name": "東方寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區公館里永公路245巷24號",
+    "lat": 25.123179,
+    "lng": 121.559018
+  },
+  {
+    "id": "nimby-religion-298",
+    "category": "religion",
+    "name": "東隆宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區孝德里環河南路3段163號",
+    "lat": 25.02269,
+    "lng": 121.491771
+  },
+  {
+    "id": "nimby-religion-189",
+    "category": "religion",
+    "name": "松山奉天宮",
+    "subtype": "道教",
+    "address": "臺北市信義區中坡里福德街221巷12號",
+    "lat": 25.037506,
+    "lng": 121.584874
+  },
+  {
+    "id": "nimby-religion-25",
+    "category": "religion",
+    "name": "松山慈惠堂",
+    "subtype": "道教",
+    "address": "臺北市信義區中行里福德街251巷33號",
+    "lat": 25.036544,
+    "lng": 121.587508
+  },
+  {
+    "id": "nimby-religion-10",
+    "category": "religion",
+    "name": "松山慈福宮",
+    "subtype": "道教",
+    "address": "臺北市松山區慈祐里八德路4段829巷26號",
+    "lat": 25.051927,
+    "lng": 121.579807
+  },
+  {
+    "id": "nimby-religion-284",
+    "category": "religion",
+    "name": "松山水福宮",
+    "subtype": "道教",
+    "address": "臺北市松山區慈祐里松河街3號",
+    "lat": 25.050809,
+    "lng": 121.571917
+  },
+  {
+    "id": "nimby-religion-22",
+    "category": "religion",
+    "name": "松山福德宮",
+    "subtype": "道教",
+    "address": "臺北市松山區慈祐里饒河街92號",
+    "lat": 25.050354,
+    "lng": 121.574121
+  },
+  {
+    "id": "nimby-religion-237",
+    "category": "religion",
+    "name": "松山聚福廟",
+    "subtype": "道教",
+    "address": "臺北市松山區慈祐里八德路4段498之1號1樓",
+    "lat": 25.049637,
+    "lng": 121.570288
+  },
+  {
+    "id": "nimby-religion-278",
+    "category": "religion",
+    "name": "松山進安宮",
+    "subtype": "道教",
+    "address": "臺北市信義區永吉里永吉路517巷8弄12-3號",
+    "lat": 25.046575,
+    "lng": 121.580377
+  },
+  {
+    "id": "nimby-religion-9",
+    "category": "religion",
+    "name": "松山霞海城隍廟",
+    "subtype": "道教",
+    "address": "臺北市松山區慈祐里八德路4段439號",
+    "lat": 25.049872,
+    "lng": 121.570228
+  },
+  {
+    "id": "nimby-religion-28",
+    "category": "religion",
+    "name": "松山靈隱寺",
+    "subtype": "佛教",
+    "address": "臺北市信義區松隆里松山路臨677之15號",
+    "lat": 25.025034,
+    "lng": 121.581445
+  },
+  {
+    "id": "nimby-religion-272",
+    "category": "religion",
+    "name": "松山順安宮",
+    "subtype": "道教",
+    "address": "臺北市信義區敦厚里松隆路臨45號",
+    "lat": 25.0445,
+    "lng": 121.568523
+  },
+  {
+    "id": "nimby-religion-158",
+    "category": "religion",
+    "name": "桃源福德宮",
+    "subtype": "道教",
+    "address": "臺北市北投區桃源里中央北路3段62號",
+    "lat": 25.1383,
+    "lng": 121.485174
+  },
+  {
+    "id": "nimby-religion-280",
+    "category": "religion",
+    "name": "植福宮",
+    "subtype": "道教",
+    "address": "臺北市中山區成功里北安路608巷14弄1號",
+    "lat": 25.081783,
+    "lng": 121.550561
+  },
+  {
+    "id": "nimby-religion-262",
+    "category": "religion",
+    "name": "楊聖廟",
+    "subtype": "道教",
+    "address": "臺北市萬華區保德里東園街154巷39號",
+    "lat": 25.022556,
+    "lng": 121.496423
+  },
+  {
+    "id": "nimby-religion-55",
+    "category": "religion",
+    "name": "樟山寺",
+    "subtype": "佛教",
+    "address": "臺北市文山區老泉里老泉街45巷29號",
+    "lat": 24.97302,
+    "lng": 121.57935
+  },
+  {
+    "id": "nimby-religion-111",
+    "category": "religion",
+    "name": "樹人書院文昌祠",
+    "subtype": "道教",
+    "address": "臺北市大同區老師里迪化街2段364巷14號",
+    "lat": 25.072966,
+    "lng": 121.512167
+  },
+  {
+    "id": "nimby-religion-132",
+    "category": "religion",
+    "name": "永明寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區永福里仰德大道2段100巷20號",
+    "lat": 25.107045,
+    "lng": 121.547844
+  },
+  {
+    "id": "nimby-religion-245",
+    "category": "religion",
+    "name": "汾陽宮",
+    "subtype": "道教",
+    "address": "臺北市北投區福興里石牌路1段58巷28弄臨7號",
+    "lat": 25.112436,
+    "lng": 121.512116
+  },
+  {
+    "id": "nimby-religion-98",
+    "category": "religion",
+    "name": "法主公廟",
+    "subtype": "道教",
+    "address": "臺北市大同區朝陽里南京西路344巷2號",
+    "lat": 25.05374,
+    "lng": 121.512018
+  },
+  {
+    "id": "nimby-religion-12",
+    "category": "religion",
+    "name": "法光寺",
+    "subtype": "佛教",
+    "address": "臺北市松山區復勢里光復北路60巷20號",
+    "lat": 25.049817,
+    "lng": 121.557096
+  },
+  {
+    "id": "nimby-religion-152",
+    "category": "religion",
+    "name": "法藏寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區林泉里溫泉路156號",
+    "lat": 25.139408,
+    "lng": 121.513548
+  },
+  {
+    "id": "nimby-religion-173",
+    "category": "religion",
+    "name": "法雨山普宜苑",
+    "subtype": "佛教",
+    "address": "臺北市士林區溪山里至善路3段181巷5弄5號",
+    "lat": 25.121381,
+    "lng": 121.577176
+  },
+  {
+    "id": "nimby-religion-41",
+    "category": "religion",
+    "name": "法雲寺",
+    "subtype": "佛教",
+    "address": "臺北市大安區民炤里新生南路1段165巷5之1號",
+    "lat": 25.034287,
+    "lng": 121.533514
+  },
+  {
+    "id": "nimby-religion-241",
+    "category": "religion",
+    "name": "泰安宮",
+    "subtype": "道教",
+    "address": "臺北市大安區錦華里潮州街98巷1、3、5號",
+    "lat": 25.028636,
+    "lng": 121.525301
+  },
+  {
+    "id": "nimby-religion-131",
+    "category": "religion",
+    "name": "淨光寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區天母里中山北路7段190巷113之3號",
+    "lat": 25.127999,
+    "lng": 121.537319
+  },
+  {
+    "id": "nimby-religion-141",
+    "category": "religion",
+    "name": "淨因寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區臨溪里劍南路201號",
+    "lat": 25.099916,
+    "lng": 121.556362
+  },
+  {
+    "id": "nimby-religion-309",
+    "category": "religion",
+    "name": "清蓮宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區糖蔀里大理街91巷23號",
+    "lat": 25.035143,
+    "lng": 121.49852
+  },
+  {
+    "id": "nimby-religion-251",
+    "category": "religion",
+    "name": "港口奉聖宮",
+    "subtype": "道教",
+    "address": "臺北市信義區黎安里和平東路3段631巷52號",
+    "lat": 25.011854,
+    "lng": 121.569251
+  },
+  {
+    "id": "nimby-religion-128",
+    "category": "religion",
+    "name": "湧泉寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區臨溪里劍南路211號",
+    "lat": 25.098898,
+    "lng": 121.555447
+  },
+  {
+    "id": "nimby-religion-263",
+    "category": "religion",
+    "name": "無極天聖殿",
+    "subtype": "道教",
+    "address": "臺北市士林區平等里平菁街95巷47-1號",
+    "lat": 25.135382,
+    "lng": 121.582164
+  },
+  {
+    "id": "nimby-religion-235",
+    "category": "religion",
+    "name": "無極明聖宮",
+    "subtype": "道教",
+    "address": "臺北市南港區中南里忠孝東路7段478巷臨12號",
+    "lat": 25.050608,
+    "lng": 121.609749
+  },
+  {
+    "id": "nimby-religion-156",
+    "category": "religion",
+    "name": "照明淨寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區奇岩里崇仰七路51、53號",
+    "lat": 25.131589,
+    "lng": 121.514044
+  },
+  {
+    "id": "nimby-religion-31",
+    "category": "religion",
+    "name": "狀元廟",
+    "subtype": "道教",
+    "address": "臺北市信義區惠安里吳興街336巷52號",
+    "lat": 25.024971,
+    "lng": 121.565359
+  },
+  {
+    "id": "nimby-religion-119",
+    "category": "religion",
+    "name": "玉成公園福德宮",
+    "subtype": "道教",
+    "address": "臺北市南港區鴻福里中坡南路51號",
+    "lat": 25.042583,
+    "lng": 121.584113
+  },
+  {
+    "id": "nimby-religion-102",
+    "category": "religion",
+    "name": "真修寺",
+    "subtype": "佛教",
+    "address": "臺北市文山區華興里試院路134號",
+    "lat": 24.990585,
+    "lng": 121.546157
+  },
+  {
+    "id": "nimby-religion-26",
+    "category": "religion",
+    "name": "真光禪寺",
+    "subtype": "佛教",
+    "address": "臺北市信義區中行里福德街221巷200號",
+    "lat": 25.031942,
+    "lng": 121.587357
+  },
+  {
+    "id": "nimby-religion-29",
+    "category": "religion",
+    "name": "真聖堂",
+    "subtype": "佛教",
+    "address": "臺北市大同區朝陽里延平北路2段61巷16號",
+    "lat": 25.055478,
+    "lng": 121.512103
+  },
+  {
+    "id": "nimby-religion-110",
+    "category": "religion",
+    "name": "瞿公真人廟",
+    "subtype": "道教",
+    "address": "臺北市大同區朝陽里天水路49-1號",
+    "lat": 25.052924,
+    "lng": 121.512774
+  },
+  {
+    "id": "nimby-religion-30",
+    "category": "religion",
+    "name": "石泉巖",
+    "subtype": "佛教",
+    "address": "臺北市信義區黎忠里臥龍街431巷50號",
+    "lat": 25.012063,
+    "lng": 121.568933
+  },
+  {
+    "id": "nimby-religion-257",
+    "category": "religion",
+    "name": "石牌玄帝宮",
+    "subtype": "道教",
+    "address": "臺北市北投區福興里自強街31巷40號",
+    "lat": 25.111654,
+    "lng": 121.512479
+  },
+  {
+    "id": "nimby-religion-194",
+    "category": "religion",
+    "name": "碧山巖開漳聖王廟",
+    "subtype": "道教",
+    "address": "臺北市內湖區碧山里碧山路24號",
+    "lat": 25.097325,
+    "lng": 121.587604
+  },
+  {
+    "id": "nimby-religion-148",
+    "category": "religion",
+    "name": "祖師禪林",
+    "subtype": "佛教",
+    "address": "臺北市北投區大屯里復興三路198號",
+    "lat": 25.149678,
+    "lng": 121.505243
+  },
+  {
+    "id": "nimby-religion-108",
+    "category": "religion",
+    "name": "祠宇媽祖宮",
+    "subtype": "道教",
+    "address": "臺北市大同區延平里保安街49巷17號",
+    "lat": 25.060232,
+    "lng": 121.511961
+  },
+  {
+    "id": "nimby-religion-82",
+    "category": "religion",
+    "name": "祥光寺",
+    "subtype": "佛教",
+    "address": "臺北市文山區政大里萬壽路63號",
+    "lat": 24.98836,
+    "lng": 121.588939
+  },
+  {
+    "id": "nimby-religion-153",
+    "category": "religion",
+    "name": "福安宮",
+    "subtype": "道教",
+    "address": "臺北市北投區溫泉里公館路85巷2弄2號",
+    "lat": 25.131127,
+    "lng": 121.504823
+  },
+  {
+    "id": "nimby-religion-13",
+    "category": "religion",
+    "name": "福德宮",
+    "subtype": "道教",
+    "address": "臺北市松山區吉祥里八德路4段181巷16弄11號",
+    "lat": 25.049246,
+    "lng": 121.562953
+  },
+  {
+    "id": "nimby-religion-125",
+    "category": "religion",
+    "name": "福德祠",
+    "subtype": "道教",
+    "address": "臺北市內湖區紫雲里康寧路1段236號",
+    "lat": 25.078005,
+    "lng": 121.596153
+  },
+  {
+    "id": "nimby-religion-252",
+    "category": "religion",
+    "name": "福慈宮",
+    "subtype": "道教",
+    "address": "臺北市北投區一德里中央北路4段30巷68號",
+    "lat": 25.137999,
+    "lng": 121.476169
+  },
+  {
+    "id": "nimby-religion-165",
+    "category": "religion",
+    "name": "福星宮",
+    "subtype": "道教",
+    "address": "臺北市北投區福興里自強街5巷22號",
+    "lat": 25.11046,
+    "lng": 121.512372
+  },
+  {
+    "id": "nimby-religion-39",
+    "category": "religion",
+    "name": "福景宮",
+    "subtype": "道教",
+    "address": "臺北市大安區通化里光復南路698號",
+    "lat": 25.029687,
+    "lng": 121.557234
+  },
+  {
+    "id": "nimby-religion-65",
+    "category": "religion",
+    "name": "福正宮",
+    "subtype": "道教",
+    "address": "臺北市中山區劍潭里中山北路4段67號",
+    "lat": 25.080429,
+    "lng": 121.524499
+  },
+  {
+    "id": "nimby-religion-38",
+    "category": "religion",
+    "name": "福興宮",
+    "subtype": "道教",
+    "address": "臺北市大安區光信里延吉街 263號",
+    "lat": 25.034013,
+    "lng": 121.556969
+  },
+  {
+    "id": "nimby-religion-291",
+    "category": "religion",
+    "name": "福興宮",
+    "subtype": "道教",
+    "address": "臺北市文山區興旺里福興路5號",
+    "lat": 25.002256,
+    "lng": 121.551383
+  },
+  {
+    "id": "nimby-religion-306",
+    "category": "religion",
+    "name": "福裕宮",
+    "subtype": "道教",
+    "address": "臺北市北投區建民里文林北路5巷58號1樓",
+    "lat": 25.103002,
+    "lng": 121.517849
+  },
+  {
+    "id": "nimby-religion-270",
+    "category": "religion",
+    "name": "竹月寺",
+    "subtype": "佛教",
+    "address": "臺北市內湖區港華里環山路2段50巷14弄臨14之7號",
+    "lat": 25.089794,
+    "lng": 121.571604
+  },
+  {
+    "id": "nimby-religion-313",
+    "category": "religion",
+    "name": "臺北市大龍峒包公廟",
+    "subtype": "道教",
+    "address": "臺北市大同區重慶里敦煌路臨71號",
+    "lat": 25.07655,
+    "lng": 121.515671
+  },
+  {
+    "id": "nimby-religion-27",
+    "category": "religion",
+    "name": "興雅福德宮",
+    "subtype": "道教",
+    "address": "臺北市信義區敦厚里永吉路30巷30號",
+    "lat": 25.04465,
+    "lng": 121.568704
+  },
+  {
+    "id": "nimby-religion-21",
+    "category": "religion",
+    "name": "艋舺青山宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區青山里貴陽街2段218號",
+    "lat": 25.039997,
+    "lng": 121.499508
+  },
+  {
+    "id": "nimby-religion-105",
+    "category": "religion",
+    "name": "艋舺龍津宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區菜園里長沙街2段184號",
+    "lat": 25.04131,
+    "lng": 121.499712
+  },
+  {
+    "id": "nimby-religion-138",
+    "category": "religion",
+    "name": "芝山巖惠濟宮",
+    "subtype": "道教",
+    "address": "臺北市士林區名山里至誠路1段326巷26號",
+    "lat": 25.103019,
+    "lng": 121.530741
+  },
+  {
+    "id": "nimby-religion-100",
+    "category": "religion",
+    "name": "菩提講堂",
+    "subtype": "佛教",
+    "address": "臺北市大同區建泰里南京西路18巷4弄2號",
+    "lat": 25.052259,
+    "lng": 121.520092
+  },
+  {
+    "id": "nimby-religion-116",
+    "category": "religion",
+    "name": "蓮池寺",
+    "subtype": "佛教",
+    "address": "臺北市萬華區柳鄉里桂林路246巷48號",
+    "lat": 25.036798,
+    "lng": 121.492523
+  },
+  {
+    "id": "nimby-religion-95",
+    "category": "religion",
+    "name": "蓮雲禪苑",
+    "subtype": "佛教",
+    "address": "臺北市中正區三愛里連雲街74巷5號",
+    "lat": 25.034457,
+    "lng": 121.529746
+  },
+  {
+    "id": "nimby-religion-124",
+    "category": "religion",
+    "name": "西新福壽宮",
+    "subtype": "道教",
+    "address": "臺北市南港區西新里成功路1段臨79號",
+    "lat": 25.057701,
+    "lng": 121.592671
+  },
+  {
+    "id": "nimby-religion-35",
+    "category": "religion",
+    "name": "觀音禪院",
+    "subtype": "佛教",
+    "address": "臺北市大安區民炤里新生南路1段137巷 6號",
+    "lat": 25.03695,
+    "lng": 121.533283
+  },
+  {
+    "id": "nimby-religion-151",
+    "category": "religion",
+    "name": "觀音禪院",
+    "subtype": "佛教",
+    "address": "臺北市北投區奇岩里崇仰一路11號",
+    "lat": 25.126994,
+    "lng": 121.513323
+  },
+  {
+    "id": "nimby-religion-265",
+    "category": "religion",
+    "name": "護國九天宮",
+    "subtype": "道教",
+    "address": "臺北市南港區舊莊里南深路91巷33號",
+    "lat": 25.027547,
+    "lng": 121.633311
+  },
+  {
+    "id": "nimby-religion-511",
+    "category": "religion",
+    "name": "財團法人中華基督教加恩堂",
+    "subtype": "基督教",
+    "address": "臺北市信義區六藝里永吉路120巷33號4樓",
+    "lat": 25.044534,
+    "lng": 121.570372
+  },
+  {
+    "id": "nimby-religion-513",
+    "category": "religion",
+    "name": "財團法人中華基督教台灣浸信會神學教育基金會",
+    "subtype": "基督教",
+    "address": "臺北市信義區惠安里吳興街394巷1號",
+    "lat": 25.02449,
+    "lng": 121.56695
+  },
+  {
+    "id": "nimby-religion-461",
+    "category": "religion",
+    "name": "財團法人中華基督教崇聖會",
+    "subtype": "基督教",
+    "address": "臺北市松山區美仁里八德路3段99巷11-4號",
+    "lat": 25.048862,
+    "lng": 121.553668
+  },
+  {
+    "id": "nimby-religion-428",
+    "category": "religion",
+    "name": "財團法人中華基督教廈門街浸信會",
+    "subtype": "基督教",
+    "address": "臺北市中正區網溪里廈門街81巷20號",
+    "lat": 25.024372,
+    "lng": 121.519181
+  },
+  {
+    "id": "nimby-religion-355",
+    "category": "religion",
+    "name": "財團法人中華基督教正義浸信會",
+    "subtype": "基督教",
+    "address": "臺北市大安區義村里仁愛路3段123巷13弄1-5號",
+    "lat": 25.040032,
+    "lng": 121.542294
+  },
+  {
+    "id": "nimby-religion-348",
+    "category": "religion",
+    "name": "財團法人中華基督教浸信會光復堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區正聲里光復南路280巷35號",
+    "lat": 25.039716,
+    "lng": 121.5559
+  },
+  {
+    "id": "nimby-religion-325",
+    "category": "religion",
+    "name": "財團法人中華基督教浸信會嶺頭山莊福音中心",
+    "subtype": "基督教",
+    "address": "臺北市士林區永福里仰德大道2段11巷11號",
+    "lat": 25.103303,
+    "lng": 121.541205
+  },
+  {
+    "id": "nimby-religion-336",
+    "category": "religion",
+    "name": "財團法人中華基督教浸信會慕義堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區古莊里羅斯福路2段117巷1號",
+    "lat": 25.024456,
+    "lng": 121.525112
+  },
+  {
+    "id": "nimby-religion-351",
+    "category": "religion",
+    "name": "財團法人中華基督教浸信會潮恩堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區臨江里通化街123巷32號",
+    "lat": 25.028935,
+    "lng": 121.555188
+  },
+  {
+    "id": "nimby-religion-382",
+    "category": "religion",
+    "name": "財團法人中華基督教浸信會真光堂",
+    "subtype": "基督教",
+    "address": "臺北市中山區恆安里中山北路2段183巷3號",
+    "lat": 25.06384,
+    "lng": 121.523175
+  },
+  {
+    "id": "nimby-religion-475",
+    "category": "religion",
+    "name": "財團法人中華基督教浸信會聖恩堂",
+    "subtype": "基督教",
+    "address": "臺北市信義區嘉興里嘉興街214號",
+    "lat": 25.027047,
+    "lng": 121.556646
+  },
+  {
+    "id": "nimby-religion-413",
+    "category": "religion",
+    "name": "財團法人中華基督教浸信會聯會",
+    "subtype": "基督教",
+    "address": "臺北市中正區黎明里懷寧街47-1號2樓",
+    "lat": 25.044595,
+    "lng": 121.514198
+  },
+  {
+    "id": "nimby-religion-463",
+    "category": "religion",
+    "name": "財團法人中華基督教浸信會錫安堂",
+    "subtype": "基督教",
+    "address": "臺北市松山區安平里南京東路5段343號4樓",
+    "lat": 25.051557,
+    "lng": 121.567647
+  },
+  {
+    "id": "nimby-religion-409",
+    "category": "religion",
+    "name": "財團法人中華基督教禮賢會",
+    "subtype": "基督教",
+    "address": "臺北市中正區南福里羅斯福路2段44號9樓",
+    "lat": 25.027962,
+    "lng": 121.521521
+  },
+  {
+    "id": "nimby-religion-519",
+    "category": "religion",
+    "name": "財團法人中華基督教行道會北投教會",
+    "subtype": "基督教",
+    "address": "臺北市北投區清江里崇仁路1段17巷1號",
+    "lat": 25.127948,
+    "lng": 121.50174
+  },
+  {
+    "id": "nimby-religion-417",
+    "category": "religion",
+    "name": "財團法人中華基督教路加傳道會",
+    "subtype": "基督教",
+    "address": "臺北市中正區林興里辛亥路1段11號7樓",
+    "lat": 25.019018,
+    "lng": 121.527879
+  },
+  {
+    "id": "nimby-religion-403",
+    "category": "religion",
+    "name": "財團法人中華民國台北市基督教新生教團",
+    "subtype": "基督教",
+    "address": "臺北市中山區中庄里新生北路2段125號1樓",
+    "lat": 25.059695,
+    "lng": 121.527954
+  },
+  {
+    "id": "nimby-religion-436",
+    "category": "religion",
+    "name": "財團法人中華民國基督福音中心",
+    "subtype": "基督教",
+    "address": "臺北市文山區萬盛里羅斯福路5段49號2樓之2",
+    "lat": 25.007034,
+    "lng": 121.539118
+  },
+  {
+    "id": "nimby-religion-425",
+    "category": "religion",
+    "name": "財團法人中華民國福音聯誼會",
+    "subtype": "基督教",
+    "address": "臺北市中正區螢雪里詔安街26巷10弄1號",
+    "lat": 25.02444,
+    "lng": 121.515613
+  },
+  {
+    "id": "nimby-religion-521",
+    "category": "religion",
+    "name": "財團法人中華福音道路德會松山教會",
+    "subtype": "基督教",
+    "address": "臺北市信義區國業里松德路25巷58號地下1樓",
+    "lat": 25.037819,
+    "lng": 121.577524
+  },
+  {
+    "id": "nimby-religion-62",
+    "category": "religion",
+    "name": "財團法人九府仙師普惠堂",
+    "subtype": "道教",
+    "address": "臺北市中山區集英里民權西路70巷49號",
+    "lat": 25.060637,
+    "lng": 121.520579
+  },
+  {
+    "id": "nimby-religion-401",
+    "category": "religion",
+    "name": "財團法人以琳基督徒中心",
+    "subtype": "基督教",
+    "address": "臺北市中山區恆安里新生北路3段26號11樓之14",
+    "lat": 25.063722,
+    "lng": 121.527398
+  },
+  {
+    "id": "nimby-religion-527",
+    "category": "religion",
+    "name": "財團法人佛乘宗基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市大安區大學里羅斯福路3段261之1號11樓",
+    "lat": 25.018902,
+    "lng": 121.530372
+  },
+  {
+    "id": "nimby-religion-528",
+    "category": "religion",
+    "name": "財團法人佛門密宗黑教林雲大師基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市大同區太原路115巷12號1樓",
+    "lat": 25.052535,
+    "lng": 121.51649
+  },
+  {
+    "id": "nimby-religion-222",
+    "category": "religion",
+    "name": "財團法人全國林姓宗廟",
+    "subtype": "其他",
+    "address": "臺北市大同區建功里重慶北路1段73號10樓",
+    "lat": 25.052242,
+    "lng": 121.514216
+  },
+  {
+    "id": "nimby-religion-279",
+    "category": "religion",
+    "name": "財團法人劍潭古寺",
+    "subtype": "佛教",
+    "address": "臺北市中山區北安里北安路805巷6號",
+    "lat": 25.086179,
+    "lng": 121.555347
+  },
+  {
+    "id": "nimby-religion-497",
+    "category": "religion",
+    "name": "財團法人北投基督徒聚會處",
+    "subtype": "基督教",
+    "address": "臺北市北投區長安里中央北路1段44號2樓",
+    "lat": 25.134136,
+    "lng": 121.500661
+  },
+  {
+    "id": "nimby-religion-79",
+    "category": "religion",
+    "name": "財團法人台北保安宮",
+    "subtype": "道教",
+    "address": "臺北市大同區保安里哈密街61號",
+    "lat": 25.073109,
+    "lng": 121.515527
+  },
+  {
+    "id": "nimby-religion-384",
+    "category": "religion",
+    "name": "財團法人台北基督徒南京東路禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市中山區興亞里南京東路2段110號",
+    "lat": 25.051864,
+    "lng": 121.532194
+  },
+  {
+    "id": "nimby-religion-352",
+    "category": "religion",
+    "name": "財團法人台北基督徒康華禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區古莊里羅斯福路2段75號5樓",
+    "lat": 25.026451,
+    "lng": 121.523169
+  },
+  {
+    "id": "nimby-religion-414",
+    "category": "religion",
+    "name": "財團法人台北基督徒林森南路禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市中正區幸福里林森南路2號",
+    "lat": 25.044288,
+    "lng": 121.523071
+  },
+  {
+    "id": "nimby-religion-494",
+    "category": "religion",
+    "name": "財團法人台北基督徒石牌禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市北投區榮華里明德路281號2樓",
+    "lat": 25.114996,
+    "lng": 121.52228
+  },
+  {
+    "id": "nimby-religion-377",
+    "category": "religion",
+    "name": "財團法人台北基督徒長春禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市中山區中央里長春路172號4樓",
+    "lat": 25.054692,
+    "lng": 121.53385
+  },
+  {
+    "id": "nimby-religion-434",
+    "category": "religion",
+    "name": "財團法人台北基督徒麗山禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市內湖區港墘里麗山街348巷22號",
+    "lat": 25.08193,
+    "lng": 121.574245
+  },
+  {
+    "id": "nimby-religion-431",
+    "category": "religion",
+    "name": "財團法人台北基督教國際華人佈道基金會",
+    "subtype": "基督教",
+    "address": "臺北市大安區敦化南路2段77號6樓",
+    "lat": 25.030187,
+    "lng": 121.549317
+  },
+  {
+    "id": "nimby-religion-419",
+    "category": "religion",
+    "name": "財團法人台北基督教女青年會",
+    "subtype": "基督教",
+    "address": "臺北市中正區黎明里青島西路7號六樓",
+    "lat": 25.044914,
+    "lng": 121.518183
+  },
+  {
+    "id": "nimby-religion-169",
+    "category": "religion",
+    "name": "財團法人台北市中和堂",
+    "subtype": "佛教",
+    "address": "臺北市北投區奇岩里奇岩路151號",
+    "lat": 25.130595,
+    "lng": 121.507103
+  },
+  {
+    "id": "nimby-religion-372",
+    "category": "religion",
+    "name": "財團法人台北市中國基督教靈糧世界佈道會台北靈糧堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區龍門里和平東路2段24號",
+    "lat": 25.025636,
+    "lng": 121.536425
+  },
+  {
+    "id": "nimby-religion-319",
+    "category": "religion",
+    "name": "財團法人台北市中國基督教靈糧世界佈道會士林靈糧堂",
+    "subtype": "基督教",
+    "address": "臺北市士林區社園里社中街298巷4弄2號1樓",
+    "lat": 25.092629,
+    "lng": 121.505878
+  },
+  {
+    "id": "nimby-religion-447",
+    "category": "religion",
+    "name": "財團法人台北市中國基督教靈糧世界佈道會木柵靈糧堂",
+    "subtype": "基督教",
+    "address": "臺北市文山區忠順里興隆路4段145巷9弄3號",
+    "lat": 24.985265,
+    "lng": 121.56201
+  },
+  {
+    "id": "nimby-religion-490",
+    "category": "religion",
+    "name": "財團法人台北市中山下塔悠福德爺基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市中山區成功里敬業三路196號",
+    "lat": 25.077881,
+    "lng": 121.556584
+  },
+  {
+    "id": "nimby-religion-387",
+    "category": "religion",
+    "name": "財團法人台北市中山基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區正得里林森北路62號",
+    "lat": 25.048963,
+    "lng": 121.524313
+  },
+  {
+    "id": "nimby-religion-14",
+    "category": "religion",
+    "name": "財團法人台北市中崙福成宮",
+    "subtype": "道教",
+    "address": "臺北市松山區福成里市民大道4段71號",
+    "lat": 25.045308,
+    "lng": 121.547007
+  },
+  {
+    "id": "nimby-religion-54",
+    "category": "religion",
+    "name": "財團法人台北市中庄仔福德宮",
+    "subtype": "道教",
+    "address": "臺北市中山區中庄里吉林路236巷35號",
+    "lat": 25.059449,
+    "lng": 121.529006
+  },
+  {
+    "id": "nimby-religion-392",
+    "category": "religion",
+    "name": "財團法人台北市中正基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區江山里龍江路281巷11號",
+    "lat": 25.059901,
+    "lng": 121.541483
+  },
+  {
+    "id": "nimby-religion-171",
+    "category": "religion",
+    "name": "財團法人台北市中華佛教文化館",
+    "subtype": "佛教",
+    "address": "臺北市北投區溫泉里光明路276號",
+    "lat": 25.13649,
+    "lng": 121.510279
+  },
+  {
+    "id": "nimby-religion-441",
+    "category": "religion",
+    "name": "財團法人台北市中華基督徒重生禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市文山區木新里保儀路109巷3弄16號",
+    "lat": 24.986215,
+    "lng": 121.568659
+  },
+  {
+    "id": "nimby-religion-520",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教信義會",
+    "subtype": "基督教",
+    "address": "臺北市大安區臨江里基隆路2段110號三樓",
+    "lat": 25.029263,
+    "lng": 121.557103
+  },
+  {
+    "id": "nimby-religion-320",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教劍潭浸信會",
+    "subtype": "基督教",
+    "address": "臺北市士林區明勝里承德路4段12巷71號",
+    "lat": 25.081188,
+    "lng": 121.519083
+  },
+  {
+    "id": "nimby-religion-507",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教培神教會",
+    "subtype": "基督教",
+    "address": "臺北市信義區興雅里基隆路1段155號3樓之5號",
+    "lat": 25.042216,
+    "lng": 121.565336
+  },
+  {
+    "id": "nimby-religion-422",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教婦女祈禱會",
+    "subtype": "基督教",
+    "address": "臺北市中正區幸市里新生南路1段58巷10號2樓",
+    "lat": 25.040773,
+    "lng": 121.532191
+  },
+  {
+    "id": "nimby-religion-437",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教景美浸信會",
+    "subtype": "基督教",
+    "address": "臺北市文山區景美里育英街63號",
+    "lat": 24.99219,
+    "lng": 121.538677
+  },
+  {
+    "id": "nimby-religion-444",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教木柵浸信會",
+    "subtype": "基督教",
+    "address": "臺北市文山區樟文里木新路3段258號",
+    "lat": 24.981333,
+    "lng": 121.558586
+  },
+  {
+    "id": "nimby-religion-458",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教沐恩浸信會",
+    "subtype": "基督教",
+    "address": "臺北市松山區安平里南京東路5段251巷45號",
+    "lat": 25.05377,
+    "lng": 121.565212
+  },
+  {
+    "id": "nimby-religion-375",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教浸信會信德堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區德安里敦化南路1段362號6樓",
+    "lat": 25.034066,
+    "lng": 121.548447
+  },
+  {
+    "id": "nimby-religion-523",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教浸信會台北東區牧心堂",
+    "subtype": "基督教",
+    "address": "臺北市信義區六合里松仁路228巷7弄2號地下一層",
+    "lat": 25.025129,
+    "lng": 121.568555
+  },
+  {
+    "id": "nimby-religion-317",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教浸信會慈光堂",
+    "subtype": "基督教",
+    "address": "臺北市士林區翠山里中社路1段43巷1號",
+    "lat": 25.10871,
+    "lng": 121.56019
+  },
+  {
+    "id": "nimby-religion-522",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教浸信會義美堂",
+    "subtype": "基督教",
+    "address": "臺北市文山區興福里景興路57號四樓",
+    "lat": 24.996647,
+    "lng": 121.544835
+  },
+  {
+    "id": "nimby-religion-472",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教藝人之家",
+    "subtype": "基督教",
+    "address": "臺北市信義區五常里松隆路102號13樓",
+    "lat": 25.045885,
+    "lng": 121.571031
+  },
+  {
+    "id": "nimby-religion-357",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教衛理公會衛理堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區民輝里新生南路1段113號",
+    "lat": 25.039693,
+    "lng": 121.533058
+  },
+  {
+    "id": "nimby-religion-349",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教長老會信友堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區大學里羅斯福路3段269巷5號",
+    "lat": 25.019173,
+    "lng": 121.530817
+  },
+  {
+    "id": "nimby-religion-542",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教長老會台北信友堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區大學里羅斯福路3段269巷5號",
+    "lat": 25.019173,
+    "lng": 121.530817
+  },
+  {
+    "id": "nimby-religion-482",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教長老會感恩堂",
+    "subtype": "基督教",
+    "address": "臺北市士林區福志里福林路377號",
+    "lat": 25.100158,
+    "lng": 121.535225
+  },
+  {
+    "id": "nimby-religion-491",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教長老會石牌信友堂",
+    "subtype": "基督教",
+    "address": "臺北市北投區立農里立農街1段572號",
+    "lat": 25.119274,
+    "lng": 121.510892
+  },
+  {
+    "id": "nimby-religion-423",
+    "category": "religion",
+    "name": "財團法人台北市中華基督教青年會",
+    "subtype": "基督教",
+    "address": "臺北市中正區黎明里許昌街19號",
+    "lat": 25.045652,
+    "lng": 121.51654
+  },
+  {
+    "id": "nimby-religion-361",
+    "category": "religion",
+    "name": "財團法人台北市中華海外宣道會",
+    "subtype": "基督教",
+    "address": "臺北市大安區黎孝里安居街35巷14號",
+    "lat": 25.019502,
+    "lng": 121.555111
+  },
+  {
+    "id": "nimby-religion-487",
+    "category": "religion",
+    "name": "財團法人台北市九如禪林基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市中山區朱園里建國北路1段90號10樓",
+    "lat": 25.049927,
+    "lng": 121.536292
+  },
+  {
+    "id": "nimby-religion-368",
+    "category": "religion",
+    "name": "財團法人台北市仁愛基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市大安區仁慈里復興南路1段295巷32號",
+    "lat": 25.035069,
+    "lng": 121.545585
+  },
+  {
+    "id": "nimby-religion-221",
+    "category": "religion",
+    "name": "財團法人台北市全台葉姓祖廟",
+    "subtype": "其他",
+    "address": "臺北市內湖區大湖里大湖街131巷18號",
+    "lat": 25.091625,
+    "lng": 121.59611
+  },
+  {
+    "id": "nimby-religion-85",
+    "category": "religion",
+    "name": "財團法人台北市北安宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區頂碩里西藏路256號",
+    "lat": 25.029763,
+    "lng": 121.501585
+  },
+  {
+    "id": "nimby-religion-146",
+    "category": "religion",
+    "name": "財團法人台北市北投區慈生宮",
+    "subtype": "道教",
+    "address": "臺北市北投區立農里立農街1段321號",
+    "lat": 25.119688,
+    "lng": 121.507006
+  },
+  {
+    "id": "nimby-religion-163",
+    "category": "religion",
+    "name": "財團法人台北市北投區靈山大慈寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區泉源里登山路85號",
+    "lat": 25.150081,
+    "lng": 121.515717
+  },
+  {
+    "id": "nimby-religion-166",
+    "category": "religion",
+    "name": "財團法人台北市北投慈后宮",
+    "subtype": "道教",
+    "address": "臺北市北投區清江里清江路169號",
+    "lat": 25.128269,
+    "lng": 121.501979
+  },
+  {
+    "id": "nimby-religion-81",
+    "category": "religion",
+    "name": "財團法人台北市十普寺",
+    "subtype": "佛教",
+    "address": "臺北市中正區頂東里南昌路2段140號",
+    "lat": 25.025237,
+    "lng": 121.522836
+  },
+  {
+    "id": "nimby-religion-5",
+    "category": "religion",
+    "name": "財團法人台北市南海普陀山慧濟寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區天母里中山北路7段190巷34之1號",
+    "lat": 25.126348,
+    "lng": 121.536169
+  },
+  {
+    "id": "nimby-religion-310",
+    "category": "religion",
+    "name": "財團法人台北市南福宮",
+    "subtype": "道教",
+    "address": "臺北市中正區南福里和平西路1段55巷1號",
+    "lat": 25.027004,
+    "lng": 121.519913
+  },
+  {
+    "id": "nimby-religion-346",
+    "category": "religion",
+    "name": "財團法人台北市古亭基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市大安區古莊里羅斯福路3段149號12樓",
+    "lat": 25.021754,
+    "lng": 121.527297
+  },
+  {
+    "id": "nimby-religion-404",
+    "category": "religion",
+    "name": "財團法人台北市台北中華基督教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區康樂里中山北路2段45巷39號",
+    "lat": 25.054429,
+    "lng": 121.524984
+  },
+  {
+    "id": "nimby-religion-330",
+    "category": "religion",
+    "name": "財團法人台北市台北基督徒蘭雅禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市士林區舊佳里中山北路5段727號2樓",
+    "lat": 25.098139,
+    "lng": 121.526984
+  },
+  {
+    "id": "nimby-religion-198",
+    "category": "religion",
+    "name": "財團法人台北市台灣許姓宗祠",
+    "subtype": "其他",
+    "address": "臺北市信義區松山路656巷26號",
+    "lat": 25.029929,
+    "lng": 121.577461
+  },
+  {
+    "id": "nimby-religion-147",
+    "category": "religion",
+    "name": "財團法人台北市善光寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區林泉里溫泉路銀光巷20號",
+    "lat": 25.135792,
+    "lng": 121.518903
+  },
+  {
+    "id": "nimby-religion-34",
+    "category": "religion",
+    "name": "財團法人台北市圓通學苑",
+    "subtype": "佛教",
+    "address": "臺北市大安區錦華里潮州街58之1號",
+    "lat": 25.029232,
+    "lng": 121.523585
+  },
+  {
+    "id": "nimby-religion-370",
+    "category": "religion",
+    "name": "財團法人台北市城東基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市大安區建倫里安和路1段45號",
+    "lat": 25.038608,
+    "lng": 121.551103
+  },
+  {
+    "id": "nimby-religion-438",
+    "category": "religion",
+    "name": "財團法人台北市基督信徒聚集處",
+    "subtype": "基督教",
+    "address": "臺北市文山區萬盛里羅斯福路5段45號2樓之2",
+    "lat": 25.00734,
+    "lng": 121.538907
+  },
+  {
+    "id": "nimby-religion-469",
+    "category": "religion",
+    "name": "財團法人台北市基督徒民生社區禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市松山區莊敬里撫遠街367巷4號",
+    "lat": 25.0638,
+    "lng": 121.566112
+  },
+  {
+    "id": "nimby-religion-407",
+    "category": "religion",
+    "name": "財團法人台北市基督徒聚會處",
+    "subtype": "基督教",
+    "address": "臺北市中正區南門里南海路39號",
+    "lat": 25.031622,
+    "lng": 121.512734
+  },
+  {
+    "id": "nimby-religion-485",
+    "category": "religion",
+    "name": "財團法人台北市基督教三愛會",
+    "subtype": "基督教",
+    "address": "臺北市北投區吉慶里石牌路1段71巷15弄3號",
+    "lat": 25.114294,
+    "lng": 121.51075
+  },
+  {
+    "id": "nimby-religion-451",
+    "category": "religion",
+    "name": "財團法人台北市基督教中國福音會",
+    "subtype": "基督教",
+    "address": "臺北市北投區中心里中和街49號3樓",
+    "lat": 25.138457,
+    "lng": 121.502233
+  },
+  {
+    "id": "nimby-religion-418",
+    "category": "religion",
+    "name": "財團法人台北市基督教中華福音道路德會永生堂",
+    "subtype": "基督教",
+    "address": "臺北市中正區新營里潮州街18號",
+    "lat": 25.029551,
+    "lng": 121.521485
+  },
+  {
+    "id": "nimby-religion-481",
+    "category": "religion",
+    "name": "財團法人台北市基督教中華福音道路德會真光堂",
+    "subtype": "基督教",
+    "address": "臺北市萬華區日善里萬大路200號2樓",
+    "lat": 25.02738,
+    "lng": 121.500299
+  },
+  {
+    "id": "nimby-religion-535",
+    "category": "religion",
+    "name": "財團法人台北市基督教以馬內利教會",
+    "subtype": "基督教",
+    "address": "臺北市萬華區凌霄里中華路2段504巷45號",
+    "lat": 25.024657,
+    "lng": 121.508399
+  },
+  {
+    "id": "nimby-religion-393",
+    "category": "religion",
+    "name": "財團法人台北市基督教伯特利教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區朱崙里長安東路2段180號2樓",
+    "lat": 25.04821,
+    "lng": 121.541189
+  },
+  {
+    "id": "nimby-religion-495",
+    "category": "religion",
+    "name": "財團法人台北市基督教使徒信心會",
+    "subtype": "基督教",
+    "address": "臺北市北投區文林里文林北路244巷41號",
+    "lat": 25.109129,
+    "lng": 121.514478
+  },
+  {
+    "id": "nimby-religion-400",
+    "category": "religion",
+    "name": "財團法人台北市基督教勵友中心",
+    "subtype": "基督教",
+    "address": "臺北市中山區圓山里民族東路2號505室",
+    "lat": 25.068299,
+    "lng": 121.523358
+  },
+  {
+    "id": "nimby-religion-477",
+    "category": "religion",
+    "name": "財團法人台北市基督教南港浸信會",
+    "subtype": "基督教",
+    "address": "臺北市南港區東明里興華路62號",
+    "lat": 25.055244,
+    "lng": 121.605708
+  },
+  {
+    "id": "nimby-religion-385",
+    "category": "religion",
+    "name": "財團法人台北市基督教台灣神的教會佳美堂",
+    "subtype": "基督教",
+    "address": "臺北市中山區朱馥里龍江路229巷3-1號",
+    "lat": 25.057292,
+    "lng": 121.540921
+  },
+  {
+    "id": "nimby-religion-318",
+    "category": "religion",
+    "name": "財團法人台北市基督教士林浸信會",
+    "subtype": "基督教",
+    "address": "臺北市士林區舊佳里中山北路5段751巷9號1樓",
+    "lat": 25.098764,
+    "lng": 121.526451
+  },
+  {
+    "id": "nimby-religion-316",
+    "category": "religion",
+    "name": "財團法人台北市基督教士林錫安堂",
+    "subtype": "基督教",
+    "address": "臺北市士林區德華里福國路94號2樓",
+    "lat": 25.102117,
+    "lng": 121.522302
+  },
+  {
+    "id": "nimby-religion-395",
+    "category": "religion",
+    "name": "財團法人台北市基督教宣揚差會",
+    "subtype": "基督教",
+    "address": "臺北市中山區力行里龍江路53號",
+    "lat": 25.049467,
+    "lng": 121.540553
+  },
+  {
+    "id": "nimby-religion-509",
+    "category": "religion",
+    "name": "財團法人台北市基督教恩惠福音會復興堂",
+    "subtype": "基督教",
+    "address": "臺北市信義區富台里忠孝東路5段291號地下室",
+    "lat": 25.041145,
+    "lng": 121.571644
+  },
+  {
+    "id": "nimby-religion-473",
+    "category": "religion",
+    "name": "財團法人台北市基督教改革宗宏恩堂",
+    "subtype": "基督教",
+    "address": "臺北市松山區東勢里南京東路4段75巷32號",
+    "lat": 25.052987,
+    "lng": 121.55358
+  },
+  {
+    "id": "nimby-religion-508",
+    "category": "religion",
+    "name": "財團法人台北市基督教改革宗長老教會松山教會",
+    "subtype": "基督教",
+    "address": "臺北市信義區安康里忠孝東路5段236巷37弄45號",
+    "lat": 25.037745,
+    "lng": 121.574068
+  },
+  {
+    "id": "nimby-religion-478",
+    "category": "religion",
+    "name": "財團法人台北市基督教改革宗長老會南港教會",
+    "subtype": "基督教",
+    "address": "臺北市南港區東明里向陽路104號2樓",
+    "lat": 25.053496,
+    "lng": 121.595211
+  },
+  {
+    "id": "nimby-religion-517",
+    "category": "religion",
+    "name": "財團法人台北市基督教改革宗長老會忠孝教會",
+    "subtype": "基督教",
+    "address": "臺北市信義區永春里中坡北路3號12樓",
+    "lat": 25.044273,
+    "lng": 121.580924
+  },
+  {
+    "id": "nimby-religion-515",
+    "category": "religion",
+    "name": "財團法人台北市基督教改革宗長老會東光教會",
+    "subtype": "基督教",
+    "address": "臺北市內湖區東湖里康樂街136巷18弄27號2樓",
+    "lat": 25.070696,
+    "lng": 121.61598
+  },
+  {
+    "id": "nimby-religion-455",
+    "category": "religion",
+    "name": "財團法人台北市基督教改革宗長老會聯合二村教會",
+    "subtype": "基督教",
+    "address": "臺北市松山區東榮里民生東路5段69巷2弄12號",
+    "lat": 25.059111,
+    "lng": 121.558783
+  },
+  {
+    "id": "nimby-religion-399",
+    "category": "religion",
+    "name": "財團法人台北市基督教救世傳播協會",
+    "subtype": "基督教",
+    "address": "臺北市中山區大直里大直街62巷10號",
+    "lat": 25.082806,
+    "lng": 121.545567
+  },
+  {
+    "id": "nimby-religion-443",
+    "category": "religion",
+    "name": "財團法人台北市基督教會景美禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市文山區景仁里溪口街14號",
+    "lat": 24.994693,
+    "lng": 121.540564
+  },
+  {
+    "id": "nimby-religion-532",
+    "category": "religion",
+    "name": "財團法人台北市基督教會興雅三一堂",
+    "subtype": "基督教",
+    "address": "臺北市信義區西村里永吉路30巷83弄9號1樓",
+    "lat": 25.044022,
+    "lng": 121.56936
+  },
+  {
+    "id": "nimby-religion-435",
+    "category": "religion",
+    "name": "財團法人台北市基督教會錫安堂",
+    "subtype": "基督教",
+    "address": "臺北市文山區華興里木柵路1段231巷34號",
+    "lat": 24.988571,
+    "lng": 121.551654
+  },
+  {
+    "id": "nimby-religion-411",
+    "category": "religion",
+    "name": "財團法人台北市基督教浸信會仁愛堂",
+    "subtype": "基督教",
+    "address": "臺北市中正區梅花里八德路1段11號",
+    "lat": 25.044009,
+    "lng": 121.53078
+  },
+  {
+    "id": "nimby-religion-539",
+    "category": "religion",
+    "name": "財團法人台北市基督教浸信會宣恩堂",
+    "subtype": "基督教",
+    "address": "臺北市信義區景勤里吳興街214號樓",
+    "lat": 25.027872,
+    "lng": 121.56288
+  },
+  {
+    "id": "nimby-religion-345",
+    "category": "religion",
+    "name": "財團法人台北市基督教浸信會懷恩堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區大學里新生南路3段90號",
+    "lat": 25.017782,
+    "lng": 121.533196
+  },
+  {
+    "id": "nimby-religion-510",
+    "category": "religion",
+    "name": "財團法人台北市基督教浸信會榮恩堂",
+    "subtype": "基督教",
+    "address": "臺北市內湖區金瑞里內湖路3段143巷6號",
+    "lat": 25.087046,
+    "lng": 121.589403
+  },
+  {
+    "id": "nimby-religion-456",
+    "category": "religion",
+    "name": "財團法人台北市基督教浸信會頌德堂",
+    "subtype": "基督教",
+    "address": "臺北市松山區民福里民族東路706號2.3樓",
+    "lat": 25.064123,
+    "lng": 121.547381
+  },
+  {
+    "id": "nimby-religion-465",
+    "category": "religion",
+    "name": "財團法人台北市基督教浸信會頌恩堂",
+    "subtype": "基督教",
+    "address": "臺北市松山區中華里敦化北路145巷30號",
+    "lat": 25.05383,
+    "lng": 121.551993
+  },
+  {
+    "id": "nimby-religion-389",
+    "category": "religion",
+    "name": "財團法人台北市基督教社會互談會",
+    "subtype": "基督教",
+    "address": "臺北市中山區興亞里松江路22號8樓之2",
+    "lat": 25.046867,
+    "lng": 121.532722
+  },
+  {
+    "id": "nimby-religion-398",
+    "category": "religion",
+    "name": "財團法人台北市基督教福音浸信會",
+    "subtype": "基督教",
+    "address": "臺北市中山區大直里大直街52巷7號",
+    "lat": 25.082551,
+    "lng": 121.545757
+  },
+  {
+    "id": "nimby-religion-468",
+    "category": "religion",
+    "name": "財團法人台北市基督教美仁浸信會",
+    "subtype": "基督教",
+    "address": "臺北市松山區復源里八德路3段106巷106號",
+    "lat": 25.045039,
+    "lng": 121.554257
+  },
+  {
+    "id": "nimby-religion-537",
+    "category": "religion",
+    "name": "財團法人台北市基督教聖公會宣教基金會",
+    "subtype": "基督教",
+    "address": "臺北市中正區文祥里杭州南路1段105巷7號",
+    "lat": 25.037434,
+    "lng": 121.52578
+  },
+  {
+    "id": "nimby-religion-471",
+    "category": "religion",
+    "name": "財團法人台北市基督教臺灣復興神的教會",
+    "subtype": "基督教",
+    "address": "臺北市松山區吉仁里延吉街30巷13號",
+    "lat": 25.046087,
+    "lng": 121.552719
+  },
+  {
+    "id": "nimby-religion-449",
+    "category": "religion",
+    "name": "財團法人台北市基督教興隆教會",
+    "subtype": "基督教",
+    "address": "臺北市文山區興福里景華街133號",
+    "lat": 24.996445,
+    "lng": 121.547463
+  },
+  {
+    "id": "nimby-religion-504",
+    "category": "religion",
+    "name": "財團法人台北市基督教虎林街浸信會",
+    "subtype": "基督教",
+    "address": "臺北市信義區國業里虎林街222巷35號1樓",
+    "lat": 25.036687,
+    "lng": 121.576495
+  },
+  {
+    "id": "nimby-religion-533",
+    "category": "religion",
+    "name": "財團法人台北市基督教金燈台宣教基金會",
+    "subtype": "基督教",
+    "address": "臺北市信義區興隆里忠孝東路4段560號6樓之2",
+    "lat": 25.040984,
+    "lng": 121.563891
+  },
+  {
+    "id": "nimby-religion-360",
+    "category": "religion",
+    "name": "財團法人台北市基督教錫安堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區錦安里金山南路2段215巷18號",
+    "lat": 25.02765,
+    "lng": 121.527089
+  },
+  {
+    "id": "nimby-religion-462",
+    "category": "religion",
+    "name": "財團法人台北市基督教長老會西松國語禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市松山區東光里南京東路5段123巷8弄25號",
+    "lat": 25.053549,
+    "lng": 121.561945
+  },
+  {
+    "id": "nimby-religion-328",
+    "category": "religion",
+    "name": "財團法人台北市基督教靈泉堂",
+    "subtype": "基督教",
+    "address": "臺北市士林區舊佳里中正路212巷3弄3號",
+    "lat": 25.096031,
+    "lng": 121.526005
+  },
+  {
+    "id": "nimby-religion-526",
+    "category": "religion",
+    "name": "財團法人台北市基督環球傳道會",
+    "subtype": "基督教",
+    "address": "臺北市中山區興亞里松江路22號12樓",
+    "lat": 25.046867,
+    "lng": 121.532722
+  },
+  {
+    "id": "nimby-religion-496",
+    "category": "religion",
+    "name": "財團法人台北市基督福音基金會",
+    "subtype": "基督教",
+    "address": "臺北市信義區信義路4段460號22樓",
+    "lat": 25.032823,
+    "lng": 121.558797
+  },
+  {
+    "id": "nimby-religion-135",
+    "category": "religion",
+    "name": "財團法人台北市士林神農宮",
+    "subtype": "道教",
+    "address": "臺北市士林區舊佳里前街74號",
+    "lat": 25.097813,
+    "lng": 121.526438
+  },
+  {
+    "id": "nimby-religion-362",
+    "category": "religion",
+    "name": "財團法人台北市大安區基督教浸信宣道會",
+    "subtype": "基督教",
+    "address": "臺北市大安區住安里瑞安街23巷11號",
+    "lat": 25.031126,
+    "lng": 121.544675
+  },
+  {
+    "id": "nimby-religion-295",
+    "category": "religion",
+    "name": "財團法人台北市大安鄭良霈宗祠",
+    "subtype": "其他",
+    "address": "臺北市大安區安和路2段181巷13號樓",
+    "lat": 25.027395,
+    "lng": 121.550445
+  },
+  {
+    "id": "nimby-religion-453",
+    "category": "religion",
+    "name": "財團法人台北市天主教善牧修女會",
+    "subtype": "天主教",
+    "address": "臺北市北投區中心里中和街20巷28號4樓",
+    "lat": 25.138503,
+    "lng": 121.504492
+  },
+  {
+    "id": "nimby-religion-363",
+    "category": "religion",
+    "name": "財團法人台北市天主教耶穌孝女會",
+    "subtype": "天主教",
+    "address": "臺北市內湖區港都里內湖路1段629巷101弄20號",
+    "lat": 25.028156,
+    "lng": 121.530798
+  },
+  {
+    "id": "nimby-religion-480",
+    "category": "religion",
+    "name": "財團法人台北市天主教聖母聖心傳教修女會",
+    "subtype": "天主教",
+    "address": "臺北市萬華區保德里德昌街125巷11號5樓",
+    "lat": 25.024007,
+    "lng": 121.497009
+  },
+  {
+    "id": "nimby-religion-64",
+    "category": "religion",
+    "name": "財團法人台北市天師宮",
+    "subtype": "道教",
+    "address": "臺北市大同區國慶里延平北路3段99號",
+    "lat": 25.067934,
+    "lng": 121.511045
+  },
+  {
+    "id": "nimby-religion-42",
+    "category": "religion",
+    "name": "財團法人台北市天德堂總堂",
+    "subtype": "天德教",
+    "address": "臺北市大安區黎和里和平東路3段596號",
+    "lat": 25.013982,
+    "lng": 121.562146
+  },
+  {
+    "id": "nimby-religion-323",
+    "category": "religion",
+    "name": "財團法人台北市天母基督教會",
+    "subtype": "基督教",
+    "address": "臺北市士林區天母里天玉街63號",
+    "lat": 25.122035,
+    "lng": 121.530737
+  },
+  {
+    "id": "nimby-religion-3",
+    "category": "religion",
+    "name": "財團法人台北市妙德蘭若",
+    "subtype": "佛教",
+    "address": "臺北市士林區永福里仰德大道2段41巷24號",
+    "lat": 25.105667,
+    "lng": 121.54245
+  },
+  {
+    "id": "nimby-religion-179",
+    "category": "religion",
+    "name": "財團法人台北市妙道院",
+    "subtype": "佛教",
+    "address": "臺北市中山區新庄里農安街87號",
+    "lat": 25.064981,
+    "lng": 121.528843
+  },
+  {
+    "id": "nimby-religion-180",
+    "category": "religion",
+    "name": "財團法人台北市廣照宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區壽德里長泰街54號",
+    "lat": 25.023558,
+    "lng": 121.500416
+  },
+  {
+    "id": "nimby-religion-331",
+    "category": "religion",
+    "name": "財團法人台北市建成基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市大同區建泰里承德路1段77巷29號",
+    "lat": 25.052127,
+    "lng": 121.518427
+  },
+  {
+    "id": "nimby-religion-459",
+    "category": "religion",
+    "name": "財團法人台北市復原耶穌基督教會",
+    "subtype": "基督教",
+    "address": "臺北市松山區慈祐里八德路4段699號8樓之1",
+    "lat": 25.050207,
+    "lng": 121.576644
+  },
+  {
+    "id": "nimby-religion-499",
+    "category": "religion",
+    "name": "財團法人台北市慈雲天上聖母基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市松山區安平里寶清街42號",
+    "lat": 25.053149,
+    "lng": 121.567581
+  },
+  {
+    "id": "nimby-religion-11",
+    "category": "religion",
+    "name": "財團法人台北市放生念佛會",
+    "subtype": "佛教",
+    "address": "臺北市松山區吉仁里延吉街33號",
+    "lat": 25.045785,
+    "lng": 121.553717
+  },
+  {
+    "id": "nimby-religion-516",
+    "category": "religion",
+    "name": "財團法人台北市教會聚會所",
+    "subtype": "基督教",
+    "address": "臺北市信義區中興里信義路4段460號5樓之1",
+    "lat": 25.032823,
+    "lng": 121.558797
+  },
+  {
+    "id": "nimby-religion-412",
+    "category": "religion",
+    "name": "財團法人台北市文化清真寺",
+    "subtype": "回教",
+    "address": "臺北市中正區林興里辛亥路1段25巷3號",
+    "lat": 25.019385,
+    "lng": 121.527973
+  },
+  {
+    "id": "nimby-religion-329",
+    "category": "religion",
+    "name": "財團法人台北市文林基督教會",
+    "subtype": "基督教",
+    "address": "臺北市士林區德華里文林路661巷3號",
+    "lat": 25.100531,
+    "lng": 121.522128
+  },
+  {
+    "id": "nimby-religion-493",
+    "category": "religion",
+    "name": "財團法人台北市新北投基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市北投區長安里溫泉路35-2號",
+    "lat": 25.134377,
+    "lng": 121.503091
+  },
+  {
+    "id": "nimby-religion-287",
+    "category": "religion",
+    "name": "財團法人台北市新起會",
+    "subtype": "其他",
+    "address": "臺北市萬華區福星里長沙街2段111號",
+    "lat": 25.040516,
+    "lng": 121.503715
+  },
+  {
+    "id": "nimby-religion-334",
+    "category": "religion",
+    "name": "財團法人台北市春生堂大稻埕基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市大同區延平里甘州街40號2樓",
+    "lat": 25.059639,
+    "lng": 121.512718
+  },
+  {
+    "id": "nimby-religion-113",
+    "category": "religion",
+    "name": "財團法人台北市普濟寺",
+    "subtype": "佛教",
+    "address": "臺北市大同區建明里華陰街100號",
+    "lat": 25.050495,
+    "lng": 121.514104
+  },
+  {
+    "id": "nimby-religion-59",
+    "category": "religion",
+    "name": "財團法人台北市景福宮",
+    "subtype": "道教",
+    "address": "臺北市中山區圓山里德惠街11號",
+    "lat": 25.066756,
+    "lng": 121.525501
+  },
+  {
+    "id": "nimby-religion-311",
+    "category": "religion",
+    "name": "財團法人台北市景美集應廟",
+    "subtype": "道教",
+    "address": "臺北市文山區景行里景美街37號",
+    "lat": 24.991696,
+    "lng": 121.541883
+  },
+  {
+    "id": "nimby-religion-73",
+    "category": "religion",
+    "name": "財團法人台北市智仁宮",
+    "subtype": "道教",
+    "address": "臺北市大同區國慶里昌吉街95巷23號",
+    "lat": 25.066853,
+    "lng": 121.513196
+  },
+  {
+    "id": "nimby-religion-18",
+    "category": "religion",
+    "name": "財團法人台北市木柵忠順廟",
+    "subtype": "道教",
+    "address": "臺北市文山區順興里中崙路13號",
+    "lat": 24.983608,
+    "lng": 121.564626
+  },
+  {
+    "id": "nimby-religion-56",
+    "category": "religion",
+    "name": "財團法人台北市朱厝崙福聚宮",
+    "subtype": "道教",
+    "address": "臺北市中山區力行里龍江路55巷21號",
+    "lat": 25.049554,
+    "lng": 121.542033
+  },
+  {
+    "id": "nimby-religion-335",
+    "category": "religion",
+    "name": "財團法人台北市李春生紀念基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市大同區永樂里貴德街44號",
+    "lat": 25.055153,
+    "lng": 121.508258
+  },
+  {
+    "id": "nimby-religion-196",
+    "category": "religion",
+    "name": "財團法人台北市東和禪寺",
+    "subtype": "佛教",
+    "address": "臺北市中正區東門里仁愛路1段21-33號",
+    "lat": 25.039451,
+    "lng": 121.522558
+  },
+  {
+    "id": "nimby-religion-421",
+    "category": "religion",
+    "name": "財團法人台北市東門基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市中正區三愛里仁愛路2段76號",
+    "lat": 25.038022,
+    "lng": 121.530259
+  },
+  {
+    "id": "nimby-religion-207",
+    "category": "religion",
+    "name": "財團法人台北市松山寺",
+    "subtype": "佛教",
+    "address": "臺北市信義區雙和里吳興街284巷17之1號",
+    "lat": 25.023841,
+    "lng": 121.564093
+  },
+  {
+    "id": "nimby-religion-1",
+    "category": "religion",
+    "name": "財團法人台北市松山慈祐宮",
+    "subtype": "道教",
+    "address": "臺北市松山區慈祐里八德路4段761號",
+    "lat": 25.051058,
+    "lng": 121.577717
+  },
+  {
+    "id": "nimby-religion-218",
+    "category": "religion",
+    "name": "財團法人台北市松山車層鄭氏宗祠",
+    "subtype": "其他",
+    "address": "臺北市信義區雅祥里基隆路1段35巷7-20號1樓",
+    "lat": 25.048136,
+    "lng": 121.569861
+  },
+  {
+    "id": "nimby-religion-195",
+    "category": "religion",
+    "name": "財團法人台北市林東山堂",
+    "subtype": "其他",
+    "address": "臺北市中山區朱馥里長春路187號10樓",
+    "lat": 25.054847,
+    "lng": 121.537752
+  },
+  {
+    "id": "nimby-religion-197",
+    "category": "religion",
+    "name": "財團法人台北市楊豐隆宗祠",
+    "subtype": "其他",
+    "address": "臺北市北投區石牌里西安街1段165巷8弄6號4樓",
+    "lat": 25.109316,
+    "lng": 121.517817
+  },
+  {
+    "id": "nimby-religion-454",
+    "category": "religion",
+    "name": "財團法人台北市民生社區基督教會",
+    "subtype": "基督教",
+    "address": "臺北市松山區三民里民生東路5段138巷3號3樓之7",
+    "lat": 25.058468,
+    "lng": 121.561677
+  },
+  {
+    "id": "nimby-religion-390",
+    "category": "religion",
+    "name": "財團法人台北市永樂基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區力行里遼寧街105巷37號",
+    "lat": 25.051231,
+    "lng": 121.543203
+  },
+  {
+    "id": "nimby-religion-49",
+    "category": "religion",
+    "name": "財團法人台北市永靜廟",
+    "subtype": "道教",
+    "address": "臺北市中山區集英里錦西街9號",
+    "lat": 25.060429,
+    "lng": 121.52144
+  },
+  {
+    "id": "nimby-religion-89",
+    "category": "religion",
+    "name": "財團法人台北市法華寺",
+    "subtype": "佛教",
+    "address": "臺北市萬華區仁德里西寧南路194號",
+    "lat": 25.038786,
+    "lng": 121.505964
+  },
+  {
+    "id": "nimby-religion-162",
+    "category": "religion",
+    "name": "財團法人台北市法雨寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區泉源里登山路108號",
+    "lat": 25.147577,
+    "lng": 121.5177
+  },
+  {
+    "id": "nimby-religion-446",
+    "category": "religion",
+    "name": "財團法人台北市活石基督徒團契",
+    "subtype": "基督教",
+    "address": "臺北市文山區萬興里指南路2段45巷24弄17號",
+    "lat": 24.989464,
+    "lng": 121.575361
+  },
+  {
+    "id": "nimby-religion-84",
+    "category": "religion",
+    "name": "財團法人台北市淨土宗善導寺",
+    "subtype": "佛教",
+    "address": "臺北市中正區梅花里忠孝東路1段23號",
+    "lat": 25.044966,
+    "lng": 121.524838
+  },
+  {
+    "id": "nimby-religion-424",
+    "category": "religion",
+    "name": "財團法人台北市濟南基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市中正區幸福里中山南路3號",
+    "lat": 25.043478,
+    "lng": 121.519407
+  },
+  {
+    "id": "nimby-religion-192",
+    "category": "religion",
+    "name": "財團法人台北市濟陽柯蔡公所",
+    "subtype": "其他",
+    "address": "臺北市中山區中吉里吉林路109,111號2之3樓",
+    "lat": 25.056622,
+    "lng": 121.530295
+  },
+  {
+    "id": "nimby-religion-486",
+    "category": "religion",
+    "name": "財團法人台北市猶太教會",
+    "subtype": "其他",
+    "address": "臺北市中山區圓山里民族東路16號2樓",
+    "lat": 25.124117,
+    "lng": 121.522093
+  },
+  {
+    "id": "nimby-religion-366",
+    "category": "religion",
+    "name": "財團法人台北市瑞安街基督徒聚會",
+    "subtype": "基督教",
+    "address": "臺北市大安區龍生里瑞安街244巷43號",
+    "lat": 25.027894,
+    "lng": 121.538799
+  },
+  {
+    "id": "nimby-religion-226",
+    "category": "religion",
+    "name": "財團法人台北市白奇郭氏宗祠",
+    "subtype": "其他",
+    "address": "臺北市大同區老師里延平北路4段181號4樓",
+    "lat": 25.073683,
+    "lng": 121.51152
+  },
+  {
+    "id": "nimby-religion-36",
+    "category": "religion",
+    "name": "財團法人台北市白雲禪寺",
+    "subtype": "佛教",
+    "address": "臺北市大安區義安里安和路2段20巷2號",
+    "lat": 25.032021,
+    "lng": 121.552064
+  },
+  {
+    "id": "nimby-religion-181",
+    "category": "religion",
+    "name": "財團法人台北市真武殿",
+    "subtype": "道教",
+    "address": "臺北市萬華區菜園里西昌街38,40號",
+    "lat": 25.042321,
+    "lng": 121.500644
+  },
+  {
+    "id": "nimby-religion-183",
+    "category": "religion",
+    "name": "財團法人台北市福佑宮",
+    "subtype": "道教",
+    "address": "臺北市大安區誠安里安東街32號",
+    "lat": 25.044223,
+    "lng": 121.542473
+  },
+  {
+    "id": "nimby-religion-502",
+    "category": "religion",
+    "name": "財團法人台北市福智佛教基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市松山區東勢里南京東路4段137號12樓",
+    "lat": 25.051803,
+    "lng": 121.55534
+  },
+  {
+    "id": "nimby-religion-391",
+    "category": "religion",
+    "name": "財團法人台北市福音山基督教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區松江里民權東路2段160號2樓之1",
+    "lat": 25.062221,
+    "lng": 121.535172
+  },
+  {
+    "id": "nimby-religion-203",
+    "category": "religion",
+    "name": "財團法人台北市義和堂",
+    "subtype": "其他",
+    "address": "臺北市松山區中華里南京東路4段55-1號11樓",
+    "lat": 25.05186,
+    "lng": 121.552385
+  },
+  {
+    "id": "nimby-religion-107",
+    "category": "religion",
+    "name": "財團法人台北市聖觀寺",
+    "subtype": "佛教",
+    "address": "臺北市大同區光能里赤峰街33巷1號",
+    "lat": 25.054251,
+    "lng": 121.519523
+  },
+  {
+    "id": "nimby-religion-80",
+    "category": "religion",
+    "name": "財團法人台北市聖靈寺",
+    "subtype": "佛教",
+    "address": "臺北市中正區林興里汀州路3段10號",
+    "lat": 25.018035,
+    "lng": 121.527881
+  },
+  {
+    "id": "nimby-religion-51",
+    "category": "religion",
+    "name": "財團法人台北市臨濟護國禪寺",
+    "subtype": "佛教",
+    "address": "臺北市中山區圓山里玉門街9號",
+    "lat": 25.070762,
+    "lng": 121.51926
+  },
+  {
+    "id": "nimby-religion-103",
+    "category": "religion",
+    "name": "財團法人台北市至善堂",
+    "subtype": "佛教",
+    "address": "臺北市大同區延平里保安街49巷16號",
+    "lat": 25.059587,
+    "lng": 121.511874
+  },
+  {
+    "id": "nimby-religion-86",
+    "category": "religion",
+    "name": "財團法人台北市臺灣省城隍廟",
+    "subtype": "道教",
+    "address": "臺北市中正區光復里武昌街1段14號",
+    "lat": 25.043969,
+    "lng": 121.512764
+  },
+  {
+    "id": "nimby-religion-83",
+    "category": "religion",
+    "name": "財團法人台北市艋舺龍山寺",
+    "subtype": "佛教",
+    "address": "臺北市萬華區富民里廣州街211號",
+    "lat": 25.036779,
+    "lng": 121.499935
+  },
+  {
+    "id": "nimby-religion-88",
+    "category": "religion",
+    "name": "財團法人台北市華嚴蓮社",
+    "subtype": "佛教",
+    "address": "臺北市中正區幸市里濟南路2段44號",
+    "lat": 25.040406,
+    "lng": 121.530662
+  },
+  {
+    "id": "nimby-religion-96",
+    "category": "religion",
+    "name": "財團法人台北市萬和宮",
+    "subtype": "道教",
+    "address": "臺北市大同區鄰江里迪化街2段304號",
+    "lat": 25.071624,
+    "lng": 121.512043
+  },
+  {
+    "id": "nimby-religion-440",
+    "category": "religion",
+    "name": "財團法人台北市萬隆基督的教會",
+    "subtype": "基督教",
+    "address": "臺北市文山區萬年里羅斯福路5段176巷32號",
+    "lat": 25.004359,
+    "lng": 121.537
+  },
+  {
+    "id": "nimby-religion-47",
+    "category": "religion",
+    "name": "財團法人台北市蓮友念佛團",
+    "subtype": "佛教",
+    "address": "臺北市中山區力行里朱崙街63號",
+    "lat": 25.050077,
+    "lng": 121.541924
+  },
+  {
+    "id": "nimby-religion-190",
+    "category": "religion",
+    "name": "財團法人台北市蕉嶺涂公仁弘宗祠",
+    "subtype": "其他",
+    "address": "臺北市中山區正義里新生北路1段102巷10號8樓之3",
+    "lat": 25.04869,
+    "lng": 121.528548
+  },
+  {
+    "id": "nimby-religion-74",
+    "category": "religion",
+    "name": "財團法人台北市覺修宮",
+    "subtype": "道教",
+    "address": "臺北市大同區老師里重慶北路3段340號",
+    "lat": 25.076178,
+    "lng": 121.513646
+  },
+  {
+    "id": "nimby-religion-501",
+    "category": "religion",
+    "name": "財團法人台北市詹煜齋居士佛教文化獎學基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市大安區民炤里建國南路1段270巷10號",
+    "lat": 25.036389,
+    "lng": 121.536902
+  },
+  {
+    "id": "nimby-religion-488",
+    "category": "religion",
+    "name": "財團法人台北市護持大乘法脈基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市中山區中山里民生東路1段90號",
+    "lat": 25.057832,
+    "lng": 121.526998
+  },
+  {
+    "id": "nimby-religion-57",
+    "category": "religion",
+    "name": "財團法人台北市醒心宮",
+    "subtype": "道教",
+    "address": "臺北市大同區南芳里迪化街1段307巷9號",
+    "lat": 25.062129,
+    "lng": 121.509547
+  },
+  {
+    "id": "nimby-religion-288",
+    "category": "religion",
+    "name": "財團法人台北市金得利團",
+    "subtype": "其他",
+    "address": "臺北市萬華區雙園里西園路1段41-3號",
+    "lat": 25.040493,
+    "lng": 121.499996
+  },
+  {
+    "id": "nimby-religion-60",
+    "category": "religion",
+    "name": "財團法人台北市金萬成團",
+    "subtype": "道教",
+    "address": "臺北市大同區民權里民權西路184巷1號",
+    "lat": 25.06247,
+    "lng": 121.514764
+  },
+  {
+    "id": "nimby-religion-464",
+    "category": "religion",
+    "name": "財團法人台北市金陵基督長老教會",
+    "subtype": "基督教",
+    "address": "臺北市松山區東勢里南京東路4段133巷6弄20號",
+    "lat": 25.052781,
+    "lng": 121.554443
+  },
+  {
+    "id": "nimby-religion-168",
+    "category": "religion",
+    "name": "財團法人台北市關渡宮",
+    "subtype": "道教",
+    "address": "臺北市北投區關渡里知行路360號",
+    "lat": 25.11764,
+    "lng": 121.464039
+  },
+  {
+    "id": "nimby-religion-525",
+    "category": "religion",
+    "name": "財團法人台北市陳悅記老師府基金會",
+    "subtype": "其他",
+    "address": "臺北市大同區老師里重慶北路3段9巷2號",
+    "lat": 25.064306,
+    "lng": 121.514132
+  },
+  {
+    "id": "nimby-religion-201",
+    "category": "religion",
+    "name": "財團法人台北市陳有天堂",
+    "subtype": "其他",
+    "address": "臺北市大安區敦安里安和路1段112巷19號7樓",
+    "lat": 25.033995,
+    "lng": 121.550698
+  },
+  {
+    "id": "nimby-religion-324",
+    "category": "religion",
+    "name": "財團法人台北市陽明山山仔后基督教會",
+    "subtype": "基督教",
+    "address": "臺北市士林區陽明里華岡路47巷1號2樓",
+    "lat": 25.137751,
+    "lng": 121.541744
+  },
+  {
+    "id": "nimby-religion-52",
+    "category": "religion",
+    "name": "財團法人台北市雙境廟",
+    "subtype": "道教",
+    "address": "臺北市中山區松江里松江路235巷22號",
+    "lat": 25.058775,
+    "lng": 121.534201
+  },
+  {
+    "id": "nimby-religion-53",
+    "category": "religion",
+    "name": "財團法人台北市雙福宮",
+    "subtype": "佛教",
+    "address": "臺北市大同區雙連里雙連街37號",
+    "lat": 25.058798,
+    "lng": 121.519062
+  },
+  {
+    "id": "nimby-religion-191",
+    "category": "religion",
+    "name": "財團法人台北市靈源寺",
+    "subtype": "佛教",
+    "address": "臺北市信義區四育里虎林街26巷5號",
+    "lat": 25.048915,
+    "lng": 121.575433
+  },
+  {
+    "id": "nimby-religion-500",
+    "category": "religion",
+    "name": "財團法人台北市青龍天上聖母基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市大安區龍安里和平東路1段183巷23號",
+    "lat": 25.028551,
+    "lng": 121.533099
+  },
+  {
+    "id": "nimby-religion-379",
+    "category": "religion",
+    "name": "財團法人台北市韓國基督教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區興亞里松江路22號2樓",
+    "lat": 25.046867,
+    "lng": 121.532722
+  },
+  {
+    "id": "nimby-religion-204",
+    "category": "religion",
+    "name": "財團法人台北市顏榮公",
+    "subtype": "其他",
+    "address": "臺北市松山區富錦里新東街37號",
+    "lat": 25.059887,
+    "lng": 121.565681
+  },
+  {
+    "id": "nimby-religion-489",
+    "category": "religion",
+    "name": "財團法人台北市養興宗教基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市中正區同安街90號",
+    "lat": 25.021634,
+    "lng": 121.52013
+  },
+  {
+    "id": "nimby-religion-296",
+    "category": "religion",
+    "name": "財團法人台北市黃姓集英堂",
+    "subtype": "其他",
+    "address": "臺北市大安區敦化南路351巷46號",
+    "lat": 25.043399,
+    "lng": 121.550937
+  },
+  {
+    "id": "nimby-religion-229",
+    "category": "religion",
+    "name": "財團法人台北江夏黃種德堂大宗祠",
+    "subtype": "其他",
+    "address": "臺北市萬華區青山里廣州街265巷3號",
+    "lat": 25.037318,
+    "lng": 121.496524
+  },
+  {
+    "id": "nimby-religion-530",
+    "category": "religion",
+    "name": "財團法人台北清真寺基金會",
+    "subtype": "回教",
+    "address": "臺北市大安區龍安里新生南路2段62號",
+    "lat": 25.027937,
+    "lng": 121.534212
+  },
+  {
+    "id": "nimby-religion-209",
+    "category": "religion",
+    "name": "財團法人台北湄聖宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區榮德里武成街124號",
+    "lat": 25.020558,
+    "lng": 121.493804
+  },
+  {
+    "id": "nimby-religion-130",
+    "category": "religion",
+    "name": "財團法人台北葫蘆寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區葫蘆里延平北路5段285巷35號",
+    "lat": 25.085346,
+    "lng": 121.508601
+  },
+  {
+    "id": "nimby-religion-46",
+    "category": "religion",
+    "name": "財團法人台北行天宮",
+    "subtype": "道教",
+    "address": "臺北市中山區行政里民權東路2段109號",
+    "lat": 25.062753,
+    "lng": 121.533502
+  },
+  {
+    "id": "nimby-religion-217",
+    "category": "religion",
+    "name": "財團法人台北行天宮北投分宮",
+    "subtype": "道教",
+    "address": "臺北市北投區一德里中央北路4段18巷50號",
+    "lat": 25.136679,
+    "lng": 121.477706
+  },
+  {
+    "id": "nimby-religion-227",
+    "category": "religion",
+    "name": "財團法人台北霞里江氏宗祠",
+    "subtype": "其他",
+    "address": "臺北市大同區大有里環河北路1段313號",
+    "lat": 25.059529,
+    "lng": 121.508618
+  },
+  {
+    "id": "nimby-religion-176",
+    "category": "religion",
+    "name": "財團法人台灣佛教道友會",
+    "subtype": "佛教",
+    "address": "臺北市大同區民權里保安街1之12號8樓",
+    "lat": 25.059641,
+    "lng": 121.514358
+  },
+  {
+    "id": "nimby-religion-406",
+    "category": "religion",
+    "name": "財團法人台灣基督四方教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區中山里民生東路1段72號4樓之1",
+    "lat": 25.057918,
+    "lng": 121.52649
+  },
+  {
+    "id": "nimby-religion-433",
+    "category": "religion",
+    "name": "財團法人台灣基督教恩惠福音會",
+    "subtype": "基督教",
+    "address": "臺北市內湖區港墘里內湖路1段608號",
+    "lat": 25.078544,
+    "lng": 121.578434
+  },
+  {
+    "id": "nimby-religion-467",
+    "category": "religion",
+    "name": "財團法人台灣基督教福音貴格會",
+    "subtype": "基督教",
+    "address": "臺北市松山區吉祥里光復北路85巷7號",
+    "lat": 25.050598,
+    "lng": 121.558492
+  },
+  {
+    "id": "nimby-religion-503",
+    "category": "religion",
+    "name": "財團法人台灣基督教萬國聖經研究會",
+    "subtype": "基督教",
+    "address": "臺北市信義區泰和里吳興街583巷14弄23號",
+    "lat": 25.021434,
+    "lng": 121.570173
+  },
+  {
+    "id": "nimby-religion-450",
+    "category": "religion",
+    "name": "財團法人台灣基督教道生長老會",
+    "subtype": "基督教",
+    "address": "臺北市北投區秀山里中和街474巷2弄3號",
+    "lat": 25.145505,
+    "lng": 121.49551
+  },
+  {
+    "id": "nimby-religion-498",
+    "category": "religion",
+    "name": "財團法人台灣基督教道生長老會北投中和教會",
+    "subtype": "基督教",
+    "address": "臺北市北投區智仁里中和街493巷6-3號",
+    "lat": 25.144698,
+    "lng": 121.494724
+  },
+  {
+    "id": "nimby-religion-452",
+    "category": "religion",
+    "name": "財團法人台灣基督教道生院",
+    "subtype": "基督教",
+    "address": "臺北市北投區秀山里中和街錫安巷112號",
+    "lat": 25.147487,
+    "lng": 121.500858
+  },
+  {
+    "id": "nimby-religion-321",
+    "category": "religion",
+    "name": "財團法人台灣基督長老教會三角埔教會",
+    "subtype": "基督教",
+    "address": "臺北市士林區社新里延平北路6段261巷3號",
+    "lat": 25.088725,
+    "lng": 121.503905
+  },
+  {
+    "id": "nimby-religion-470",
+    "category": "religion",
+    "name": "財團法人台灣基督長老教會中崙教會",
+    "subtype": "基督教",
+    "address": "臺北市松山區福成里敦化南路1段80巷33號",
+    "lat": 25.046793,
+    "lng": 121.547144
+  },
+  {
+    "id": "nimby-religion-373",
+    "category": "religion",
+    "name": "財團法人台灣基督長老教會台北市安和教會",
+    "subtype": "基督教",
+    "address": "臺北市大安區敦安里仁愛路4段122巷54號1樓",
+    "lat": 25.034063,
+    "lng": 121.550122
+  },
+  {
+    "id": "nimby-religion-337",
+    "category": "religion",
+    "name": "財團法人台灣基督長老教會大安教會",
+    "subtype": "基督教",
+    "address": "臺北市大安區群賢里四維路216巷18-1號",
+    "lat": 25.025849,
+    "lng": 121.547173
+  },
+  {
+    "id": "nimby-religion-397",
+    "category": "religion",
+    "name": "財團法人台灣基督長老教會大直教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區大直里北安路651號1樓",
+    "lat": 25.08428,
+    "lng": 121.549149
+  },
+  {
+    "id": "nimby-religion-333",
+    "category": "religion",
+    "name": "財團法人台灣基督長老教會大稻埕教會",
+    "subtype": "基督教",
+    "address": "臺北市大同區延平里甘州街40號2樓",
+    "lat": 25.059639,
+    "lng": 121.512718
+  },
+  {
+    "id": "nimby-religion-322",
+    "category": "religion",
+    "name": "財團法人台灣基督長老教會百齡教會",
+    "subtype": "基督教",
+    "address": "臺北市士林區福順里重慶北路4段49巷15弄1號",
+    "lat": 25.081275,
+    "lng": 121.511612
+  },
+  {
+    "id": "nimby-religion-202",
+    "category": "religion",
+    "name": "財團法人台灣李氏宗祠",
+    "subtype": "其他",
+    "address": "臺北市松山區中正里南京東路3段309號4樓",
+    "lat": 25.051996,
+    "lng": 121.546938
+  },
+  {
+    "id": "nimby-religion-327",
+    "category": "religion",
+    "name": "財團法人台灣神學院",
+    "subtype": "基督教",
+    "address": "臺北市士林區永福里仰德大道2段2巷20號",
+    "lat": 25.101637,
+    "lng": 121.540901
+  },
+  {
+    "id": "nimby-religion-365",
+    "category": "religion",
+    "name": "財團法人台灣聖經公會",
+    "subtype": "基督教",
+    "address": "臺北市大安區民輝里仁愛路3段29號4樓E室",
+    "lat": 25.038607,
+    "lng": 121.534623
+  },
+  {
+    "id": "nimby-religion-540",
+    "category": "religion",
+    "name": "財團法人各各他浸信會",
+    "subtype": "基督教",
+    "address": "臺北市士林區永福里仰德大道2段21號樓",
+    "lat": 25.104667,
+    "lng": 121.541708
+  },
+  {
+    "id": "nimby-religion-193",
+    "category": "religion",
+    "name": "財團法人吳氏讓德堂",
+    "subtype": "其他",
+    "address": "臺北市中山區復華里南京東路3段215號",
+    "lat": 25.052076,
+    "lng": 121.542747
+  },
+  {
+    "id": "nimby-religion-213",
+    "category": "religion",
+    "name": "財團法人周振西宗祠",
+    "subtype": "其他",
+    "address": "臺北市中正區龍光里和平西路2段17號",
+    "lat": 25.028332,
+    "lng": 121.513736
+  },
+  {
+    "id": "nimby-religion-408",
+    "category": "religion",
+    "name": "財團法人基督之家",
+    "subtype": "基督教",
+    "address": "臺北市中正區幸福里青島東路51號3樓",
+    "lat": 25.042941,
+    "lng": 121.526204
+  },
+  {
+    "id": "nimby-religion-359",
+    "category": "religion",
+    "name": "財團法人基督徒聚會所",
+    "subtype": "基督教",
+    "address": "臺北市大安區永康里麗水街5之2號",
+    "lat": 25.031472,
+    "lng": 121.528893
+  },
+  {
+    "id": "nimby-religion-457",
+    "category": "religion",
+    "name": "財團法人基督恩光教會",
+    "subtype": "基督教",
+    "address": "臺北市松山區民福里民權東路3段191巷74號",
+    "lat": 25.065078,
+    "lng": 121.544915
+  },
+  {
+    "id": "nimby-religion-371",
+    "category": "religion",
+    "name": "財團法人基督教中國聖道會",
+    "subtype": "基督教",
+    "address": "臺北市大安區虎嘯里和平東路3段90號3樓",
+    "lat": 25.024295,
+    "lng": 121.551092
+  },
+  {
+    "id": "nimby-religion-420",
+    "category": "religion",
+    "name": "財團法人基督教中華傳道會天恩堂",
+    "subtype": "基督教",
+    "address": "臺北市中正區忠勤里中華路2段315巷27-33號",
+    "lat": 25.028486,
+    "lng": 121.506894
+  },
+  {
+    "id": "nimby-religion-415",
+    "category": "religion",
+    "name": "財團法人基督教中華海外宣道協會",
+    "subtype": "基督教",
+    "address": "臺北市中正區林興里羅斯福路3段140巷3號3樓",
+    "lat": 25.019884,
+    "lng": 121.528059
+  },
+  {
+    "id": "nimby-religion-427",
+    "category": "religion",
+    "name": "財團法人基督教中華福音神學基金會",
+    "subtype": "基督教",
+    "address": "臺北市中正區文盛里汀州路3段101號",
+    "lat": 25.01713,
+    "lng": 121.529531
+  },
+  {
+    "id": "nimby-religion-474",
+    "category": "religion",
+    "name": "財團法人基督教信義宗福祉會",
+    "subtype": "基督教",
+    "address": "臺北市松山區復盛里光復南路13巷41號2樓",
+    "lat": 25.04794,
+    "lng": 121.559909
+  },
+  {
+    "id": "nimby-religion-369",
+    "category": "religion",
+    "name": "財團法人基督教協同會頌主堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區通安里通化街162巷2號五樓",
+    "lat": 25.028507,
+    "lng": 121.553373
+  },
+  {
+    "id": "nimby-religion-506",
+    "category": "religion",
+    "name": "財團法人基督教台北市新使徒教會",
+    "subtype": "基督教",
+    "address": "臺北市信義區景聯里基隆路2段39巷5號2樓",
+    "lat": 25.031094,
+    "lng": 121.559281
+  },
+  {
+    "id": "nimby-religion-388",
+    "category": "religion",
+    "name": "財團法人基督教台北永約教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區朱園里松江路101號8樓",
+    "lat": 25.051155,
+    "lng": 121.533223
+  },
+  {
+    "id": "nimby-religion-426",
+    "category": "religion",
+    "name": "財團法人基督教台北真道教會",
+    "subtype": "基督教",
+    "address": "臺北市中正區幸福里齊東街82巷36號5樓",
+    "lat": 25.042365,
+    "lng": 121.528375
+  },
+  {
+    "id": "nimby-religion-405",
+    "category": "religion",
+    "name": "財團法人基督教台北神召會",
+    "subtype": "基督教",
+    "address": "臺北市中山區集英里民權西路53號4樓",
+    "lat": 25.063051,
+    "lng": 121.520494
+  },
+  {
+    "id": "nimby-religion-460",
+    "category": "religion",
+    "name": "財團法人基督教台北神的教會",
+    "subtype": "基督教",
+    "address": "臺北市松山區中華里南京東路4段53巷7弄1號",
+    "lat": 25.052785,
+    "lng": 121.551017
+  },
+  {
+    "id": "nimby-religion-383",
+    "category": "religion",
+    "name": "財團法人基督教台北純福音教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區行政里松江路473號3樓",
+    "lat": 25.066717,
+    "lng": 121.533492
+  },
+  {
+    "id": "nimby-religion-354",
+    "category": "religion",
+    "name": "財團法人基督教台北頌主堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區錦安里潮州街124號",
+    "lat": 25.028676,
+    "lng": 121.527286
+  },
+  {
+    "id": "nimby-religion-396",
+    "category": "religion",
+    "name": "財團法人基督教台北龍江路福音堂",
+    "subtype": "基督教",
+    "address": "臺北市中山區力行里龍江路76巷25號4樓",
+    "lat": 25.051416,
+    "lng": 121.539299
+  },
+  {
+    "id": "nimby-religion-356",
+    "category": "religion",
+    "name": "財團法人基督教台灣中國信徒佈道會",
+    "subtype": "基督教",
+    "address": "臺北市大安區龍坡里復興南路1段128之1號",
+    "lat": 25.042988,
+    "lng": 121.543454
+  },
+  {
+    "id": "nimby-religion-347",
+    "category": "religion",
+    "name": "財團法人基督教台灣崇真會",
+    "subtype": "基督教",
+    "address": "臺北市大安區大學里羅斯福路3段271號12 樓及12樓之一",
+    "lat": 25.018587,
+    "lng": 121.530703
+  },
+  {
+    "id": "nimby-religion-381",
+    "category": "religion",
+    "name": "財團法人基督教城光教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區集英里民生西路3巷2號2樓",
+    "lat": 25.058063,
+    "lng": 121.521691
+  },
+  {
+    "id": "nimby-religion-492",
+    "category": "religion",
+    "name": "財團法人基督教天母靈泉堂",
+    "subtype": "基督教",
+    "address": "臺北市北投區振華里榮華三路48號2樓",
+    "lat": 25.114193,
+    "lng": 121.520377
+  },
+  {
+    "id": "nimby-religion-341",
+    "category": "religion",
+    "name": "財團法人基督教天聲傳播協會",
+    "subtype": "基督教",
+    "address": "臺北市中山區朱崙里八德路2段251號3樓之4",
+    "lat": 25.046977,
+    "lng": 121.541038
+  },
+  {
+    "id": "nimby-religion-358",
+    "category": "religion",
+    "name": "財團法人基督教宇宙光全人關懷機構",
+    "subtype": "基督教",
+    "address": "臺北市大安區龍門里和平東路2段24號8樓",
+    "lat": 25.025636,
+    "lng": 121.536425
+  },
+  {
+    "id": "nimby-religion-342",
+    "category": "religion",
+    "name": "財團法人基督教工業福音團契",
+    "subtype": "基督教",
+    "address": "臺北市大安區龍門里和平東路2段24號7樓",
+    "lat": 25.025636,
+    "lng": 121.536425
+  },
+  {
+    "id": "nimby-religion-534",
+    "category": "religion",
+    "name": "財團法人基督教慕主先鋒基金會",
+    "subtype": "基督教",
+    "address": "臺北市中正區懷寧街112號6樓",
+    "lat": 25.041662,
+    "lng": 121.513899
+  },
+  {
+    "id": "nimby-religion-430",
+    "category": "religion",
+    "name": "財團法人基督教懷寧浸信會",
+    "subtype": "基督教",
+    "address": "臺北市中正區黎明里懷寧街49號",
+    "lat": 25.044441,
+    "lng": 121.514187
+  },
+  {
+    "id": "nimby-religion-364",
+    "category": "religion",
+    "name": "財團法人基督教改革宗長老會信安教會",
+    "subtype": "基督教",
+    "address": "臺北市大安區通化里光復南路632號2樓",
+    "lat": 25.031557,
+    "lng": 121.557251
+  },
+  {
+    "id": "nimby-religion-538",
+    "category": "religion",
+    "name": "財團法人基督教改革宗長老會信安教會",
+    "subtype": "基督教",
+    "address": "臺北市信義區景聯里基隆路2段39巷12號1 樓",
+    "lat": 25.030917,
+    "lng": 121.559182
+  },
+  {
+    "id": "nimby-religion-376",
+    "category": "religion",
+    "name": "財團法人基督教更生團契",
+    "subtype": "基督教",
+    "address": "臺北市中山區中吉里松江路132巷3號4樓",
+    "lat": 25.052992,
+    "lng": 121.532384
+  },
+  {
+    "id": "nimby-religion-410",
+    "category": "religion",
+    "name": "財團法人基督教會台北國語禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市中正區幸福里中山南路3號",
+    "lat": 25.043478,
+    "lng": 121.519407
+  },
+  {
+    "id": "nimby-religion-476",
+    "category": "religion",
+    "name": "財團法人基督教浸禮聖經會南港恩慈堂",
+    "subtype": "基督教",
+    "address": "臺北市南港區聯成里東新街67號",
+    "lat": 25.046654,
+    "lng": 121.588055
+  },
+  {
+    "id": "nimby-religion-378",
+    "category": "religion",
+    "name": "財團法人基督教浸禮聖經會台北會幕堂",
+    "subtype": "基督教",
+    "address": "臺北市中山區正得里中山北路1段105巷19號",
+    "lat": 25.050667,
+    "lng": 121.524035
+  },
+  {
+    "id": "nimby-religion-380",
+    "category": "religion",
+    "name": "財團法人基督教福音證主協會",
+    "subtype": "基督教",
+    "address": "臺北市中山區興亞里松江路22號8樓之3",
+    "lat": 25.046867,
+    "lng": 121.532722
+  },
+  {
+    "id": "nimby-religion-439",
+    "category": "religion",
+    "name": "財團法人基督教聖潔會",
+    "subtype": "基督教",
+    "address": "臺北市文山區興業里興隆路2段244巷37弄2號",
+    "lat": 24.999496,
+    "lng": 121.55332
+  },
+  {
+    "id": "nimby-religion-529",
+    "category": "religion",
+    "name": "財團法人基督教芥菜種基金會",
+    "subtype": "基督教",
+    "address": "臺北市中山區中山北路路2段185號4",
+    "lat": 25.061576,
+    "lng": 121.524155
+  },
+  {
+    "id": "nimby-religion-367",
+    "category": "religion",
+    "name": "財團法人基督教靈友堂",
+    "subtype": "基督教",
+    "address": "臺北市大安區龍坡里新生南路3段16巷9號",
+    "lat": 25.024606,
+    "lng": 121.533749
+  },
+  {
+    "id": "nimby-religion-343",
+    "category": "religion",
+    "name": "財團法人基督教青年歸主協會",
+    "subtype": "基督教",
+    "address": "臺北市大安區龍門里和平東路2段24號7樓之二",
+    "lat": 25.025636,
+    "lng": 121.536425
+  },
+  {
+    "id": "nimby-religion-200",
+    "category": "religion",
+    "name": "財團法人士林陳穎川宗祠",
+    "subtype": "其他",
+    "address": "臺北市士林區社子里社中街33巷12號",
+    "lat": 25.0882,
+    "lng": 121.509912
+  },
+  {
+    "id": "nimby-religion-512",
+    "category": "religion",
+    "name": "財團法人大湖基督教會",
+    "subtype": "基督教",
+    "address": "臺北市內湖區清白里金湖路16之3號",
+    "lat": 25.083545,
+    "lng": 121.595936
+  },
+  {
+    "id": "nimby-religion-340",
+    "category": "religion",
+    "name": "財團法人天主教拯亡修女會",
+    "subtype": "天主教",
+    "address": "臺北市大安區法治里通化街172號",
+    "lat": 25.027955,
+    "lng": 121.553482
+  },
+  {
+    "id": "nimby-religion-344",
+    "category": "religion",
+    "name": "財團法人天主教普照修女會",
+    "subtype": "天主教",
+    "address": "臺北市大安區大學里新生南路3段76巷9之2號",
+    "lat": 25.019078,
+    "lng": 121.533096
+  },
+  {
+    "id": "nimby-religion-338",
+    "category": "religion",
+    "name": "財團法人天主教社會服務修女會",
+    "subtype": "天主教",
+    "address": "臺北市大安區龍雲里敦化南路2段86號10樓",
+    "lat": 25.0259,
+    "lng": 121.530519
+  },
+  {
+    "id": "nimby-religion-339",
+    "category": "religion",
+    "name": "財團法人天主教耶穌寶血女修會",
+    "subtype": "天主教",
+    "address": "臺北市大安區古風里泰順街60巷18弄8號",
+    "lat": 25.022037,
+    "lng": 121.529828
+  },
+  {
+    "id": "nimby-religion-432",
+    "category": "religion",
+    "name": "財團法人天主教聖母聖心會",
+    "subtype": "天主教",
+    "address": "臺北市中正區黎明里中山北路1段2號10樓之3",
+    "lat": 25.046046,
+    "lng": 121.519469
+  },
+  {
+    "id": "nimby-religion-416",
+    "category": "religion",
+    "name": "財團法人天理教山名大教會台北市佈道所",
+    "subtype": "天理教",
+    "address": "臺北市中正區幸市里濟南路2段62巷14號4樓",
+    "lat": 25.038736,
+    "lng": 121.532089
+  },
+  {
+    "id": "nimby-religion-531",
+    "category": "religion",
+    "name": "財團法人孫大程佈道大會基金會",
+    "subtype": "基督教",
+    "address": "臺北市大安區濟南路3段9號6樓",
+    "lat": 25.040269,
+    "lng": 121.533704
+  },
+  {
+    "id": "nimby-religion-214",
+    "category": "religion",
+    "name": "財團法人少鑫紀念館",
+    "subtype": "其他",
+    "address": "臺北市中正區文北里公園路13號4樓",
+    "lat": 25.04549,
+    "lng": 121.517403
+  },
+  {
+    "id": "nimby-religion-350",
+    "category": "religion",
+    "name": "財團法人巴哈伊教台灣總會",
+    "subtype": "巴哈伊教",
+    "address": "臺北市大安區民炤里新生南路1段149-13號",
+    "lat": 25.035467,
+    "lng": 121.533093
+  },
+  {
+    "id": "nimby-religion-219",
+    "category": "religion",
+    "name": "財團法人惠安錦田黃姓宗祠",
+    "subtype": "其他",
+    "address": "臺北市信義區黎平里崇德街38巷7號4樓",
+    "lat": 25.023882,
+    "lng": 121.554046
+  },
+  {
+    "id": "nimby-religion-186",
+    "category": "religion",
+    "name": "財團法人承天武聖廟",
+    "subtype": "道教",
+    "address": "臺北市信義區黎安里臥龍街477-12號",
+    "lat": 25.016865,
+    "lng": 121.559824
+  },
+  {
+    "id": "nimby-religion-466",
+    "category": "religion",
+    "name": "財團法人改革宗神學宣教會",
+    "subtype": "基督教",
+    "address": "臺北市松山區東勢里南京東路4段75巷30號",
+    "lat": 25.052946,
+    "lng": 121.553579
+  },
+  {
+    "id": "nimby-religion-479",
+    "category": "religion",
+    "name": "財團法人新約教會台北教會",
+    "subtype": "基督教",
+    "address": "臺北市南港區南港里南港路1段289-1號4樓",
+    "lat": 25.054517,
+    "lng": 121.608226
+  },
+  {
+    "id": "nimby-religion-448",
+    "category": "religion",
+    "name": "財團法人新約教會景美教會",
+    "subtype": "基督教",
+    "address": "臺北市文山區景美里羅斯福路6段274號5樓",
+    "lat": 24.99141,
+    "lng": 121.54
+  },
+  {
+    "id": "nimby-religion-483",
+    "category": "religion",
+    "name": "財團法人新約教會石牌教會",
+    "subtype": "基督教",
+    "address": "臺北市北投區榮光里石牌路1段166巷11號5樓",
+    "lat": 25.1142,
+    "lng": 121.513765
+  },
+  {
+    "id": "nimby-religion-445",
+    "category": "religion",
+    "name": "財團法人木柵基督徒聚會",
+    "subtype": "基督教",
+    "address": "臺北市文山區樟腳里恆光街30巷17號",
+    "lat": 24.981786,
+    "lng": 121.566519
+  },
+  {
+    "id": "nimby-religion-220",
+    "category": "religion",
+    "name": "財團法人楊姓四知堂",
+    "subtype": "其他",
+    "address": "臺北市萬華區保德里東園街154巷39號",
+    "lat": 25.022556,
+    "lng": 121.496423
+  },
+  {
+    "id": "nimby-religion-225",
+    "category": "religion",
+    "name": "財團法人王氏太原堂",
+    "subtype": "其他",
+    "address": "臺北市大同區鄰江里迪化街2段243巷2號",
+    "lat": 25.071716,
+    "lng": 121.512697
+  },
+  {
+    "id": "nimby-religion-182",
+    "category": "religion",
+    "name": "財團法人理教總公所台灣清心堂公所",
+    "subtype": "理教",
+    "address": "臺北市萬華區新起里中華路1段174號",
+    "lat": 25.040156,
+    "lng": 121.506877
+  },
+  {
+    "id": "nimby-religion-518",
+    "category": "religion",
+    "name": "財團法人真耶穌教會台灣總會石牌分會",
+    "subtype": "基督教",
+    "address": "臺北市北投區文林里致遠一路1段27、29號1-4樓、2-3樓",
+    "lat": 25.108114,
+    "lng": 121.516771
+  },
+  {
+    "id": "nimby-religion-199",
+    "category": "religion",
+    "name": "財團法人石牌賴五榮宗祠",
+    "subtype": "其他",
+    "address": "臺北市北投區裕民里懷德街11巷10號5樓",
+    "lat": 25.111765,
+    "lng": 121.518744
+  },
+  {
+    "id": "nimby-religion-394",
+    "category": "religion",
+    "name": "財團法人美國基督教神召會台灣事務所",
+    "subtype": "基督教",
+    "address": "臺北市中山區中山里長春路21號5樓",
+    "lat": 25.055057,
+    "lng": 121.524159
+  },
+  {
+    "id": "nimby-religion-541",
+    "category": "religion",
+    "name": "財團法人臺北市基督教偕烏妹紀念基金會",
+    "subtype": "基督教",
+    "address": "臺北市中山區興亞里松江路22號6樓之1",
+    "lat": 25.046867,
+    "lng": 121.532722
+  },
+  {
+    "id": "nimby-religion-484",
+    "category": "religion",
+    "name": "財團法人臺北市基督教石牌浸信會",
+    "subtype": "基督教",
+    "address": "臺北市北投區立農里吉利街259巷7-2號2樓",
+    "lat": 25.118616,
+    "lng": 121.51079
+  },
+  {
+    "id": "nimby-religion-543",
+    "category": "religion",
+    "name": "財團法人臺北市大乘基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市中正區漢口街1段132號6樓",
+    "lat": 25.045086,
+    "lng": 121.509926
+  },
+  {
+    "id": "nimby-religion-544",
+    "category": "religion",
+    "name": "財團法人臺北市松山東社慈福基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市松山區介壽里民生東路5段36巷8弄11號2樓",
+    "lat": 25.057333,
+    "lng": 121.559857
+  },
+  {
+    "id": "nimby-religion-205",
+    "category": "religion",
+    "name": "財團法人臺北市臺疆樂善壇",
+    "subtype": "道教",
+    "address": "臺北市大同區永樂里長安西路263號",
+    "lat": 25.052125,
+    "lng": 121.510872
+  },
+  {
+    "id": "nimby-religion-546",
+    "category": "religion",
+    "name": "財團法人臺北市葛浦陽堂基金會",
+    "subtype": "其他",
+    "address": "臺北市中山區中吉里吉林路75號",
+    "lat": 25.054484,
+    "lng": 121.530251
+  },
+  {
+    "id": "nimby-religion-353",
+    "category": "religion",
+    "name": "財團法人臺灣基督長老教會宣教中心",
+    "subtype": "基督教",
+    "address": "臺北市大安區大學里羅斯福路3段269巷3號6樓",
+    "lat": 25.019064,
+    "lng": 121.531107
+  },
+  {
+    "id": "nimby-religion-402",
+    "category": "religion",
+    "name": "財團法人臺灣基督長老教會雙連教會",
+    "subtype": "基督教",
+    "address": "臺北市中山區聚盛里中山北路2段111號",
+    "lat": 25.060121,
+    "lng": 121.523168
+  },
+  {
+    "id": "nimby-religion-294",
+    "category": "religion",
+    "name": "財團法人艋舺清水巖祖師廟",
+    "subtype": "佛教",
+    "address": "臺北市萬華區新起里康定路81號",
+    "lat": 25.040281,
+    "lng": 121.50264
+  },
+  {
+    "id": "nimby-religion-514",
+    "category": "religion",
+    "name": "財團法人華藏佛教基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市文山區試院里木柵路1段58巷15號",
+    "lat": 24.986338,
+    "lng": 121.54694
+  },
+  {
+    "id": "nimby-religion-536",
+    "category": "religion",
+    "name": "財團法人華藏淨宗弘化基金會",
+    "subtype": "宗教團體",
+    "address": "臺北市大安區信義路4段341號5樓",
+    "lat": 25.0333,
+    "lng": 121.556702
+  },
+  {
+    "id": "nimby-religion-292",
+    "category": "religion",
+    "name": "財團法人萬慶巖清水祖師廟",
+    "subtype": "道教",
+    "address": "臺北市文山區景慶里萬慶街124號",
+    "lat": 24.995038,
+    "lng": 121.536657
+  },
+  {
+    "id": "nimby-religion-224",
+    "category": "religion",
+    "name": "財團法人詹氏大宗祠",
+    "subtype": "其他",
+    "address": "臺北市大同區蓬萊里承德路3段67號7樓",
+    "lat": 25.06562,
+    "lng": 121.518557
+  },
+  {
+    "id": "nimby-religion-184",
+    "category": "religion",
+    "name": "財團法人通化堂",
+    "subtype": "一貫道",
+    "address": "臺北市大安區群賢里復興南路2段179號4樓",
+    "lat": 25.026948,
+    "lng": 121.54368
+  },
+  {
+    "id": "nimby-religion-299",
+    "category": "religion",
+    "name": "財團法人金龍院",
+    "subtype": "佛教",
+    "address": "臺北市內湖區碧山里內湖路3段256巷2號",
+    "lat": 25.092255,
+    "lng": 121.586323
+  },
+  {
+    "id": "nimby-religion-223",
+    "category": "religion",
+    "name": "財團法人陳德星堂",
+    "subtype": "其他",
+    "address": "臺北市大同區星明里寧夏路27號",
+    "lat": 25.056031,
+    "lng": 121.51543
+  },
+  {
+    "id": "nimby-religion-277",
+    "category": "religion",
+    "name": "財團法人陽明山五福宮",
+    "subtype": "道教",
+    "address": "臺北市北投區永和里行義路1號",
+    "lat": 25.124052,
+    "lng": 121.525838
+  },
+  {
+    "id": "nimby-religion-326",
+    "category": "religion",
+    "name": "財團法人陽明山基督教天母禮拜堂",
+    "subtype": "基督教",
+    "address": "臺北市士林區天母里中山北路7段216巷1號",
+    "lat": 25.125861,
+    "lng": 121.533002
+  },
+  {
+    "id": "nimby-religion-524",
+    "category": "religion",
+    "name": "財團法人高佛成基金會",
+    "subtype": "其他",
+    "address": "臺北市文山區景慶里溪口街1巷5號4樓",
+    "lat": 24.994113,
+    "lng": 121.539917
+  },
+  {
+    "id": "nimby-religion-248",
+    "category": "religion",
+    "name": "農禪寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區八仙里大度路112號",
+    "lat": 25.121921,
+    "lng": 121.495182
+  },
+  {
+    "id": "nimby-religion-93",
+    "category": "religion",
+    "name": "通法寺",
+    "subtype": "佛教",
+    "address": "臺北市中正區螢圃里廈門街34巷15號",
+    "lat": 25.026054,
+    "lng": 121.516991
+  },
+  {
+    "id": "nimby-religion-276",
+    "category": "religion",
+    "name": "金剛寺",
+    "subtype": "佛教",
+    "address": "臺北市中山區劍潭里中山北路4段71巷2弄臨三號",
+    "lat": 25.080922,
+    "lng": 121.525913
+  },
+  {
+    "id": "nimby-religion-122",
+    "category": "religion",
+    "name": "金山寺",
+    "subtype": "佛教",
+    "address": "臺北市南港區中南里中南街168巷1號",
+    "lat": 25.050957,
+    "lng": 121.614056
+  },
+  {
+    "id": "nimby-religion-177",
+    "category": "religion",
+    "name": "金碧宮",
+    "subtype": "道教",
+    "address": "臺北市內湖區內湖里金龍路92號",
+    "lat": 25.085246,
+    "lng": 121.591379
+  },
+  {
+    "id": "nimby-religion-268",
+    "category": "religion",
+    "name": "鎮安宮",
+    "subtype": "道教",
+    "address": "臺北市中山區金泰里基湖路151巷46弄6號",
+    "lat": 25.077173,
+    "lng": 121.564803
+  },
+  {
+    "id": "nimby-religion-92",
+    "category": "religion",
+    "name": "長慶廟",
+    "subtype": "道教",
+    "address": "臺北市中正區板溪里晉江街34號",
+    "lat": 25.025103,
+    "lng": 121.521845
+  },
+  {
+    "id": "nimby-religion-244",
+    "category": "religion",
+    "name": "關渡萬善同公祠",
+    "subtype": "道教",
+    "address": "臺北市北投區一德里大度路3段336號",
+    "lat": 25.12421,
+    "lng": 121.465106
+  },
+  {
+    "id": "nimby-religion-304",
+    "category": "religion",
+    "name": "陽明山公館里關聖帝君廟",
+    "subtype": "道教",
+    "address": "臺北市士林區公館里永公路350巷55號1樓",
+    "lat": 25.124101,
+    "lng": 121.565449
+  },
+  {
+    "id": "nimby-religion-154",
+    "category": "religion",
+    "name": "陽明山慈惠堂",
+    "subtype": "道教",
+    "address": "臺北市北投區溫泉里奇岩路17號",
+    "lat": 25.133791,
+    "lng": 121.507958
+  },
+  {
+    "id": "nimby-religion-160",
+    "category": "religion",
+    "name": "陽明黃帝神宮",
+    "subtype": "軒轅教",
+    "address": "臺北市北投區大同里豐年路1段20巷1號",
+    "lat": 25.134378,
+    "lng": 121.498177
+  },
+  {
+    "id": "nimby-religion-87",
+    "category": "religion",
+    "name": "集義宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區富福里康定路249號",
+    "lat": 25.03491,
+    "lng": 121.50129
+  },
+  {
+    "id": "nimby-religion-290",
+    "category": "religion",
+    "name": "雲來寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區奇岩里公館路186號",
+    "lat": 25.128394,
+    "lng": 121.50713
+  },
+  {
+    "id": "nimby-religion-150",
+    "category": "religion",
+    "name": "靈法寺",
+    "subtype": "佛教",
+    "address": "臺北市北投區開明里長壽路20號",
+    "lat": 25.142855,
+    "lng": 121.504043
+  },
+  {
+    "id": "nimby-religion-97",
+    "category": "religion",
+    "name": "青雲宮",
+    "subtype": "道教",
+    "address": "臺北市大同區民權里民權西路160巷30弄7號",
+    "lat": 25.061315,
+    "lng": 121.515769
+  },
+  {
+    "id": "nimby-religion-104",
+    "category": "religion",
+    "name": "青龍宮",
+    "subtype": "道教",
+    "address": "臺北市萬華區和平里雙園街60巷88號",
+    "lat": 25.028823,
+    "lng": 121.49244
+  },
+  {
+    "id": "nimby-religion-142",
+    "category": "religion",
+    "name": "飛龍寺",
+    "subtype": "佛教",
+    "address": "臺北市士林區東山里東山路25巷81弄62號",
+    "lat": 25.132752,
+    "lng": 121.536689
+  },
+  {
+    "id": "nimby-religion-269",
+    "category": "religion",
+    "name": "鶴鳴精舍",
+    "subtype": "佛教",
+    "address": "臺北市士林區平等里平菁街42巷9號",
+    "lat": 25.129992,
+    "lng": 121.571965
+  },
+  {
+    "id": "nimby-religion-37",
+    "category": "religion",
+    "name": "龍雲寺",
+    "subtype": "佛教",
+    "address": "臺北市大同區景星里延平北路3段18巷1號",
+    "lat": 25.064075,
+    "lng": 121.510769
+  },
+  {
+    "id": "nimby-waste-nwt-landfill-1",
+    "category": "waste",
+    "name": "新北市政府環境保護局三峽碳中和樂園",
+    "subtype": "垃圾掩埋場",
+    "address": "新北市三峽區中正路3段262號",
+    "lat": 24.903575,
+    "lng": 121.353544
+  },
+  {
+    "id": "nimby-waste-nwt-landfill-3",
+    "category": "waste",
+    "name": "新北市政府環境保護局八里垃圾掩埋場",
+    "subtype": "垃圾掩埋場",
+    "address": "新北市八里區中山路3段403號",
+    "lat": 25.138167,
+    "lng": 121.374088
+  },
+  {
+    "id": "nimby-waste-nwt-landfill-2",
+    "category": "waste",
+    "name": "新北市政府環境保護局樹林灰渣掩埋場",
+    "subtype": "垃圾掩埋場",
+    "address": "新北市樹林區中山路三段216號",
+    "lat": 24.973205,
+    "lng": 121.396396
+  },
+  {
+    "id": "nimby-waste-1",
+    "category": "waste",
+    "name": "臺北市廢棄物處理場",
+    "subtype": "廢棄物處理場",
+    "address": "臺北市南港區南深路37號",
+    "lat": 25.029597,
+    "lng": 121.62132
+  }
+]

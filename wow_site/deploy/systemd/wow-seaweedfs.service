@@ -1,0 +1,42 @@
+[Unit]
+Description=WOW SeaweedFS (master + volume + filer + S3 gateway)
+Documentation=https://github.com/seaweedfs/seaweedfs
+# 資料放獨立 XFS 資料碟，掛不上就不要啟動，避免寫到根目錄。
+Requires=data.mount
+After=network-online.target data.mount
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=seaweed
+Group=seaweed
+# SeaweedFS 4.54（2026-11-16 發布）。
+# 單節點：master / volume / filer / S3 gateway 同一個行程。
+# -ip 與 -ip.bind 都鎖 127.0.0.1：weed server 是單一行程，-ip.bind 對 master /
+# volume / filer / S3 gateway 一起生效，其中 9333 / 8080 / 8888 沒有任何驗證，
+# 綁 0.0.0.0 等於開給 LAN 與 tailnet。對外的兩個入口都走 nginx：
+#   - 本機站台：/rental-images/ → wow_seaweedfs（sites-available/wow）
+#   - 外網 front-door：172.16.0.10:8333 → wow_seaweedfs
+#     （deploy/nginx/wow-rental-images-lan.conf，只准 GET/HEAD/OPTIONS）
+# -volume.max=30：預設 8 個 volume 會被 rental-images 佔滿，導致其他
+# collection（wow-models）拿不到 writable volume，寫入回 500。
+# 每個 volume 上限 30 GB，30 個＝900 GB 邏輯容量，實際受資料碟 150 GB 限制。
+ExecStart=/usr/local/bin/weed server \
+    -dir=/data/seaweedfs \
+    -ip=127.0.0.1 \
+    -ip.bind=127.0.0.1 \
+    -master.port=9333 \
+    -volume.port=8080 \
+    -filer.port=8888 \
+    -s3 \
+    -s3.port=8333 \
+    -volume.max=30
+Restart=always
+RestartSec=5
+# 關機時讓 volume 把 .idx 與 filer metadata 收尾，別硬砍。
+TimeoutStopSec=120
+LimitNOFILE=65536
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,11 @@
+[project]
+name = "label-studio-tools"
+version = "0.1.0"
+description = "Label Studio 標籤清理工具（移除指定／孤兒標籤的標註框）"
+requires-python = ">=3.10"
+dependencies = [
+  "loguru>=0.7.2"
+]
+
+[tool.uv]
+package = false

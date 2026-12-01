@@ -1,0 +1,4 @@
+/* 讓 App 具備繁體中文語系，Siri 才會為中文片語建立語音訓練語料。 */
+"CFBundleDisplayName" = "WOW 挖屋";
+"CFBundleName" = "WOW 挖屋";
+"NSSiriUsageDescription" = "用語音找房、查看收藏與詢問租屋問題。";

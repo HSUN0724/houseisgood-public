@@ -1,0 +1,25 @@
+[Unit]
+Description=WOW site backend (FastAPI / uvicorn)
+After=network-online.target postgresql@18-main.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=student
+Group=student
+WorkingDirectory=/home/student/houseisgood/wow_site
+Environment=HOME=/home/student
+Environment=PYTHONUNBUFFERED=1
+# pg_stat_activity 與慢查詢 log 用來辨識行程（session.py 預設也是這個值）。
+Environment=PGAPPNAME=wow-backend
+SyslogIdentifier=wow-backend
+# 直接執行 venv 內的 uvicorn，不經過 `uv run`：少一層行程，訊號傳遞較單純。
+# 不設 EnvironmentFile：settings 由 CWD 的 .env 讀取（pydantic env_file=".env"）。
+ExecStart=/home/student/houseisgood/wow_site/.venv/bin/uvicorn backend.main:app --host 0.0.0.0 --port 8000
+Restart=always
+RestartSec=3
+TimeoutStopSec=30
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

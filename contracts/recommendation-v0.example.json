@@ -1,0 +1,38 @@
+{
+  "score_kind": "quality",
+  "data_mode": "demo",
+  "items": [
+    {
+      "listing_id": 5910012345,
+      "title": "展示用範例房源（非真實刊登）",
+      "rent": 18000,
+      "property_type": "獨立套房",
+      "size_description": "約 10 坪",
+      "floor_description": "3 樓",
+      "source": "591",
+      "source_url": "https://example.invalid/listing/5910012345",
+      "image_urls": [
+        "https://example.invalid/images/5910012345-1.jpg"
+      ],
+      "score": {
+        "kind": "quality",
+        "status": "unavailable",
+        "total_score": null,
+        "grade": null
+      },
+      "reasons": [],
+      "evidence": [],
+      "rent_comparison": {
+        "status": "insufficient_data",
+        "listing_rent": 18000,
+        "median_rent": null,
+        "difference_from_median": null,
+        "sample_count": 0,
+        "group_description": null,
+        "source_description": null
+      }
+    }
+  ],
+  "total_count": 1,
+  "rent_filter_applied": false
+}

@@ -1,0 +1,48 @@
+[project]
+name = "house-web"
+version = "0.1.0"
+description = "House web project"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "sqlalchemy>=2.0.0",
+  "pydantic>=2.0.0",
+  "pydantic-settings>=2.0.0",
+  "structlog>=24.0.0"
+]
+
+[project.optional-dependencies]
+detection = [
+  "ultralytics>=8.4.155",
+  "httpx>=0.27.0",
+  "pillow>=10.0.0",
+  "numpy>=1.26.0",
+  # YOLO-World 的 CLIP 文字編碼器（OpenAI CLIP 的 ultralytics fork，模組名為 clip）。
+  "clip @ git+https://github.com/ultralytics/CLIP.git",
+  # SigLIP 2 全圖分類後端（是否含窗）。
+  "transformers>=4.49",
+  # Laya Vision 全圖分類後端（是否含窗）。注意：權重為 CC BY-NC-SA 4.0（非商用）。
+  "laya @ git+https://github.com/r33drichards/laya-vision"
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0.0",
+  "httpx>=0.27.0"
+]
+
+# Linux 上 torch 預設會安裝含 CUDA 的 wheel（約 2.5–3GB）；改抓 CPU-only
+# 版本（約 200MB）。macOS 維持 PyPI 預設（已含 MPS 支援）。
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cpu", marker = "sys_platform == 'linux'" }
+]
+
+[tool.uv]
+package = false

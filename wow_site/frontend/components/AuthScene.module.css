@@ -1,0 +1,66 @@
+.scene { color-scheme: light; color: #103f30; background: #f7f0df; min-height: 100dvh; overflow: hidden; }
+.board { position: relative; width: 100%; min-height: 760px; aspect-ratio: 3 / 2; overflow: hidden; }
+.art, .clip { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; }
+/* 只播放門與貓咪；保留尾巴可活動的完整範圍，不混合半透明的兩個姿勢。 */
+.clip { opacity: 0; pointer-events: none; clip-path: inset(6.5% 40.8% 10% 24%); background: transparent; }
+.clip.on { opacity: 1; }
+.headerRepair { display: none; }
+.cleanScene { clip-path: inset(6.5% 0 0 59.2%); }
+.nav { position: absolute; top: 0; left: 5%; width: 90%; height: 6.5%; display: flex; align-items: center; justify-content: center; background: #fcf7eb; border-radius: 0 0 30px 0; font-weight: 700; z-index: 2; }
+.navLinks { display: flex; align-items: center; justify-content: center; gap: clamp(20px, 3vw, 48px); }
+.navLinks a { padding: 6px; white-space: nowrap; }
+.brand { position: absolute; left: 0; top: 0; width: 12.5%; aspect-ratio: 1; border-radius: 50%; background: #fcf7eb; overflow: hidden; }
+.brand img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.nav a:hover { text-decoration: underline; }
+.panel { position: absolute; left: 60.6%; top: 15.8%; width: 33.8%; height: 74.7%; overflow-y: auto; padding: clamp(20px, 2.5vw, 44px); border-radius: 30px; background: #fcf7eb; box-shadow: 0 8px 35px #183f3010; }
+.tabs { display: flex; justify-content: center; gap: 24px; margin-bottom: 24px; border-bottom: 1px solid #ded8c9; }
+.tabs a { padding: 8px 24px; font-weight: 700; color: #77776e; }
+.tabs a[aria-current="page"] { color: #0b4431; border-bottom: 2px solid #0b4431; }
+.panel :global(.card) { border: 0; border-radius: 0; padding: 0; background: transparent; box-shadow: none; }
+.panel :global(.input) { color: #173f30; background: #fffdf8; border-color: #d8d2c2; }
+.panel :global(.label), .panel label { color: #173f30; }
+.panel :global(.btn-primary) { color: #fff9ed; background: #0b4431; border-radius: 28px; }
+.panel h1 { color: #0b4431 !important; }
+.panel p { color: #67695f; }
+.panel p[role="alert"] { color: #a33325; }
+.panel a { color: #15543b; }
+.panel :global(input[type="checkbox"]) { accent-color: #0b4431; }
+.panel a:focus-visible, .nav a:focus-visible { outline: 3px solid #bd923f; outline-offset: 3px; }
+.status { text-align: center; padding: 16px; font-size: 13px; color: #62634e; }
+.entering .nav { pointer-events: none; }
+@media (min-width: 901px) {
+  .entering .nav { background: transparent; border-radius: 0; }
+  .entering .brand { background: transparent; }
+  .entering .brand img { clip-path: circle(45% at 50% 50%); }
+  /* 補回素材內原導覽列與 Logo 的背景，避免隱藏按鈕後仍留下文字。 */
+  .entering .headerRepair {
+    display: block;
+    z-index: 1;
+    clip-path: polygon(0 0, 100% 0, 100% 6.5%, 17% 6.5%, 17% 16%, 4.9% 16%, 4.9% 6.5%, 0 6.5%);
+  }
+}
+@media (min-width: 1600px) { .board { max-width: 1600px; margin: auto; } }
+@media (max-width: 900px) {
+  .board { aspect-ratio: auto; min-height: 100dvh; padding: 330px 16px 24px; }
+  .art, .clip { width: 165%; max-width: none; height: 340px; object-fit: fill; }
+  .nav { top: 0; left: 0; width: 100%; height: 52px; border-radius: 0; gap: 0; font-size: 12px; }
+  .navLinks { margin-left: 64px; gap: clamp(8px, 2vw, 20px); }
+  .brand { top: 4px; left: 10px; width: 62px; }
+  .panel { position: relative; inset: auto; width: 100%; max-width: 480px; height: auto; margin: 0 auto; padding: 24px; overflow: visible; }
+  /* 只取原圖 x=416..846、y=66..916：完整門框與貓咪，不帶左側標語。 */
+  .scene:has(.entering)::before { content: ""; position: fixed; inset: 0; z-index: 99; background: #f7f0df; }
+  .board.entering {
+    position: fixed; inset: auto; left: 50%; top: 50%; z-index: 100;
+    width: min(calc(100vw - 24px), calc(50.5882dvh - 16.1882px));
+    height: auto; aspect-ratio: 430 / 850; transform: translate(-50%, -50%);
+    min-height: 0; padding: 0; overflow: visible; clip-path: inset(0);
+    background: #f7f0df;
+  }
+  .entering .art, .entering .clip {
+    width: 357.2093%; height: 120.4706%;
+    left: -96.7442%; top: -7.7647%;
+  }
+  .entering .nav, .entering .headerRepair { display: none; }
+  :global(body:has([data-auth-entering="true"])) { overflow: hidden; }
+}
+@media (prefers-reduced-motion: reduce) { .clip { display: none; } }

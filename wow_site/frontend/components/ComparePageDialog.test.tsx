@@ -1,0 +1,32 @@
+import { fireEvent, render, screen, within, waitFor } from "@testing-library/react";
+import { beforeEach, expect, test, vi } from "vitest";
+import ComparePage from "@/app/compare/page";
+import { compareData } from "./__fixtures__/system-compare";
+vi.mock("@/lib/use-logged-in", () => ({useLoggedIn:()=>true}));
+vi.mock("@/components/MemberPage", () => ({MemberPage:({children}:{children:React.ReactNode})=><main>{children}</main>}));
+vi.mock("@/lib/api", () => ({api:vi.fn(async(path:string)=>path === "/api/meta" ? {furniture:{},amenities:{}} : compareData)}));
+vi.mock("@/lib/compare", () => ({getCompareIds:()=>[1,2,3],removeCompareId:vi.fn(),setCompareIds:vi.fn()}));
+vi.mock("@/components/ListingDetail", () => ({ListingDetail:({id,onBack}:{id:string;onBack:()=>void})=><div>預覽房源 {id}<button onClick={onBack}>關閉預覽</button></div>}));
+beforeEach(()=>{
+  localStorage.clear();
+  HTMLDialogElement.prototype.showModal=function(){this.setAttribute("open","");};
+  HTMLDialogElement.prototype.close=function(){this.removeAttribute("open");this.dispatchEvent(new Event("close"));};
+});
+test("detail buttons open the shared dialog and closing preserves comparison controls",async()=>{
+  const href=location.href;
+  render(<ComparePage/>);
+  const detailButtons=await screen.findAllByRole("button",{name:/查看 .* 的詳情/});
+  expect(screen.queryByRole("link",{name:"查看詳情"})).toBeNull();
+  fireEvent.click(screen.getByRole("checkbox",{name:"只看差異"}));
+  fireEvent.click(detailButtons[0]);
+  const dialog=screen.getByRole("dialog",{name:"房屋詳細資料"});
+  expect(within(dialog).getByText("預覽房源 1")).toBeTruthy();
+  expect(document.body.style.overflow).toBe("hidden");
+  expect(location.href).toBe(href);
+  fireEvent.click(within(dialog).getByRole("button",{name:"關閉預覽"}));
+  await waitFor(()=>expect(screen.queryByRole("dialog")).toBeNull());
+  expect(screen.getByRole("checkbox",{name:"只看差異"})).toHaveProperty("checked",true);
+  expect(document.body.style.overflow).toBe("");
+  fireEvent.click(screen.getAllByRole("button",{name:/查看 .* 的詳情/})[1]);
+  expect(within(screen.getByRole("dialog")).getByText("預覽房源 2")).toBeTruthy();
+});

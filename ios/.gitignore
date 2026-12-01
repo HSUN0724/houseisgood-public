@@ -1,0 +1,13 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# 專案設定檔（換機器時各自產生）
+WOW.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist

@@ -1,0 +1,1056 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 會員頁使用原圖完整舞台；其他頁面保留原有導覽與內容寬度。 */
+body:has([data-auth-scene]) > header,
+body:has([data-auth-scene]) > footer { display: none; }
+body:has([data-auth-scene]) > main#main {
+  max-width: none;
+  padding: 0;
+}
+
+/* 地圖模式：寬螢幕（xl，地圖與列表左右並排）整頁鎖在視窗高度，只有房屋列表可以捲動。
+   手機與平板是上下排，鎖住的話篩選列＋地圖就把高度吃光、列表只剩幾十 px，
+   所以改成整頁正常捲動（地圖在上、列表接在下面）。 */
+html:has(.search-page-map) {
+  scrollbar-gutter: auto;
+}
+
+@media (min-width: 1280px) {
+  body:has(.search-page-map) {
+    height: 100dvh;
+    overflow: hidden;
+  }
+}
+
+body:has(.search-page-map) > header.site-nav-shell {
+  position: relative;
+}
+
+body:has(.search-page-map) > main#main {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding-bottom: 0;
+}
+
+body:has(.search-page-map) > footer {
+  display: none;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html:has(.search-page, .member-page) {
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    @apply min-h-dvh bg-surface font-sans text-slate-900 antialiased dark:bg-night dark:text-slate-100;
+    text-rendering: optimizeLegibility;
+  }
+
+  .dark {
+    color-scheme: dark;
+  }
+
+  /* 首頁全寬場景：body 只有首頁會掛 .home。overflow-x: clip 讓 hero 可以
+     用負 margin 撐到 100vw，又不會出現橫向捲軸。 */
+  body.home {
+    @apply bg-cream text-forest;
+    overflow-x: clip;
+  }
+
+  body.home footer {
+    border-color: transparent;
+    background: transparent;
+  }
+
+  /* 首頁三個區塊要能長到 96rem，預設 main 的 7xl 上限會先擋住。 */
+  body.home main {
+    max-width: none;
+    padding-inline: 0;
+  }
+
+  .dark body.home {
+    @apply bg-home-night text-cream;
+  }
+
+  ::selection {
+    @apply bg-emerald-200/70 text-emerald-950 dark:bg-emerald-500/30 dark:text-emerald-100;
+  }
+
+  a,
+  button,
+  input,
+  select,
+  textarea,
+  summary {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-600 focus-visible:ring-offset-2 focus-visible:ring-offset-surface dark:focus-visible:ring-emerald-400 dark:focus-visible:ring-offset-night;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* Only the browsing pages use site-nav; auth pages retain their original layout. */
+  body:has(.site-nav) {
+    isolation: isolate;
+  }
+
+  .page-foliage {
+    position: absolute;
+    inset-inline: 0;
+    bottom: 100%;
+    height: clamp(140px, 16vw, 310px);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 200ms ease-out;
+  }
+
+  .page-foliage[data-visible="true"] { opacity: 1; visibility: visible; }
+
+  .page-foliage img {
+    position: absolute;
+    bottom: 0;
+    height: 100%;
+    width: auto;
+  }
+
+  .page-foliage img:first-of-type { left: 0; }
+  .page-foliage img:last-of-type { right: 0; transform: scaleX(-1); }
+
+  body:has(.site-nav) > main {
+    position: relative;
+    z-index: 2;
+  }
+
+  body:has(.site-nav) > footer {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* Above page content and navigation, below the unchanged welcome overlay (z-60). */
+  body:has(.site-nav) > button[aria-controls="floating-chat-panel"],
+  body:has(.site-nav) #floating-chat-panel {
+    z-index: 55;
+  }
+
+  .site-nav {
+    min-height: 64px;
+  }
+
+  .site-nav-brand {
+    justify-self: start;
+    white-space: nowrap;
+  }
+
+  .site-nav-account > :not(span) {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 359px) {
+    nav.site-nav { column-gap: 8px; padding-inline: 8px; }
+    .site-nav .site-nav-brand { gap: 6px; }
+    .site-nav-brand img { width: 32px; height: 32px; }
+    .site-nav-brand > span > span:first-child { font-size: 1rem; }
+  }
+
+  @media (min-width: 1024px) {
+    nav.site-nav {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      column-gap: 24px;
+      padding-block: 8px;
+    }
+
+    .site-nav .site-nav-links {
+      order: initial;
+      width: auto;
+      flex-wrap: nowrap;
+      gap: 28px;
+    }
+
+    .site-nav .site-nav-account {
+      justify-self: end;
+      margin-left: 0;
+    }
+  }
+
+  .home-hero.home-main-hero,
+  .home-hero.search-hero,
+  .home-hero.detail-hero {
+    display: grid;
+    align-items: center;
+    min-height: clamp(320px, 39svh, 430px);
+    padding: 96px 24px 48px;
+    background-position: center 60%;
+  }
+
+  .home-main-hero > div,
+  .search-hero > div {
+    width: 100%;
+  }
+
+  .home-main-hero #home-title {
+    font-size: clamp(1.75rem, 4vw, 3.5rem);
+  }
+
+  .home-main-hero p {
+    margin-top: 0.75rem;
+  }
+
+  .home-main-hero form {
+    margin-top: 1.25rem;
+  }
+
+  @media (max-width: 639px) {
+    .home-hero.home-main-hero,
+    .home-hero.search-hero,
+    .home-hero.detail-hero {
+      min-height: 330px;
+      padding: 112px 16px 32px;
+    }
+
+    /* 搜尋、收藏、比較、房東專區的標題區：寬幅 hero 圖在手機上用 cover 只剩中間約四成。
+       改用手機專用的直式圖（原圖完整放在下方，上方延伸出牆面），標題和桌面一樣疊在
+       圖上的牆面，整張圖不裁切。標題區高度跟著圖的比例（1170×1050）走。 */
+    .home-hero.search-hero {
+      align-items: start;
+      min-height: calc(100vw * 1050 / 1170);
+      padding: 124px 16px 0;
+      background-image: url("/home/hero-light-mobile.webp");
+      background-size: 100% auto;
+      background-position: center bottom;
+      background-repeat: no-repeat;
+    }
+
+    .dark .home-hero.search-hero {
+      background-image: url("/home/hero-dark-mobile.webp");
+    }
+  }
+
+  body:has(.listing-detail) {
+    @apply bg-cream text-forest dark:bg-home-night dark:text-cream;
+  }
+
+  body:has(.listing-detail) footer {
+    @apply border-forest/10 bg-cream-card text-forest/60 dark:border-home-night-border dark:bg-home-night-card dark:text-cream/60;
+  }
+
+  main:has(> .listing-detail) {
+    max-width: none;
+    padding-top: 0;
+    padding-inline: 0;
+  }
+
+  main > .listing-detail {
+    display: grid;
+    grid-template-columns: minmax(16px, 1fr) minmax(0, 1036px) minmax(16px, 1fr);
+  }
+
+  main > .listing-detail > * {
+    grid-column: 2;
+    min-width: 0;
+  }
+
+  body:has(main > .listing-detail) {
+    overflow-x: clip;
+  }
+
+  main > .listing-detail > .detail-hero {
+    grid-column: 1 / -1;
+    margin-inline: 0;
+    border-radius: 0;
+  }
+
+  .detail-overview-content {
+    display: grid;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  .detail-overview-top {
+    grid-column: 1 / -1;
+  }
+
+  .detail-overview-top h1 {
+    margin-top: 0.5rem;
+  }
+
+  .detail-overview-facts > div {
+    display: flex;
+    align-items: baseline;
+    gap: 0.4rem;
+  }
+
+  .detail-overview-facts dd {
+    margin-top: 0;
+  }
+
+  .listing-detail .card {
+    @apply rounded-2xl border-white/80 bg-cream-card shadow-[0_8px_28px_-22px_rgba(120,90,30,0.2)] dark:border-home-night-border dark:bg-home-night-card;
+  }
+
+  dialog:has(.listing-detail) > .card {
+    @apply bg-cream dark:bg-home-night;
+  }
+
+  .detail-hero {
+    place-items: center;
+  }
+
+  .listing-detail .section-title {
+    @apply font-display text-xl font-black text-forest dark:text-cream;
+  }
+
+  .listing-detail .section-title > svg {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .detail-sections > section {
+    padding: 1rem;
+  }
+
+  .detail-sections > section > div:nth-child(2) {
+    margin-top: 0.75rem;
+  }
+
+  .listing-detail .btn-primary,
+  .listing-detail .detail-overview button[aria-pressed="true"] {
+    @apply border-forest bg-forest text-cream hover:bg-forest-soft dark:border-forest-soft dark:bg-forest-soft;
+  }
+
+  .listing-detail .btn-ghost {
+    @apply border-forest/30 bg-transparent text-forest hover:bg-forest/5 dark:border-cream/30 dark:text-cream dark:hover:bg-white/10;
+  }
+
+  .detail-sections {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .detail-sections > section {
+    min-width: 0;
+  }
+
+  .listing-detail #analysis {
+    position: relative;
+    background-image: radial-gradient(ellipse at top right, #f3dda84d, transparent 55%);
+  }
+
+  .listing-detail .detail-analysis-block {
+    @apply relative h-full rounded-2xl border border-white bg-white/60 py-3 pl-14 pr-3 dark:border-home-night-border dark:bg-white/5;
+  }
+
+  .detail-analysis-block p,
+  .detail-analysis-block ul {
+    font-size: 0.8125rem;
+    line-height: 1.5;
+  }
+
+  .detail-analysis-icon {
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+    width: 2.25rem;
+    height: 2.25rem;
+    padding: 0.4rem;
+    border-radius: 50%;
+    color: #d68b14;
+    background: #fff0cb;
+  }
+
+  .listing-detail #features li,
+  .listing-detail #features li > button {
+    @apply border border-forest/10 bg-transparent dark:border-home-night-border;
+  }
+
+  .listing-detail #features li:has(> button) {
+    border: 0;
+  }
+
+  .listing-detail #features span[title] {
+    @apply rounded-full bg-forest/5 px-3 py-0.5 dark:bg-white/10;
+  }
+
+  .listing-detail #photos {
+    @apply border-0 bg-transparent p-0 shadow-none;
+  }
+
+  .listing-detail #photos > div:first-child {
+    @apply px-1 pb-2;
+  }
+
+  .listing-detail #photos .section-title {
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+
+  .listing-detail #photos button {
+    @apply rounded-2xl border-0;
+  }
+
+  .listing-detail #conditions dl > div {
+    @apply flex flex-wrap items-baseline justify-between gap-2 border-b border-forest/5 pb-3 dark:border-white/5;
+  }
+
+  .listing-detail #conditions dl {
+    column-gap: 1rem;
+    row-gap: 0.75rem;
+  }
+
+  .listing-detail #location iframe {
+    display: block;
+    height: clamp(300px, 42vw, 480px);
+  }
+
+  @media (max-width: 767px) {
+    body:has(.listing-detail) > button[aria-controls="floating-chat-panel"] {
+      bottom: calc(5.5rem + env(safe-area-inset-bottom));
+      width: 3rem;
+      height: 3rem;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .detail-overview-content {
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+    }
+
+    .detail-hero h2 {
+      font-size: 2.5rem;
+    }
+
+    .listing-detail #analysis::after {
+      content: "";
+      position: absolute;
+      top: -1.75rem;
+      right: 1.25rem;
+      width: 120px;
+      height: 72px;
+      background: url("/home/cat-peek.webp") center / contain no-repeat;
+      pointer-events: none;
+    }
+
+    .listing-detail #analysis > div:first-child {
+      padding-right: 130px;
+    }
+  }
+
+  /* Search and member pages share the homepage palette. */
+  body:has(.search-page, .member-page) {
+    @apply bg-cream text-forest dark:bg-home-night dark:text-cream;
+  }
+
+  body:has(.search-page, .member-page) footer {
+    @apply border-forest/10 bg-cream-card text-forest/60 dark:border-home-night-border dark:bg-home-night-card dark:text-cream/60;
+  }
+
+  main:has(> .search-page, > .member-page, > .assistant-page) {
+    max-width: none;
+    padding-top: 0;
+    padding-inline: 0;
+  }
+
+  /* Keep the four browsing pages aligned without changing the shared member component. */
+  .search-page .search-body,
+  .member-page > div:has(> .favorites-content),
+  .member-page > div:has(> .compare-content),
+  .assistant-page .member-page > div {
+    max-width: 112rem;
+  }
+
+  @media (min-width: 1280px) {
+    .search-page .search-body {
+      grid-template-columns: minmax(300px, 20.6fr) minmax(0, 79.4fr);
+      column-gap: 1rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .assistant-page .assistant-layout {
+      grid-template-columns: minmax(300px, 20.6fr) minmax(0, 79.4fr);
+    }
+  }
+
+  :is(.search-page, .member-page) .card {
+    @apply rounded-3xl border-forest/10 bg-cream-card shadow-[0_8px_28px_-20px_rgba(18,61,44,0.25)] dark:border-home-night-border dark:bg-home-night-card;
+  }
+
+  :is(.search-page, .member-page) .label,
+  :is(.search-page, .member-page) .section-title {
+    @apply text-forest dark:text-cream;
+  }
+
+  :is(.search-page, .member-page) .btn-primary,
+  :is(.search-page, .member-page) .chip-on {
+    @apply border-forest bg-forest text-cream hover:border-forest-soft hover:bg-forest-soft dark:border-forest-soft dark:bg-forest-soft;
+  }
+
+  :is(.search-page, .member-page) .chip:not(.chip-on),
+  :is(.search-page, .member-page) .btn-ghost {
+    @apply border-forest/15 bg-white/60 text-forest hover:border-forest/40 hover:bg-cream dark:border-home-night-border dark:bg-home-night-card dark:text-cream dark:hover:bg-white/10;
+  }
+
+  :is(.search-page, .member-page) .btn {
+    @apply rounded-full;
+  }
+
+  .compare-content table thead th {
+    @apply border-forest/10 bg-cream-card dark:border-home-night-border dark:bg-home-night-card;
+  }
+
+  .assistant-page .assistant-panel.card {
+    @apply rounded-3xl bg-white/80 dark:bg-home-night-card;
+    display: flex;
+    flex-direction: column;
+    min-height: 620px;
+  }
+
+  .assistant-panel .assistant-compose {
+    margin-top: auto;
+    padding-top: 20px;
+  }
+
+  .assistant-history-empty {
+    min-height: 200px;
+    background: linear-gradient(150deg, transparent, #eddfc426);
+  }
+
+  .assistant-cat-scene {
+    width: min(100%, clamp(320px, 22vw, 384px));
+  }
+
+  .assistant-cat-scene img {
+    width: 100%;
+    height: auto;
+    animation: wow-cat-listen 4s ease-in-out infinite;
+  }
+
+  .chat-avatar {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    overflow: hidden;
+    border: 1px solid #e6d5ad;
+    border-radius: 50%;
+    background: #f9e9ba;
+    color: #123d2c;
+  }
+
+  .chat-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .chat-avatar svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .chat-avatar[data-kind="user"] {
+    @apply border-forest/15 bg-forest/10 text-forest dark:border-cream/20 dark:bg-cream/10 dark:text-cream;
+  }
+
+  .chat-avatar[data-active="true"] img {
+    animation: wow-cat-talk 700ms ease-in-out infinite;
+  }
+
+  .assistant-panel-heading .chat-avatar {
+    width: 48px;
+    height: 48px;
+    overflow: visible;
+  }
+
+  .assistant-panel-heading .chat-avatar::after {
+    content: "";
+    position: absolute;
+    right: -1px;
+    bottom: 0;
+    width: 12px;
+    height: 12px;
+    border: 2px solid #fdf9f0;
+    border-radius: 50%;
+    background: #15805a;
+  }
+
+  .assistant-typing {
+    display: inline-flex;
+    gap: 4px;
+  }
+
+  .assistant-typing i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #1e6b4c;
+    animation: wow-cat-talk 900ms ease-in-out infinite;
+  }
+
+  .assistant-typing i:nth-child(2) { animation-delay: 150ms; }
+  .assistant-typing i:nth-child(3) { animation-delay: 300ms; }
+
+  @media (max-width: 767px) {
+    .assistant-cat-scene { width: 240px; }
+    .assistant-services { grid-template-columns: 1fr; }
+    .assistant-history-empty { min-height: 120px; }
+  }
+
+  @media (min-width: 1280px) {
+    .search-filters > form > fieldset > div.flex {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .search-filters .chip {
+      justify-content: center;
+      padding-inline: 0.5rem;
+    }
+
+    .search-filters > form > .grid > fieldset > div {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  /* 亮暗各一張 hero 圖；瀏覽器只會下載目前套用的那張。 */
+  .home-hero {
+    background-image: url("/home/hero-light.webp");
+    background-position: 50% 40%;
+    background-size: cover;
+  }
+
+  .dark .home-hero {
+    background-image: url("/home/hero-dark.webp");
+  }
+
+  .card {
+    @apply rounded-2xl border border-slate-200/80 bg-white shadow-sm dark:border-night-border dark:bg-night-card dark:shadow-none;
+  }
+
+  .label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400;
+  }
+
+  .input {
+    @apply w-full min-w-0 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm transition placeholder:text-slate-400 hover:border-slate-400 focus:border-emerald-600 dark:border-night-border dark:bg-night-soft dark:text-slate-100 dark:placeholder:text-slate-400 dark:hover:border-slate-500 dark:focus:border-emerald-500;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg border border-transparent px-3.5 py-2 text-sm font-medium transition active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply bg-emerald-700 text-white shadow-sm hover:bg-emerald-800 dark:bg-emerald-600 dark:hover:bg-emerald-500;
+  }
+
+  .btn-ghost {
+    @apply border-slate-300 bg-white text-slate-700 hover:border-slate-400 hover:bg-slate-50 dark:border-night-border dark:bg-night-card dark:text-slate-200 dark:hover:border-slate-500 dark:hover:bg-white/10;
+  }
+
+  .btn-soft {
+    @apply bg-emerald-50 text-emerald-800 hover:bg-emerald-100 dark:bg-emerald-500/15 dark:text-emerald-300 dark:hover:bg-emerald-500/25;
+  }
+
+  .chip {
+    @apply inline-flex cursor-pointer select-none items-center gap-1.5 rounded-full border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-600 transition hover:border-slate-400 hover:text-slate-900 focus-within:ring-2 focus-within:ring-emerald-600 focus-within:ring-offset-2 focus-within:ring-offset-surface dark:border-night-border dark:bg-night-card dark:text-slate-300 dark:hover:border-slate-500 dark:hover:text-white dark:focus-within:ring-emerald-400 dark:focus-within:ring-offset-night;
+  }
+
+  .chip-on {
+    @apply border-emerald-700 bg-emerald-700 text-white hover:border-emerald-700 hover:text-white dark:border-emerald-600 dark:bg-emerald-600 dark:text-white dark:hover:border-emerald-600 dark:hover:text-white;
+  }
+
+  /* 兩條原生 range 疊在同一條軌道上；只有控制點可以拖，軌道本身不吃事件。 */
+  .range-input {
+    position: absolute;
+    top: 0;
+    /* 各延伸半個 44px 感應區，讓原生 thumb 中心與可見圓點對齊。 */
+    left: -22px;
+    width: calc(100% + 44px);
+    height: 44px;
+    touch-action: none;
+    margin: 0;
+    appearance: none;
+    -webkit-appearance: none;
+    background: transparent;
+    pointer-events: none;
+  }
+
+  /* 整條滑桿不畫 focus 框，改畫在下面的 .range-knob。 */
+  .range-input:focus-visible {
+    box-shadow: none;
+  }
+
+  .range-input::-webkit-slider-runnable-track {
+    height: 0.375rem;
+    background: transparent;
+  }
+
+  .range-input::-moz-range-track {
+    height: 0.375rem;
+    background: transparent;
+  }
+
+  /* 原生控制點只剩透明感應區；垂直置中要自己補，否則會貼齊軌道頂端。 */
+  .range-input::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    pointer-events: auto;
+    height: 44px;
+    width: 44px;
+    margin-top: -19px;
+    border: 0;
+    border-radius: 9999px;
+    background: transparent;
+    box-shadow: none;
+    cursor: grab;
+  }
+
+  .range-input::-moz-range-thumb {
+    pointer-events: auto;
+    height: 44px;
+    width: 44px;
+    border: 0;
+    border-radius: 9999px;
+    background: transparent;
+    box-shadow: none;
+    cursor: grab;
+  }
+
+  .range-input:active::-webkit-slider-thumb {
+    cursor: grabbing;
+  }
+
+  .range-input:active::-moz-range-thumb {
+    cursor: grabbing;
+  }
+
+  .range-knob {
+    position: absolute;
+    top: 50%;
+    height: 1.5rem;
+    width: 1.5rem;
+    transform: translate(-50%, -50%);
+    border-radius: 9999px;
+    border: 1px solid rgb(255 255 255 / 0.9);
+    background-color: #047857;
+    box-shadow: 0 1px 4px rgb(0 0 0 / 0.35);
+    pointer-events: none;
+    transition:
+      transform 140ms ease-out,
+      box-shadow 140ms ease-out,
+      background-color 140ms ease-out,
+      border-color 140ms ease-out;
+  }
+
+  .range-knob::after {
+    content: "";
+    position: absolute;
+    top: 14%;
+    left: 18%;
+    width: 32%;
+    height: 26%;
+    border-radius: 9999px;
+    background: rgb(255 255 255 / 0.85);
+    filter: blur(0.5px);
+    opacity: 0;
+    transition: opacity 140ms ease-out;
+  }
+
+  .range-input:hover + .range-knob {
+    box-shadow: 0 2px 8px rgb(5 150 105 / 0.4);
+  }
+
+  /* 按住拖曳（或鍵盤聚焦）時變成液態玻璃：半透明 + 模糊 + 高光 + 放大。 */
+  .range-input:active + .range-knob,
+  .range-input:focus-visible + .range-knob {
+    z-index: 4;
+    border-color: rgb(255 255 255 / 0.85);
+    background:
+      radial-gradient(
+        circle at 32% 26%,
+        rgb(255 255 255 / 0.95),
+        transparent 42%
+      ),
+      radial-gradient(
+        circle at 68% 82%,
+        rgb(16 185 129 / 0.55),
+        transparent 62%
+      ),
+      rgb(255 255 255 / 0.42);
+    backdrop-filter: blur(8px) saturate(160%);
+    -webkit-backdrop-filter: blur(8px) saturate(160%);
+    box-shadow:
+      inset 0 1px 1px rgb(255 255 255 / 0.95),
+      inset 0 -3px 6px rgb(4 120 87 / 0.45),
+      0 6px 16px rgb(5 150 105 / 0.45);
+    transform: translate(-50%, -50%) scale(1.18);
+  }
+
+  .range-input:active + .range-knob::after,
+  .range-input:focus-visible + .range-knob::after {
+    opacity: 1;
+  }
+
+  .range-input:focus-visible + .range-knob {
+    outline: 2px solid #059669;
+    outline-offset: 2px;
+  }
+
+  .dark .range-knob {
+    border-color: rgb(255 255 255 / 0.3);
+    background-color: #10b981;
+  }
+
+  .dark .range-input:active + .range-knob,
+  .dark .range-input:focus-visible + .range-knob {
+    border-color: rgb(255 255 255 / 0.45);
+    background:
+      radial-gradient(
+        circle at 32% 26%,
+        rgb(255 255 255 / 0.75),
+        transparent 45%
+      ),
+      radial-gradient(
+        circle at 70% 85%,
+        rgb(16 185 129 / 0.45),
+        transparent 60%
+      ),
+      rgb(255 255 255 / 0.16);
+    box-shadow:
+      inset 0 1px 1px rgb(255 255 255 / 0.55),
+      inset 0 -3px 6px rgb(0 0 0 / 0.35),
+      0 6px 16px rgb(16 185 129 / 0.35);
+  }
+
+  .dark .range-input:focus-visible + .range-knob {
+    outline-color: #34d399;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium;
+  }
+
+  .section-title {
+    @apply text-lg font-semibold tracking-tight text-slate-900 dark:text-slate-100;
+  }
+
+  .compare-row {
+    animation: compare-row-in 150ms ease-out;
+  }
+}
+
+@keyframes compare-row-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes wow-cat-listen {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-4px) rotate(1deg); }
+}
+
+@keyframes wow-cat-talk {
+  0%, 100% { transform: translateY(0); opacity: 0.7; }
+  50% { transform: translateY(-3px); opacity: 1; }
+}
+
+.cat-walk-sprite {
+  display: block;
+  flex: none;
+  background-image: url("/chat-cat-walk-uniform.png");
+  background-repeat: no-repeat;
+  background-size: 600% 200%;
+  background-position: 0% 0%;
+  animation: cat-walk-cycle 2s linear infinite;
+}
+
+.cat-blink-closed {
+  opacity: 0;
+  animation: cat-blink 3s step-end infinite;
+}
+
+@keyframes cat-blink {
+  0%, 74.99% { opacity: 0; }
+  75%, 82% { opacity: 1; }
+  82.01%, 87.99% { opacity: 0; }
+  88%, 95% { opacity: 1; }
+  95.01%, 100% { opacity: 0; }
+}
+
+@keyframes cat-walk-cycle {
+  0%, 8.32% { background-position: 0% 0%; }
+  8.33%, 16.65% { background-position: 20% 0%; }
+  16.66%, 24.99% { background-position: 40% 0%; }
+  25%, 33.32% { background-position: 60% 0%; }
+  33.33%, 41.65% { background-position: 80% 0%; }
+  41.66%, 49.99% { background-position: 100% 0%; }
+  50%, 58.32% { background-position: 0% 100%; }
+  58.33%, 66.65% { background-position: 20% 100%; }
+  66.66%, 74.99% { background-position: 40% 100%; }
+  75%, 83.32% { background-position: 60% 100%; }
+  83.33%, 91.65% { background-position: 80% 100%; }
+  91.66%, 100% { background-position: 100% 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cat-walk-sprite {
+    animation: none;
+  }
+
+  .cat-blink-closed {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* ---- 地圖標記（內容由 ListingMap 以 DOM 建立，需純 CSS） ---- */
+.wow-price-marker {
+  cursor: pointer;
+  border: 2px solid #fff;
+  border-radius: 9999px;
+  background-color: #123d2c;
+  color: #fbf3e2;
+  padding: 2px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.25);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+.wow-price-marker[data-approx="true"] {
+  border-style: dashed;
+  border-color: #f0b93b;
+}
+.wow-price-marker[data-hover="true"] {
+  background-color: #1e6b4c;
+}
+.wow-price-marker[data-active="true"] {
+  background-color: #f0b93b;
+  color: #123d2c;
+  transform: scale(1.12);
+  box-shadow: 0 0 0 3px rgb(18 61 44 / 0.35);
+  z-index: 1;
+}
+.wow-cluster {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  height: 2.5rem;
+  padding: 0 0.5rem;
+  border-radius: 9999px;
+  background-color: #123d2c;
+  color: #fbf3e2;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.3), 0 0 0 4px rgb(251 243 226 / 0.8);
+}
+
+/* Nearby facility markers (content built by NearbyMap). */
+.wow-listing-marker {
+  cursor: default;
+  border: 2px solid #fff;
+  border-radius: 9999px;
+  background-color: #123d2c;
+  color: #fbf3e2;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25rem;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.3);
+}
+
+.wow-listing-marker[data-approx="true"] {
+  border-style: dashed;
+  border-color: #f0b93b;
+}
+
+.wow-facility-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  cursor: pointer;
+  border: 2px solid #123d2c;
+  border-radius: 9999px;
+  background-color: #fff;
+  color: #123d2c;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.25);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.wow-facility-marker svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.wow-facility-marker[data-active="true"] {
+  background-color: #123d2c;
+  color: #fbf3e2;
+  transform: scale(1.12);
+  box-shadow: 0 0 0 3px rgb(240 185 59 / 0.55);
+}
+
+.wow-nimby-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  cursor: pointer;
+  border: 2px solid #b45309;
+  border-radius: 9999px;
+  background-color: #fffbeb;
+  color: #b45309;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.25);
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.wow-nimby-marker svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.wow-nimby-marker[data-active="true"] {
+  background-color: #b45309;
+  color: #fffbeb;
+  transform: scale(1.12);
+  box-shadow: 0 0 0 3px rgb(180 83 9 / 0.35);
+}

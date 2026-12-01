@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Machine learning outputs and model weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+runs/
+wandb/
+checkpoints/
+datasets/
+
+# Editor, OS, cache, and temporary files
+.vscode/
+.idea/
+.cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.temp
+
+all_house_id.json
+all_house_data.json
+utils.cpython-312.pyc
+test.py
+all_house_data.jsonl
+all_house_id.jsonl
+failed_house_id.jsonl
+main_1.py
+main_2.py
+failed_house_data.jsonl
+rent_history.jsonl
+all_house_id_[0-9]*
+all_house_data_[0-9]*
+failed_house_id_[0-9]*
+failed_house_data_[0-9]*
+rent_history_[0-9]*
+output/
+processed_house_data_[0-9]*
+house_images/
+/data/small_crawl/
+ml/yolo/dataset_*/
+ml/yolo/raw_export/
+ml/yolo/.ultralytics/
+ml/yolo/.matplotlib/
+weights/
+.venv-python312-broken-20261008
+.venv-yolo/
+.codegraph
+/detection/
+
+# Label Studio 標籤清理工具的輸出與資料庫
+label_studio_backup/
+*.sqlite3
+*.sqlite3.bak-*
+
+# Claude Code 個人設定（權限等），不進版控
+.claude/settings.local.json

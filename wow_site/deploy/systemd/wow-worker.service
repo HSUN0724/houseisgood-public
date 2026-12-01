@@ -1,0 +1,28 @@
+[Unit]
+Description=WOW site admin job worker
+After=network-online.target postgresql@18-main.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=student
+Group=student
+WorkingDirectory=/home/student/houseisgood/wow_site
+Environment=HOME=/home/student
+Environment=PYTHONUNBUFFERED=1
+# 與 backend 共用 session.py，用 PGAPPNAME 區分背景批次。
+Environment=PGAPPNAME=wow-worker
+SyslogIdentifier=wow-worker
+# ADMIN_JOB_WORKER_ENABLED 由 .env 提供（目前為 true）；未啟用時程式會 exit 2，
+# 由 RestartPreventExitStatus 擋掉，避免無限重啟。
+ExecStart=/home/student/houseisgood/wow_site/.venv/bin/python -m scripts.admin_job_worker
+Restart=always
+RestartSec=10
+RestartPreventExitStatus=2
+# SIGTERM 只給主行程，讓它把當前任務收尾；超過 TimeoutStopSec 才 SIGKILL 整個 cgroup。
+KillMode=mixed
+TimeoutStopSec=300
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

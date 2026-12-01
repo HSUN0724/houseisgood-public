@@ -1,0 +1,70 @@
+# Use postgres/example user/password credentials
+services:
+
+  db:
+    image: postgres
+    restart: unless-stopped
+    # set shared memory limit when using docker compose
+    shm_size: 128mb
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_HOST_AUTH_METHOD: scram-sha-256
+    volumes:
+      - desktop_aipe04_db:/var/lib/postgresql
+    ports:
+      - "5433:5432"
+
+  adminer:
+    image: adminer
+    restart: unless-stopped
+    ports:
+      - 8080:8080
+
+  seaweedfs:
+    image: chrislusf/seaweedfs:latest
+    container_name: rental-seaweedfs
+    restart: unless-stopped
+    ports:
+      - "8333:8333"     # S3
+      - "8888:8888"     # Filer UI
+      #- "9333:9333"     # Master UI
+      - "23646:23646"   # Admin UI
+    environment:
+      # AWS_ACCESS_KEY_ID: ${S3_ACCESS_KEY_ID}
+      # AWS_SECRET_ACCESS_KEY: ${S3_SECRET_ACCESS_KEY}
+      S3_BUCKET: rental-images
+      WEED_ADMIN_PASSWORD: ${SEEDWEED_ADMIN_PASSWORD}\
+    networks:
+      rental-network:
+        aliases:
+          - seaweedfs.local
+    volumes:
+      - seaweedfs-data:/data
+
+  label-studio:
+    image: heartexlabs/label-studio:latest
+    container_name: rental-label-studio
+
+    ports:
+      - "8081:8080"
+    environment:
+      SSRF_PROTECTION_ENABLED: "false"
+      S3_TRUSTED_STORAGE_DOMAINS: seaweedfs.local
+    networks:
+     rental-network:
+      
+    volumes:
+      - label_studio_data:/label-studio/data
+
+    restart: unless-stopped
+
+networks:
+  rental-network:
+    
+volumes:
+  desktop_aipe04_db:
+    external: true
+  seaweedfs-data:
+  label_studio_data:

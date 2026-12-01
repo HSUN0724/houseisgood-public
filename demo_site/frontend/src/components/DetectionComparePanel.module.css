@@ -1,0 +1,200 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  min-width: 0;
+}
+
+.sectionTitle {
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+  margin-bottom: calc(-1 * var(--space-sm));
+}
+
+.modelList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  max-height: 160px;
+  overflow-y: auto;
+}
+
+.modelItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+}
+
+.modelLabel {
+  flex: 1;
+}
+
+.none {
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  font-size: 0.8125rem;
+  color: var(--color-text-secondary);
+}
+
+.field input[type="range"] {
+  width: 100%;
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.analyzeBtn {
+  flex: 1;
+  height: 36px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--color-primary);
+  color: #fff;
+  font-size: 0.875rem;
+}
+
+.analyzeBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.clearBtn {
+  height: 36px;
+  padding: 0 var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.error {
+  color: var(--color-danger);
+  font-size: 0.8125rem;
+  word-break: break-all;
+}
+
+.empty {
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+  padding: var(--space-sm) 0;
+}
+
+.scroller {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.matrix {
+  width: 100%;
+  min-width: max-content;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.875rem;
+}
+
+.rowHead {
+  position: sticky;
+  left: 0;
+  background: var(--color-surface);
+  z-index: 1;
+  text-align: left;
+  color: var(--color-text);
+  font-weight: 600;
+  padding: var(--space-xs) var(--space-sm);
+  white-space: nowrap;
+  border-bottom: 1px solid var(--color-border);
+  min-width: 88px;
+}
+
+.rowCheck {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.rowExcluded .cell {
+  opacity: 0.35;
+}
+
+.rowExcluded .rowHead {
+  color: var(--color-text-secondary);
+}
+
+.rowExcluded .rowHead span {
+  text-decoration: line-through;
+}
+
+.matrix th {
+  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-xs) var(--space-sm);
+  text-align: left;
+  min-width: 64px;
+}
+
+/* 表頭「物件」含全選 checkbox，需與下方物件列左對齊（覆蓋上方的 center）。 */
+.matrix th.rowHead {
+  text-align: left;
+}
+
+.colHead {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-text);
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.cell {
+  text-align: left;
+  padding: var(--space-xs) var(--space-sm);
+  border-bottom: 1px solid var(--color-border);
+  font-variant-numeric: tabular-nums;
+  cursor: default;
+  white-space: nowrap;
+  min-width: 64px;
+}
+
+.cellOff {
+  opacity: 0.35;
+}
+
+.cellActive {
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+}
+
+.statCell {
+  text-align: left;
+  padding: var(--space-xs) var(--space-sm);
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+  min-width: 64px;
+}
+
+.matrix tfoot td {
+  border-bottom: none;
+}

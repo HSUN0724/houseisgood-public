@@ -1,0 +1,23 @@
+[Unit]
+Description=WOW site frontend (Next.js)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=student
+Group=student
+WorkingDirectory=/home/student/houseisgood/wow_site/frontend
+Environment=HOME=/home/student
+Environment=NODE_ENV=production
+SyslogIdentifier=wow-frontend
+# node 必須寫絕對路徑：這台機器只有 nvm 安裝的 node，/usr/bin/node 不存在，
+# 而 systemd 不會載入 .bashrc / .profile。升級 node 時要同步改這裡。
+ExecStart=/home/student/.nvm/versions/node/v24.22.1/bin/node /home/student/houseisgood/wow_site/frontend/node_modules/next/dist/bin/next start -H 0.0.0.0 -p 3000
+Restart=always
+RestartSec=3
+TimeoutStopSec=20
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
