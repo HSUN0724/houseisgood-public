@@ -1,6 +1,6 @@
 # WOW 挖屋｜用照片找房的租屋搜尋網站
 
-![WOW 挖屋首頁](wow_site/frontend/public/home/hero-light.webp)
+![WOW 挖屋首頁](docs/screenshots/home.webp)
 
 > 期末團隊專題 · 2026-09 ～ 2026-11 · 約 550 個 commit、180+ 個 Pull Request、十多位貢獻者
 >
@@ -23,6 +23,33 @@ WOW 挖屋從 591 同步雙北租屋刊登，**用電腦視覺模型讀房源照
 - **房東**：自刊房源、上傳照片自動做不當內容審核（OpenNSFW2）與設備辨識，房東確認後才刊出
 - **管理後台**：帳號權限、操作稽核、儀表板、背景任務排程（591 同步、模型推論、資料庫備份）
 - **iOS App**：SwiftUI 原生 App，共用同一套 API，支援 deep link 與 Siri／捷徑（App Intents）
+
+## 畫面截圖
+
+### 搜尋與篩選
+
+左側可依租金、房型、行政區，以及**照片推估的裝潢等級**篩選，並設定個人化排序條件。
+
+![搜尋頁](docs/screenshots/search.webp)
+
+### 地圖找房
+
+Google Maps 顯示房源聚合點，右側同步列出結果。
+
+![地圖找房](docs/screenshots/map.webp)
+
+### 房源詳情
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/listing-detail.webp" alt="房源基本資訊與照片"><br><sub>基本資訊、照片推估的裝潢等級</sub></td>
+    <td width="50%"><img src="docs/screenshots/listing-analysis.webp" alt="WOW 挖屋分析"><br><sub>與同區同類房源比較：租金位置、優點、需注意與未確認資訊</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/listing-equipment.webp" alt="設備與家具"><br><sub>591 刊登標示與 AI 照片辨識分開呈現</sub></td>
+    <td width="50%"><img src="docs/screenshots/listing-radar.webp" alt="綜合比較雷達圖"><br><sub>租金、空間、每坪租金、捷運、設備的同類百分位</sub></td>
+  </tr>
+</table>
 
 ## 技術架構
 
