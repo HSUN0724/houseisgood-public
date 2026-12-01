@@ -10,7 +10,7 @@ WOW 挖屋是一個租屋搜尋網站。它從 591 同步雙北租屋刊登，�
 | --- | --- |
 | 類型 | 團隊專題（多人協作） |
 | 期間 | 2026-09-11 起，至 2026-11 仍持續開發 |
-| 規模 | 約 550 個 commit、180 多個 Pull Request、十多位貢獻者 |
+| 規模 | 7 人團隊；約 550 個 commit、180 多個 Pull Request |
 | 正式站 | `wow.idv.tw`（自架 Ubuntu 主機）；AWS 冷備站 `backup.wow.idv.tw` |
 | 用戶端 | 網站（Next.js）、iOS App（SwiftUI） |
 

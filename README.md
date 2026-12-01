@@ -2,7 +2,7 @@
 
 ![WOW 挖屋首頁](docs/screenshots/home.webp)
 
-> 期末團隊專題 · 2026-09 ～ 2026-11 · 約 550 個 commit、180+ 個 Pull Request、十多位貢獻者
+> 期末團隊專題 · 2026-09 ～ 2026-11 · 7 人團隊 · 約 550 個 commit、180+ 個 Pull Request
 >
 > 正式站：<https://wow.idv.tw>
 
@@ -114,15 +114,25 @@ flowchart LR
 
 ## 我負責的部分
 
-<!-- 請依實際分工修改這一段 -->
+本專案為 **7 人團隊協作**，我擔任 **專案經理（PM）**，負責專案規劃與文件產出，並整合前後端。
 
-本 repository 由我建立與維護（組織 GitHub Flow、審核與合併 PR）。主要貢獻：
+### 專案管理
 
-- **AI 租屋助手**：修正經 Next.js 代理時串流卡住的問題、Gemini 逾時重試；小助手可拖曳停靠
-- **照片推估篩選**：裝潢等級與浴室乾濕分離篩選條件
-- **前端功能**：比較頁詳情彈窗、搜尋頁推廣輪播與後台管理、手機版版面修正
-- **模型評估**：照片分類器、YOLO、OpenCLIP 的測試比較文件；YOLO 推論測試 CLI
-- **專案文件**：第一版規格（PRD／SRS／SAD／MVP）、專案總覽、技術總覽
+- 拆解需求、規劃七人分工與 MVP 範圍，把「已確認／待決定／不做」分開寫清楚，再進入開發
+- 建立並維護 GitHub repository，訂定 GitHub Flow 與 Conventional Commits 規範
+- 審核與合併 Pull Request（全專案 180+ 個），處理分支衝突，維持 `main` 可建置
+
+### 文件產出
+
+- **第一版規格**：PRD、SRS、SAD、MVP 計畫書、技術與問題分析、七人技術執行設計
+- **專案文件**：[專案總覽](docs/project-overview.md)（問題、架構、技術選擇與取捨）、[技術總覽](docs/tech-stack.md)
+- **模型評估紀錄**：[照片分類器比較](docs/ml/classifier-evaluation.md)、[YOLO 比較](docs/ml/yolo-evaluation.md)、OpenCLIP 測試紀錄，作為模型上線或移除的依據
+
+### 前後端整合
+
+- 串接後端 API 與 Next.js 前端，例如將照片推估的**裝潢等級**、**浴室乾濕分離**從模型結果一路接到搜尋篩選條件
+- 排除整合問題：AI 助手經 Next.js 代理時串流卡住、Gemini 逾時重試、合併後的建置錯誤
+- 補齊前端功能：比較頁詳情彈窗、搜尋頁推廣輪播與後台管理、AI 小助手拖曳停靠、手機版版面修正
 
 ## 專案結構
 
